@@ -1,0 +1,20 @@
+Gradient Boosting Model Summary (5to7)
+
+TRAIN SET RESULTS:
+AUC (train/full): 0.860925160466445
+Accuracy (train/full): 0.7763519706691109
+
+TEST SET RESULTS:
+AUC (test): 0.7680331541218639
+Accuracy (test): 0.6825726141078838
+Test set size: 482
+
+Feature Importances:
+base_logistic_score: 0.02150
+style_matchup_score: 0.00558
+moving_avg_3_score: 0.01609
+moving_avg_5_score: 0.44932
+gradient_boost_score: 0.35170
+multi_layer_perceptron_score: 0.00310
+opening_probability: 0.00223
+opponent_opening_probability: 0.15046

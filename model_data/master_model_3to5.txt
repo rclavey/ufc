@@ -1,0 +1,26 @@
+Logistic Regression Model Summary
+
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                 winner   No. Observations:                 4519
+Model:                          Logit   Df Residuals:                     4513
+Method:                           MLE   Df Model:                            5
+Date:                Wed, 25 Dec 2024   Pseudo R-squ.:                  0.1858
+Time:                        23:44:42   Log-Likelihood:                -2549.0
+converged:                       True   LL-Null:                       -3130.5
+Covariance Type:            nonrobust   LLR p-value:                2.854e-249
+================================================================================================
+                                   coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+const                           -6.4075      0.322    -19.909      0.000      -7.038      -5.777
+base_logistic_score             -1.9825      0.742     -2.672      0.008      -3.437      -0.528
+style_matchup_score              0.8821      0.404      2.185      0.029       0.091       1.673
+moving_avg_3_score               5.6891      0.307     18.557      0.000       5.088       6.290
+gradient_boost_score             9.4621      0.549     17.225      0.000       8.386      10.539
+multi_layer_perceptron_score    -1.1378      0.810     -1.404      0.160      -2.726       0.451
+================================================================================================
+
+AUC (test): 0.7786777431637244
+Accuracy (test): 0.7002063983488133
+AUC (full): 0.7788673909342368
+Accuracy (full): 0.700015487068298

@@ -1,0 +1,316 @@
+Fight: Colby Covington (11 fights) vs Joaquin Buckley (12 fights)
+According to the logistic regression model, Colby Covington is predicted to win.
+Predicted Win Probability: 52.34%
+90% CI: 48.98% to 55.70%
+95% CI: 48.34% to 56.35%
+99% CI: 47.08% to 57.60%
+99.99% CI: 44.40% to 60.29%
+Betting Advice:
+  If Colby Covington has odds better (higher than) -110, you should bet on them.
+  - If Joaquin Buckley has odds better (higher than) +110, you should bet on them.
+
+Fight: Cub Swanson (23 fights) vs Billy Quarantillo (9 fights)
+According to the logistic regression model, *****Billy Quarantillo***** is predicted to win.
+Predicted Win Probability: *****62.69%*****
+90% CI: 60.05% to 65.33%
+95% CI: 59.54% to 65.83%
+99% CI: 58.55% to 66.82%
+99.99% CI: 56.44% to 68.93%
+Betting Advice:
+  If Billy Quarantillo has odds better (higher than) -168, you should bet on them.
+  - If Cub Swanson has odds better (higher than) +168, you should bet on them.
+
+Fight: Manel Kape (6 fights) vs Bruno Silva (16 fights)
+According to the logistic regression model, +++Manel Kape+++ is predicted to win.
+Predicted Win Probability: +++58.34%+++
+90% CI: 54.78% to 61.90%
+95% CI: 54.10% to 62.58%
+99% CI: 52.77% to 63.91%
+99.99% CI: 49.92% to 66.76%
+Betting Advice:
+  If Manel Kape has odds better (higher than) -140, you should bet on them.
+  - If Bruno Silva has odds better (higher than) +140, you should bet on them.
+
+Fight: Vitor Petrino (4 fights) vs Dustin Jacoby (13 fights)
+According to the logistic regression model, *****Vitor Petrino***** is predicted to win.
+Predicted Win Probability: *****60.26%*****
+90% CI: 57.87% to 62.64%
+95% CI: 57.42% to 63.10%
+99% CI: 56.52% to 63.99%
+99.99% CI: 54.62% to 65.90%
+Betting Advice:
+  Warning: One of the fighters has less than five fights in the data, so this prediction should be taken with less weight.
+  - If Vitor Petrino has odds better (higher than) -152, you should bet on them.
+  - If Dustin Jacoby has odds better (higher than) +152, you should bet on them.
+
+Fight: Adrian Yanez (6 fights) vs Daniel Marcos (3 fights)
+According to the logistic regression model, Adrian Yanez is predicted to win.
+Predicted Win Probability: 51.42%
+90% CI: 48.04% to 54.80%
+95% CI: 47.39% to 55.44%
+99% CI: 46.12% to 56.71%
+99.99% CI: 43.42% to 59.41%
+Betting Advice:
+  Warning: One of the fighters has less than five fights in the data, so this prediction should be taken with less weight.
+  - If Adrian Yanez has odds better (higher than) -106, you should bet on them.
+  - If Daniel Marcos has odds better (higher than) +106, you should bet on them.
+
+One or both fighters (Navajo Stirling, Tuco Tokkos) missing data.
+Fight: Michael Johnson (27 fights) vs Ottman Azaitar (3 fights)
+According to the logistic regression model, *****Ottman Azaitar***** is predicted to win.
+Predicted Win Probability: *****64.72%*****
+90% CI: 61.89% to 67.54%
+95% CI: 61.35% to 68.08%
+99% CI: 60.29% to 69.14%
+99.99% CI: 58.03% to 71.40%
+Betting Advice:
+  Warning: One of the fighters has less than five fights in the data, so this prediction should be taken with less weight.
+  - If Ottman Azaitar has odds better (higher than) -183, you should bet on them.
+  - If Michael Johnson has odds better (higher than) +183, you should bet on them.
+
+Fight: Joel Alvarez (7 fights) vs Drakkar Klose (10 fights)
+According to the logistic regression model, Joel Alvarez is predicted to win.
+Predicted Win Probability: 50.59%
+90% CI: 47.65% to 53.53%
+95% CI: 47.09% to 54.09%
+99% CI: 45.99% to 55.19%
+99.99% CI: 43.64% to 57.54%
+Betting Advice:
+  If Joel Alvarez has odds better (higher than) -102, you should bet on them.
+  - If Drakkar Klose has odds better (higher than) +102, you should bet on them.
+
+Fight: Sean Woodson (7 fights) vs Fernando Padilla (2 fights)
+According to the logistic regression model, Fernando Padilla is predicted to win.
+Predicted Win Probability: 52.17%
+90% CI: 50.04% to 54.31%
+95% CI: 49.63% to 54.72%
+99% CI: 48.83% to 55.52%
+99.99% CI: 47.12% to 57.23%
+Betting Advice:
+  No bets should be made on this fight due to lack of data on one or more of the fighters.
+
+One or both fighters (Miles Johns, Felipe Lima) missing data.
+Fight: Miranda Maverick (9 fights) vs Jamey-Lyn Horth (2 fights)
+According to the logistic regression model, *****Miranda Maverick***** is predicted to win.
+Predicted Win Probability: *****55.76%*****
+90% CI: 53.84% to 57.68%
+95% CI: 53.47% to 58.04%
+99% CI: 52.75% to 58.76%
+99.99% CI: 51.22% to 60.30%
+Betting Advice:
+  No bets should be made on this fight due to lack of data on one or more of the fighters.
+
+One or both fighters (Davey Grant, Ramon Taveras) missing data.
+One or both fighters (Josefine Knutsson, Piera Rodriguez) missing data.
+Fight: Mackenzie Dern (13 fights) vs Amanda Ribas (10 fights)
+According to the logistic regression model, Amanda Ribas is predicted to win.
+Predicted Win Probability: 50.15%
+90% CI: 47.99% to 52.32%
+95% CI: 47.58% to 52.73%
+99% CI: 46.77% to 53.54%
+99.99% CI: 45.04% to 55.27%
+Betting Advice:
+  If Amanda Ribas has odds better (higher than) -101, you should bet on them.
+  - If Mackenzie Dern has odds better (higher than) +101, you should bet on them.
+
+Fight: Cesar Almeida (2 fights) vs Abdul Razak Alhassan (9 fights)
+According to the logistic regression model, *****Abdul Razak Alhassan***** is predicted to win.
+Predicted Win Probability: *****63.80%*****
+90% CI: 59.78% to 67.82%
+95% CI: 59.01% to 68.59%
+99% CI: 57.51% to 70.09%
+99.99% CI: 54.29% to 73.30%
+Betting Advice:
+  No bets should be made on this fight due to lack of data on one or more of the fighters.
+
+One or both fighters (Christian Rodriguez, Austin Bashi) missing data.
+Fight: Islam Makhachev (14 fights) vs Arman Tsarukyan (10 fights)
+According to the logistic regression model, *****Islam Makhachev***** is predicted to win.
+Predicted Win Probability: *****63.81%*****
+90% CI: 59.85% to 67.78%
+95% CI: 59.09% to 68.54%
+99% CI: 57.61% to 70.02%
+99.99% CI: 54.44% to 73.19%
+Betting Advice:
+  If Islam Makhachev has odds better (higher than) -176, you should bet on them.
+  - If Arman Tsarukyan has odds better (higher than) +176, you should bet on them.
+
+Fight: Merab Dvalishvili (12 fights) vs Umar Nurmagomedov (5 fights)
+According to the logistic regression model, Merab Dvalishvili is predicted to win.
+Predicted Win Probability: 54.99%
+90% CI: 51.74% to 58.24%
+95% CI: 51.11% to 58.87%
+99% CI: 49.90% to 60.08%
+99.99% CI: 47.30% to 62.69%
+Betting Advice:
+  If Merab Dvalishvili has odds better (higher than) -122, you should bet on them.
+  - If Umar Nurmagomedov has odds better (higher than) +122, you should bet on them.
+
+Fight: Beneil Dariush (22 fights) vs Renato Moicano (16 fights)
+According to the logistic regression model, +++Beneil Dariush+++ is predicted to win.
+Predicted Win Probability: +++55.67%+++
+90% CI: 52.63% to 58.71%
+95% CI: 52.05% to 59.29%
+99% CI: 50.91% to 60.43%
+99.99% CI: 48.48% to 62.85%
+Betting Advice:
+  If Beneil Dariush has odds better (higher than) -126, you should bet on them.
+  - If Renato Moicano has odds better (higher than) +126, you should bet on them.
+
+Fight: Jiri Prochazka (5 fights) vs Jamahal Hill (6 fights)
+According to the logistic regression model, Jiri Prochazka is predicted to win.
+Predicted Win Probability: 52.81%
+90% CI: 50.15% to 55.47%
+95% CI: 49.64% to 55.98%
+99% CI: 48.64% to 56.97%
+99.99% CI: 46.52% to 59.10%
+Betting Advice:
+  If Jiri Prochazka has odds better (higher than) -112, you should bet on them.
+  - If Jamahal Hill has odds better (higher than) +112, you should bet on them.
+
+One or both fighters (Kevin Holland, Reinier de Ridder) missing data.
+Fight: Johnny Walker (13 fights) vs Bogdan Guskov (2 fights)
+According to the logistic regression model, Johnny Walker is predicted to win.
+Predicted Win Probability: 54.22%
+90% CI: 50.94% to 57.51%
+95% CI: 50.31% to 58.14%
+99% CI: 49.08% to 59.37%
+99.99% CI: 46.45% to 61.99%
+Betting Advice:
+  No bets should be made on this fight due to lack of data on one or more of the fighters.
+
+Fight: Payton Talbott (2 fights) vs Raoni Barcelos (9 fights)
+According to the logistic regression model, *****Payton Talbott***** is predicted to win.
+Predicted Win Probability: *****61.50%*****
+90% CI: 58.05% to 64.95%
+95% CI: 57.39% to 65.61%
+99% CI: 56.10% to 66.90%
+99.99% CI: 53.34% to 69.65%
+Betting Advice:
+  No bets should be made on this fight due to lack of data on one or more of the fighters.
+
+Fight: Jailton Almeida (7 fights) vs Serghei Spivac (10 fights)
+According to the logistic regression model, *****Jailton Almeida***** is predicted to win.
+Predicted Win Probability: *****60.93%*****
+90% CI: 56.63% to 65.23%
+95% CI: 55.81% to 66.05%
+99% CI: 54.20% to 67.66%
+99.99% CI: 50.76% to 71.10%
+Betting Advice:
+  If Jailton Almeida has odds better (higher than) -156, you should bet on them.
+  - If Serghei Spivac has odds better (higher than) +156, you should bet on them.
+
+Fight: Zachary Reese (2 fights) vs Sedriques Dumas (4 fights)
+According to the logistic regression model, +++Sedriques Dumas+++ is predicted to win.
+Predicted Win Probability: +++65.94%+++
+90% CI: 58.84% to 73.05%
+95% CI: 57.48% to 74.41%
+99% CI: 54.82% to 77.06%
+99.99% CI: 49.14% to 82.74%
+Betting Advice:
+  No bets should be made on this fight due to lack of data on one or more of the fighters.
+
+Fight: Grant Dawson (10 fights) vs Diego Ferreira (14 fights)
+According to the logistic regression model, *****Grant Dawson***** is predicted to win.
+Predicted Win Probability: *****62.03%*****
+90% CI: 58.79% to 65.26%
+95% CI: 58.17% to 65.88%
+99% CI: 56.95% to 67.10%
+99.99% CI: 54.36% to 69.69%
+Betting Advice:
+  If Grant Dawson has odds better (higher than) -163, you should bet on them.
+  - If Diego Ferreira has odds better (higher than) +163, you should bet on them.
+
+Fight: Karol Rosa (8 fights) vs Ailin Perez (4 fights)
+According to the logistic regression model, Karol Rosa is predicted to win.
+Predicted Win Probability: 52.82%
+90% CI: 50.47% to 55.16%
+95% CI: 50.02% to 55.61%
+99% CI: 49.15% to 56.49%
+99.99% CI: 47.27% to 58.37%
+Betting Advice:
+  Warning: One of the fighters has less than five fights in the data, so this prediction should be taken with less weight.
+  - If Karol Rosa has odds better (higher than) -112, you should bet on them.
+  - If Ailin Perez has odds better (higher than) +112, you should bet on them.
+
+Fight: Rinya Nakamura (2 fights) vs Muin Gafurov (2 fights)
+According to the logistic regression model, Muin Gafurov is predicted to win.
+Predicted Win Probability: 55.45%
+90% CI: 48.54% to 62.36%
+95% CI: 47.22% to 63.68%
+99% CI: 44.64% to 66.26%
+99.99% CI: 39.12% to 71.78%
+Betting Advice:
+  No bets should be made on this fight due to lack of data on one or more of the fighters.
+
+One or both fighters (Ricky Turcios, Benardo Sopaj) missing data.
+One or both fighters (Tagir Ulanbekov, Clayton Carpenter) missing data.
+Fight: Jasmine Jasudavicius (6 fights) vs Mayra Bueno Silva (9 fights)
+According to the logistic regression model, Mayra Bueno Silva is predicted to win.
+Predicted Win Probability: 51.74%
+90% CI: 48.50% to 54.99%
+95% CI: 47.87% to 55.61%
+99% CI: 46.66% to 56.83%
+99.99% CI: 44.06% to 59.42%
+Betting Advice:
+  If Mayra Bueno Silva has odds better (higher than) -107, you should bet on them.
+  - If Jasmine Jasudavicius has odds better (higher than) +107, you should bet on them.
+
+Fight: Dricus Du Plessis (7 fights) vs Sean Strickland (19 fights)
+According to the logistic regression model, *****Dricus Du Plessis***** is predicted to win.
+Predicted Win Probability: *****62.82%*****
+90% CI: 59.75% to 65.89%
+95% CI: 59.17% to 66.48%
+99% CI: 58.02% to 67.63%
+99.99% CI: 55.56% to 70.08%
+Betting Advice:
+  If Dricus Du Plessis has odds better (higher than) -169, you should bet on them.
+  - If Sean Strickland has odds better (higher than) +169, you should bet on them.
+
+Fight: Zhang Weili (9 fights) vs Tatiana Suarez (6 fights)
+According to the logistic regression model, Zhang Weili is predicted to win.
+Predicted Win Probability: 51.78%
+90% CI: 49.06% to 54.50%
+95% CI: 48.54% to 55.02%
+99% CI: 47.53% to 56.04%
+99.99% CI: 45.35% to 58.21%
+Betting Advice:
+  If Zhang Weili has odds better (higher than) -107, you should bet on them.
+  - If Tatiana Suarez has odds better (higher than) +107, you should bet on them.
+
+One or both fighters (Quillan Salkilld, Anshul Jubli) missing data.
+One or both fighters (Rei Tsuruya, Stewart Nicoll) missing data.
+Fight: Jimmy Crute (7 fights) vs Marcin Prachnio (9 fights)
+According to the logistic regression model, +++Jimmy Crute+++ is predicted to win.
+Predicted Win Probability: +++54.82%+++
+90% CI: 52.31% to 57.34%
+95% CI: 51.82% to 57.82%
+99% CI: 50.88% to 58.76%
+99.99% CI: 48.87% to 60.77%
+Betting Advice:
+  If Jimmy Crute has odds better (higher than) -121, you should bet on them.
+  - If Marcin Prachnio has odds better (higher than) +121, you should bet on them.
+
+Fight: Jan Blachowicz (19 fights) vs Carlos Ulberg (7 fights)
+According to the logistic regression model, +++Carlos Ulberg+++ is predicted to win.
+Predicted Win Probability: +++55.62%+++
+90% CI: 52.37% to 58.86%
+95% CI: 51.75% to 59.48%
+99% CI: 50.54% to 60.69%
+99.99% CI: 47.95% to 63.29%
+Betting Advice:
+  If Carlos Ulberg has odds better (higher than) -125, you should bet on them.
+  - If Jan Blachowicz has odds better (higher than) +125, you should bet on them.
+
+Fight: Marcin Tybura (19 fights) vs Mick Parkin (3 fights)
+According to the logistic regression model, *****Mick Parkin***** is predicted to win.
+Predicted Win Probability: *****57.61%*****
+90% CI: 54.91% to 60.32%
+95% CI: 54.39% to 60.84%
+99% CI: 53.38% to 61.85%
+99.99% CI: 51.21% to 64.02%
+Betting Advice:
+  Warning: One of the fighters has less than five fights in the data, so this prediction should be taken with less weight.
+  - If Mick Parkin has odds better (higher than) -136, you should bet on them.
+  - If Marcin Tybura has odds better (higher than) +136, you should bet on them.
+

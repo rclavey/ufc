@@ -1,0 +1,277 @@
+=== BFS Debug Log ===
+Init with upcoming fights:
+                   fighter          opponent       date
+0         Charles Oliveira    Mateusz Gamrot 2025-10-11
+1      Deiveson Figueiredo    Montel Jackson 2025-10-11
+2            Vicente Luque      Joel Alvarez 2025-10-11
+3            Jhonata Diniz       Mario Pinto 2025-10-11
+4            Ricardo Ramos         Kaan Ofli 2025-10-11
+..                     ...               ...        ...
+60          Serghei Spivac     Shamil Gaziev 2025-11-22
+61  Abdul Rakhman Yakhyaev  Rafael Cerqueira 2025-11-22
+62             Bogdan Grad        Luke Riley 2025-11-22
+63         Ismail Naurdiev        Ryan Loder 2025-11-22
+64         Tagir Ulanbekov   Kyoji Horiguchi 2025-11-22
+
+[65 rows x 3 columns]
+
+[BFS Searching for => charles oliveira]
+ XPATH => first_fighter_odds='+510', second_fighter_odds='-770'
+Cannot parse BFS xpaths => skip charles oliveira
+
+[BFS Searching for => deiveson figueiredo]
+ XPATH => first_fighter_odds='-175', second_fighter_odds='+135'
+Cannot parse BFS xpaths => skip deiveson figueiredo
+
+[BFS Searching for => vicente luque]
+ XPATH => first_fighter_odds='+330', second_fighter_odds='-400'
+Cannot parse BFS xpaths => skip vicente luque
+
+[BFS Searching for => jhonata diniz]
+ XPATH => first_fighter_odds='-170', second_fighter_odds='+145'
+Cannot parse BFS xpaths => skip jhonata diniz
+
+[BFS Searching for => ricardo ramos]
+ XPATH => first_fighter_odds='+170', second_fighter_odds='-230'
+Cannot parse BFS xpaths => skip ricardo ramos
+
+[BFS Searching for => lucas almeida]
+ XPATH => first_fighter_odds='+130', second_fighter_odds='-150'
+Cannot parse BFS xpaths => skip lucas almeida
+
+[BFS Searching for => jafel filho]
+ XPATH => first_fighter_odds='-150', second_fighter_odds='+130'
+Cannot parse BFS xpaths => skip jafel filho
+
+[BFS Searching for => vitor petrino]
+ XPATH => first_fighter_odds='-225', second_fighter_odds='+190'
+Cannot parse BFS xpaths => skip vitor petrino
+
+[BFS Searching for => bia mesquita]
+ XPATH => first_fighter_odds='-600', second_fighter_odds='+400'
+Cannot parse BFS xpaths => skip bia mesquita
+
+[BFS Searching for => lucas rocha]
+ XPATH => first_fighter_odds='+115', second_fighter_odds='-163'
+Cannot parse BFS xpaths => skip lucas rocha
+
+[BFS Searching for => valter walker]
+ XPATH => first_fighter_odds='-350', second_fighter_odds='+285'
+Cannot parse BFS xpaths => skip valter walker
+
+[BFS Searching for => julia polastri]
+ XPATH => first_fighter_odds='-400', second_fighter_odds='+330'
+Cannot parse BFS xpaths => skip julia polastri
+
+[BFS Searching for => luan lacerda]
+ XPATH => first_fighter_odds='-200', second_fighter_odds='+150'
+Cannot parse BFS xpaths => skip luan lacerda
+
+[BFS Searching for => reinier de ridder]
+ XPATH => first_fighter_odds='-175', second_fighter_odds='+140'
+Cannot parse BFS xpaths => skip reinier de ridder
+
+[BFS Searching for => kevin holland]
+ XPATH => first_fighter_odds='+110', second_fighter_odds='-150'
+Cannot parse BFS xpaths => skip kevin holland
+
+[BFS Searching for => marlon vera]
+ XPATH => first_fighter_odds='+105', second_fighter_odds='-138'
+Cannot parse BFS xpaths => skip marlon vera
+
+[BFS Searching for => manon fiorot]
+ XPATH => first_fighter_odds='-225', second_fighter_odds='+163'
+Cannot parse BFS xpaths => skip manon fiorot
+
+[BFS Searching for => cody gibson]
+ XPATH => first_fighter_odds='+285', second_fighter_odds='-360'
+Cannot parse BFS xpaths => skip cody gibson
+
+[BFS Searching for => kyle nelson]
+ XPATH => first_fighter_odds='+110', second_fighter_odds='-150'
+Cannot parse BFS xpaths => skip kyle nelson
+
+[BFS Searching for => charles jourdain]
+ XPATH => first_fighter_odds='+100', second_fighter_odds='-120'
+Cannot parse BFS xpaths => skip charles jourdain
+
+[BFS Searching for => bruno silva]
+ XPATH => first_fighter_odds='+130', second_fighter_odds='-150'
+Cannot parse BFS xpaths => skip bruno silva
+
+[BFS Searching for => danny barlow]
+ XPATH => first_fighter_odds='-345', second_fighter_odds='+260'
+Cannot parse BFS xpaths => skip danny barlow
+
+[BFS Searching for => kyle prepolec]
+ XPATH => first_fighter_odds='+650', second_fighter_odds='-1205'
+Cannot parse BFS xpaths => skip kyle prepolec
+
+[BFS Searching for => stephanie luciano]
+ XPATH => first_fighter_odds='-265', second_fighter_odds='+215'
+Cannot parse BFS xpaths => skip stephanie luciano
+
+[BFS Searching for => azamat bekoev]
+ XPATH => first_fighter_odds='-240', second_fighter_odds='+188'
+Cannot parse BFS xpaths => skip azamat bekoev
+
+[BFS Searching for => melissa croden]
+ XPATH => first_fighter_odds='-400', second_fighter_odds='+275'
+Cannot parse BFS xpaths => skip melissa croden
+
+[BFS Searching for => tom aspinall]
+ XPATH => first_fighter_odds='-142', second_fighter_odds='+120'
+Cannot parse BFS xpaths => skip tom aspinall
+
+[BFS Searching for => virna jandiroba]
+ XPATH => first_fighter_odds='-188', second_fighter_odds='+140'
+Cannot parse BFS xpaths => skip virna jandiroba
+
+[BFS Searching for => umar nurmagomedov]
+ XPATH => first_fighter_odds='-800', second_fighter_odds='+460'
+Cannot parse BFS xpaths => skip umar nurmagomedov
+
+[BFS Searching for => alexander volkov]
+ XPATH => first_fighter_odds='+260', second_fighter_odds='-360'
+Cannot parse BFS xpaths => skip alexander volkov
+
+[BFS Searching for => aleksandar rakic]
+ XPATH => first_fighter_odds='-170', second_fighter_odds='+142'
+Cannot parse BFS xpaths => skip aleksandar rakic
+
+[BFS Searching for => ikram aliskerov]
+ XPATH => first_fighter_odds='-649', second_fighter_odds='+400'
+Cannot parse BFS xpaths => skip ikram aliskerov
+
+[BFS Searching for => abdul-kareem al-selwady]
+ XPATH => first_fighter_odds='-250', second_fighter_odds='+200'
+Cannot parse BFS xpaths => skip abdul-kareem al-selwady
+
+[BFS Searching for => hamdy abdelwahab]
+ XPATH => first_fighter_odds='-150', second_fighter_odds='+110'
+Cannot parse BFS xpaths => skip hamdy abdelwahab
+
+[BFS Searching for => azat maksum]
+ XPATH => first_fighter_odds='+230', second_fighter_odds='-280'
+Cannot parse BFS xpaths => skip azat maksum
+
+[BFS Searching for => jaqueline amorim]
+ XPATH => first_fighter_odds='-350', second_fighter_odds='+240'
+Cannot parse BFS xpaths => skip jaqueline amorim
+
+[BFS Searching for => steve garcia]
+ XPATH => first_fighter_odds='-150', second_fighter_odds='+110'
+Cannot parse BFS xpaths => skip steve garcia
+
+[BFS Searching for => waldo cortes-acosta]
+ XPATH => first_fighter_odds='+200', second_fighter_odds='-265'
+Cannot parse BFS xpaths => skip waldo cortes-acosta
+
+[BFS Searching for => donte johnson]
+ XPATH => first_fighter_odds='-350', second_fighter_odds='+260'
+Cannot parse BFS xpaths => skip donte johnson
+
+[BFS Searching for => isaac dulgarian]
+ XPATH => first_fighter_odds='-900', second_fighter_odds='+600'
+Cannot parse BFS xpaths => skip isaac dulgarian
+
+[BFS Searching for => gabriel bonfim]
+ XPATH => first_fighter_odds='-400', second_fighter_odds='+310'
+Cannot parse BFS xpaths => skip gabriel bonfim
+
+[BFS Searching for => tecia pennington]
+ XPATH => first_fighter_odds='-395', second_fighter_odds='+310'
+Cannot parse BFS xpaths => skip tecia pennington
+
+[BFS Searching for => adrian yanez]
+ XPATH => first_fighter_odds='+110', second_fighter_odds='-150'
+Cannot parse BFS xpaths => skip adrian yanez
+
+[BFS Searching for => mayra bueno silva]
+ XPATH => first_fighter_odds='-120', second_fighter_odds='+100'
+Cannot parse BFS xpaths => skip mayra bueno silva
+
+[BFS Searching for => jack della maddalena]
+ XPATH => first_fighter_odds='+275', second_fighter_odds='-385'
+Cannot parse BFS xpaths => skip jack della maddalena
+
+[BFS Searching for => valentina shevchenko]
+ XPATH => first_fighter_odds='+122', second_fighter_odds='-142'
+Cannot parse BFS xpaths => skip valentina shevchenko
+
+[BFS Searching for => leon edwards]
+ XPATH => first_fighter_odds='-114', second_fighter_odds='-114'
+Cannot parse BFS xpaths => skip leon edwards
+
+[BFS Searching for => baisangur susurkaev]
+ XPATH => first_fighter_odds='+145', second_fighter_odds='-175'
+Cannot parse BFS xpaths => skip baisangur susurkaev
+
+[BFS Searching for => roman kopylov]
+ XPATH => first_fighter_odds='-225', second_fighter_odds='+185'
+Cannot parse BFS xpaths => skip roman kopylov
+
+[BFS Searching for => bo nickal]
+ XPATH => first_fighter_odds='+330', second_fighter_odds='-400'
+Cannot parse BFS xpaths => skip bo nickal
+
+[BFS Searching for => erin blanchfield]
+ XPATH => first_fighter_odds='-114', second_fighter_odds='-114'
+Cannot parse BFS xpaths => skip erin blanchfield
+
+[BFS Searching for => kyle daukaus]
+ XPATH => first_fighter_odds='+220', second_fighter_odds='-295'
+Cannot parse BFS xpaths => skip kyle daukaus
+
+[BFS Searching for => angela hill]
+ XPATH => first_fighter_odds='+130', second_fighter_odds='-175'
+Cannot parse BFS xpaths => skip angela hill
+
+[BFS Searching for => beneil dariush]
+ XPATH => first_fighter_odds='+133', second_fighter_odds='-167'
+Cannot parse BFS xpaths => skip beneil dariush
+
+[BFS Searching for => arman tsarukyan]
+ XPATH => first_fighter_odds='+290', second_fighter_odds='-400'
+Cannot parse BFS xpaths => skip arman tsarukyan
+
+[BFS Searching for => belal muhammad]
+ XPATH => first_fighter_odds='+310', second_fighter_odds='-435'
+Cannot parse BFS xpaths => skip belal muhammad
+
+[BFS Searching for => volkan oezdemir]
+ XPATH => first_fighter_odds='+205', second_fighter_odds='-265'
+Cannot parse BFS xpaths => skip volkan oezdemir
+
+[BFS Searching for => felipe lima]
+ XPATH => first_fighter_odds='-162', second_fighter_odds='+125'
+Cannot parse BFS xpaths => skip felipe lima
+
+[BFS Searching for => bekzat almakhan]
+ XPATH => first_fighter_odds='-188', second_fighter_odds='+140'
+Cannot parse BFS xpaths => skip bekzat almakhan
+
+[BFS Searching for => alex perez]
+ XPATH => first_fighter_odds='+142', second_fighter_odds='-170'
+Cannot parse BFS xpaths => skip alex perez
+
+[BFS Searching for => serghei spivac]
+ XPATH => first_fighter_odds='-142', second_fighter_odds='+120'
+Cannot parse BFS xpaths => skip serghei spivac
+
+[BFS Searching for => abdul rakhman yakhyaev]
+ XPATH => first_fighter_odds='-300', second_fighter_odds='+240'
+Cannot parse BFS xpaths => skip abdul rakhman yakhyaev
+
+[BFS Searching for => bogdan grad]
+ XPATH => first_fighter_odds='+180', second_fighter_odds='-220'
+Cannot parse BFS xpaths => skip bogdan grad
+
+[BFS Searching for => ismail naurdiev]
+ XPATH => first_fighter_odds='+163', second_fighter_odds='-225'
+Cannot parse BFS xpaths => skip ismail naurdiev
+
+[BFS Searching for => tagir ulanbekov]
+ XPATH => first_fighter_odds='-280', second_fighter_odds='+230'
+Cannot parse BFS xpaths => skip tagir ulanbekov
+BFS => empty.

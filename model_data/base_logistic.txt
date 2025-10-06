@@ -1,0 +1,57 @@
+Logistic Regression Model Summary
+
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                 winner   No. Observations:                 7708
+Model:                          Logit   Df Residuals:                     7669
+Method:                           MLE   Df Model:                           38
+Date:                Sun, 05 Oct 2025   Pseudo R-squ.:                 0.05551
+Time:                        08:43:08   Log-Likelihood:                -5041.5
+converged:                       True   LL-Null:                       -5337.8
+Covariance Type:            nonrobust   LLR p-value:                1.081e-100
+=============================================================================================================================
+                                                                coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------------------
+const                                                         0.3337      0.960      0.348      0.728      -1.548       2.215
+fighter_age_difference                                       -0.0002   1.79e-05    -12.704      0.000      -0.000      -0.000
+age_difference_difference                                  3.291e-05   1.22e-05      2.690      0.007    8.93e-06    5.69e-05
+fighter_elo_before_difference                                 0.0005      0.000      0.955      0.340      -0.000       0.001
+opponent_elo_before_difference                                0.0008      0.000      3.142      0.002       0.000       0.001
+knockdowns_per_sec_difference                                12.9811      9.403      1.380      0.167      -5.449      31.411
+significant_strikes_landed_per_sec_difference                 3.6547      1.222      2.990      0.003       1.259       6.050
+significant_strikes_attempted_per_sec_difference             -1.7268      0.746     -2.315      0.021      -3.189      -0.265
+takedown_attempted_per_sec_difference                        26.5202      6.698      3.960      0.000      13.393      39.647
+takedown_landed_per_sec_difference                           18.6566     13.537      1.378      0.168      -7.875      45.188
+strike_landed_to_head_per_sec_difference                    -23.8115      9.854     -2.416      0.016     -43.124      -4.499
+strike_landed_to_body_per_sec_difference                    -52.4228     16.552     -3.167      0.002     -84.864     -19.982
+strike_landed_to_leg_per_sec_difference                      12.2873     17.120      0.718      0.473     -21.267      45.842
+submission_attempt_per_sec_difference                        -4.0662      9.333     -0.436      0.663     -22.359      14.226
+control_per_sec_difference                                   -0.4203      0.174     -2.413      0.016      -0.762      -0.079
+knocked_down_per_sec_difference                              29.3337     10.396      2.822      0.005       8.958      49.709
+opponent_significant_strikes_landed_per_sec_difference       -6.5460      1.461     -4.482      0.000      -9.409      -3.683
+opponent_significant_strikes_attempted_per_sec_difference     0.3750      0.833      0.450      0.653      -1.258       2.008
+opponent_takedown_attempted_per_sec_difference               33.0210      6.607      4.998      0.000      20.072      45.970
+opponent_takedown_landed_per_sec_difference                  -7.2603     14.719     -0.493      0.622     -36.108      21.587
+opponent_strike_landed_to_head_per_sec_difference            -7.9601      9.424     -0.845      0.398     -26.431      10.511
+opponent_strike_landed_to_body_per_sec_difference            -3.8353     12.592     -0.305      0.761     -28.515      20.845
+opponent_strike_landed_to_leg_per_sec_difference             14.3205     11.465      1.249      0.212      -8.151      36.792
+opponent_submission_attempt_per_sec_difference               15.1732     11.510      1.318      0.187      -7.386      37.732
+opponent_control_per_sec_difference                          -0.8502      0.194     -4.394      0.000      -1.229      -0.471
+fighter_elo_before                                            0.0020      0.001      3.603      0.000       0.001       0.003
+opponent_elo_before                                          -0.0020      0.001     -3.692      0.000      -0.003      -0.001
+stance_combo_Open Stance_Southpaw                             0.0631      1.365      0.046      0.963      -2.612       2.738
+stance_combo_Orthodox_Open Stance                            -0.3196      1.165     -0.274      0.784      -2.603       1.963
+stance_combo_Orthodox_Orthodox                               -0.3561      0.917     -0.388      0.698      -2.154       1.442
+stance_combo_Orthodox_Southpaw                               -0.4703      0.919     -0.512      0.609      -2.271       1.331
+stance_combo_Orthodox_Switch                                 -0.4119      0.925     -0.445      0.656      -2.224       1.401
+stance_combo_Southpaw_Open Stance                            -0.5357      1.707     -0.314      0.754      -3.882       2.811
+stance_combo_Southpaw_Orthodox                               -0.2338      0.919     -0.255      0.799      -2.034       1.567
+stance_combo_Southpaw_Southpaw                               -0.5001      0.924     -0.541      0.588      -2.311       1.311
+stance_combo_Southpaw_Switch                                 -0.6575      0.942     -0.698      0.485      -2.504       1.189
+stance_combo_Switch_Orthodox                                 -0.2628      0.925     -0.284      0.776      -2.075       1.550
+stance_combo_Switch_Southpaw                                 -0.3300      0.941     -0.351      0.726      -2.174       1.514
+stance_combo_Switch_Switch                                   -0.2824      0.984     -0.287      0.774      -2.211       1.646
+=============================================================================================================================
+
+AUC: 0.6350275566442131
+Accuracy: 0.5929176755447942

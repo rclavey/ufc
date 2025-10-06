@@ -1,0 +1,29 @@
+Logistic Regression Model Summary
+
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                 winner   No. Observations:                  750
+Model:                          Logit   Df Residuals:                      741
+Method:                           MLE   Df Model:                            8
+Date:                Wed, 25 Dec 2024   Pseudo R-squ.:                  0.3725
+Time:                        23:44:42   Log-Likelihood:                -326.15
+converged:                       True   LL-Null:                       -519.79
+Covariance Type:            nonrobust   LLR p-value:                 9.780e-79
+================================================================================================
+                                   coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+const                           -5.6528      2.068     -2.733      0.006      -9.706      -1.599
+base_logistic_score             -2.0629      2.766     -0.746      0.456      -7.485       3.359
+style_matchup_score             -4.0469      1.413     -2.864      0.004      -6.816      -1.278
+moving_avg_3_score               5.1244      6.077      0.843      0.399      -6.787      17.035
+moving_avg_5_score              -3.2948      3.717     -0.886      0.375     -10.580       3.990
+moving_avg_7_score               1.0787      1.890      0.571      0.568      -2.625       4.782
+moving_avg_10_score              5.8293      0.595      9.792      0.000       4.662       6.996
+gradient_boost_score            11.1975      1.663      6.733      0.000       7.938      14.457
+multi_layer_perceptron_score    -2.0401      2.850     -0.716      0.474      -7.627       3.547
+================================================================================================
+
+AUC (test): 0.8581535471331387
+Accuracy (test): 0.7919254658385093
+AUC (full): 0.870818028306321
+Accuracy (full): 0.7966417910447762

@@ -1,0 +1,44 @@
+Gradient Boosting Model Summary
+
+AUC: 0.6217981122876548
+Accuracy: 0.5885591924135821
+
+Feature Importances:
+fighter_age_difference: 0.21019500757918166
+opponent_significant_strikes_landed_per_sec_difference: 0.09757017463246263
+fighter_elo_before_difference: 0.08331623936158188
+opponent_control_per_sec_difference: 0.06902169589918558
+fighter_elo_before: 0.047866512938806186
+opponent_takedown_attempted_per_sec_difference: 0.04552756855990417
+takedown_landed_per_sec_difference: 0.04246061939941522
+opponent_elo_before: 0.04208728638474756
+strike_landed_to_head_per_sec_difference: 0.038179108471287936
+takedown_attempted_per_sec_difference: 0.03801555303644517
+opponent_strike_landed_to_leg_per_sec_difference: 0.03794084662764105
+opponent_elo_before_difference: 0.03367094721172595
+strike_landed_to_leg_per_sec_difference: 0.02929333763344305
+opponent_submission_attempt_per_sec_difference: 0.020576365708045666
+knockdowns_per_sec_difference: 0.01663022301573249
+significant_strikes_landed_per_sec_difference: 0.016542271669440157
+strike_landed_to_body_per_sec_difference: 0.015834052664959974
+opponent_takedown_landed_per_sec_difference: 0.015055849118810815
+control_per_sec_difference: 0.013907822450475785
+opponent_significant_strikes_attempted_per_sec_difference: 0.013803094629239931
+opponent_strike_landed_to_head_per_sec_difference: 0.013443766274893153
+opponent_strike_landed_to_body_per_sec_difference: 0.010737853248885978
+knocked_down_per_sec_difference: 0.010285449261512977
+significant_strikes_attempted_per_sec_difference: 0.009046231289309618
+submission_attempt_per_sec_difference: 0.008677179985150782
+stance_combo_Southpaw_Orthodox: 0.005051835433750098
+stance_combo_Southpaw_Switch: 0.0038469098254366382
+age_difference_difference: 0.0037296849151350984
+stance_combo_Orthodox_Southpaw: 0.0029903261057772014
+stance_combo_Switch_Orthodox: 0.0026783610562567963
+stance_combo_Orthodox_Switch: 0.0013347236627164287
+stance_combo_Orthodox_Orthodox: 0.0006831019486423298
+stance_combo_Open Stance_Southpaw: 0.0
+stance_combo_Orthodox_Open Stance: 0.0
+stance_combo_Southpaw_Open Stance: 0.0
+stance_combo_Southpaw_Southpaw: 0.0
+stance_combo_Switch_Southpaw: 0.0
+stance_combo_Switch_Switch: 0.0

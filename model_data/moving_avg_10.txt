@@ -1,0 +1,99 @@
+Logistic Regression Model Summary
+
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                 winner   No. Observations:                 1144
+Model:                          Logit   Df Residuals:                     1063
+Method:                           MLE   Df Model:                           80
+Date:                Sun, 05 Oct 2025   Pseudo R-squ.:                  0.2726
+Time:                        08:43:18   Log-Likelihood:                -576.58
+converged:                       True   LL-Null:                       -792.71
+Covariance Type:            nonrobust   LLR p-value:                 9.241e-50
+=====================================================================================================================================
+                                                                        coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------------------------
+const                                                                -0.0621      0.072     -0.863      0.388      -0.203       0.079
+moving_avg_3_knockdowns_per_sec_diff                               1193.6827    286.894      4.161      0.000     631.380    1755.985
+moving_avg_3_significant_strikes_landed_per_sec_diff                 79.9851     32.203      2.484      0.013      16.868     143.102
+moving_avg_3_significant_strikes_attempted_per_sec_diff               7.9245     20.540      0.386      0.700     -32.334      48.183
+moving_avg_3_takedown_attempted_per_sec_diff                        -10.3444    183.340     -0.056      0.955    -369.684     348.996
+moving_avg_3_takedown_landed_per_sec_diff                          1357.7910    380.652      3.567      0.000     611.727    2103.855
+moving_avg_3_strike_landed_to_head_per_sec_diff                   -1729.3201    336.851     -5.134      0.000   -2389.536   -1069.104
+moving_avg_3_strike_landed_to_body_per_sec_diff                    -166.4786    405.614     -0.410      0.681    -961.467     628.510
+moving_avg_3_strike_landed_to_leg_per_sec_diff                     -901.9682    303.366     -2.973      0.003   -1496.555    -307.381
+moving_avg_3_submission_attempt_per_sec_diff                        642.8219    331.870      1.937      0.053      -7.631    1293.275
+moving_avg_3_control_per_sec_diff                                     8.6863      4.757      1.826      0.068      -0.638      18.010
+moving_avg_3_knocked_down_per_sec_diff                              -24.8004    311.979     -0.079      0.937    -636.268     586.667
+moving_avg_3_opponent_significant_strikes_landed_per_sec_diff       -87.8884     30.449     -2.886      0.004    -147.567     -28.210
+moving_avg_3_opponent_significant_strikes_attempted_per_sec_diff     32.1120     18.630      1.724      0.085      -4.402      68.626
+moving_avg_3_opponent_takedown_attempted_per_sec_diff               351.3367    138.324      2.540      0.011      80.228     622.446
+moving_avg_3_opponent_takedown_landed_per_sec_diff                 1087.2518    392.312      2.771      0.006     318.334    1856.169
+moving_avg_3_opponent_strike_landed_to_head_per_sec_diff            430.6608    332.671      1.295      0.195    -221.363    1082.685
+moving_avg_3_opponent_strike_landed_to_body_per_sec_diff            135.6926    387.159      0.350      0.726    -623.125     894.510
+moving_avg_3_opponent_strike_landed_to_leg_per_sec_diff             754.1007    401.828      1.877      0.061     -33.467    1541.668
+moving_avg_3_opponent_submission_attempt_per_sec_diff               312.4936    430.895      0.725      0.468    -532.046    1157.033
+moving_avg_3_opponent_control_per_sec_diff                          -26.1883      5.566     -4.705      0.000     -37.098     -15.279
+moving_avg_5_knockdowns_per_sec_diff                               -385.1933    219.449     -1.755      0.079    -815.304      44.918
+moving_avg_5_significant_strikes_landed_per_sec_diff                  0.0001     29.168   4.96e-06      1.000     -57.168      57.169
+moving_avg_5_significant_strikes_attempted_per_sec_diff              -4.0541     18.813     -0.215      0.829     -40.928      32.819
+moving_avg_5_takedown_attempted_per_sec_diff                        191.3111    151.454      1.263      0.207    -105.533     488.156
+moving_avg_5_takedown_landed_per_sec_diff                           -34.4580    322.056     -0.107      0.915    -665.676     596.760
+moving_avg_5_strike_landed_to_head_per_sec_diff                     120.1454    267.383      0.449      0.653    -403.915     644.206
+moving_avg_5_strike_landed_to_body_per_sec_diff                    1066.8192    419.788      2.541      0.011     244.049    1889.589
+moving_avg_5_strike_landed_to_leg_per_sec_diff                      750.3254    245.966      3.051      0.002     268.242    1232.409
+moving_avg_5_submission_attempt_per_sec_diff                       -474.7188    266.728     -1.780      0.075    -997.497      48.059
+moving_avg_5_control_per_sec_diff                                    -8.7999      4.043     -2.176      0.030     -16.725      -0.875
+moving_avg_5_knocked_down_per_sec_diff                             -806.2326    263.431     -3.061      0.002   -1322.547    -289.918
+moving_avg_5_opponent_significant_strikes_landed_per_sec_diff        14.3877     27.076      0.531      0.595     -38.679      67.455
+moving_avg_5_opponent_significant_strikes_attempted_per_sec_diff    -24.1577     15.334     -1.575      0.115     -54.212       5.897
+moving_avg_5_opponent_takedown_attempted_per_sec_diff              -269.9929    114.243     -2.363      0.018    -493.905     -46.081
+moving_avg_5_opponent_takedown_landed_per_sec_diff                 -138.2577    308.795     -0.448      0.654    -743.486     466.970
+moving_avg_5_opponent_strike_landed_to_head_per_sec_diff            181.6002    264.531      0.686      0.492    -336.870     700.071
+moving_avg_5_opponent_strike_landed_to_body_per_sec_diff           -968.3858    414.182     -2.338      0.019   -1780.168    -156.604
+moving_avg_5_opponent_strike_landed_to_leg_per_sec_diff            -414.5282    344.709     -1.203      0.229   -1090.145     261.089
+moving_avg_5_opponent_submission_attempt_per_sec_diff             -1497.7961    367.705     -4.073      0.000   -2218.484    -777.108
+moving_avg_5_opponent_control_per_sec_diff                           14.5426      4.528      3.212      0.001       5.668      23.417
+moving_avg_7_knockdowns_per_sec_diff                               -156.6191    130.985     -1.196      0.232    -413.345     100.107
+moving_avg_7_significant_strikes_landed_per_sec_diff                 -3.8712     17.814     -0.217      0.828     -38.785      31.043
+moving_avg_7_significant_strikes_attempted_per_sec_diff               7.5540     11.435      0.661      0.509     -14.858      29.966
+moving_avg_7_takedown_attempted_per_sec_diff                        -91.7676    101.293     -0.906      0.365    -290.298     106.763
+moving_avg_7_takedown_landed_per_sec_diff                          -243.4684    205.325     -1.186      0.236    -645.897     158.960
+moving_avg_7_strike_landed_to_head_per_sec_diff                     192.1500    171.410      1.121      0.262    -143.808     528.108
+moving_avg_7_strike_landed_to_body_per_sec_diff                    -584.8269    226.942     -2.577      0.010   -1029.626    -140.028
+moving_avg_7_strike_landed_to_leg_per_sec_diff                     -473.0192    178.995     -2.643      0.008    -823.843    -122.195
+moving_avg_7_submission_attempt_per_sec_diff                        392.2218    156.040      2.514      0.012      86.388     698.055
+moving_avg_7_control_per_sec_diff                                    -1.5071      2.453     -0.614      0.539      -6.315       3.301
+moving_avg_7_knocked_down_per_sec_diff                              515.8908    164.204      3.142      0.002     194.057     837.724
+moving_avg_7_opponent_significant_strikes_landed_per_sec_diff       -23.8447     17.328     -1.376      0.169     -57.807      10.117
+moving_avg_7_opponent_significant_strikes_attempted_per_sec_diff     19.0499      9.674      1.969      0.049       0.088      38.011
+moving_avg_7_opponent_takedown_attempted_per_sec_diff               119.6340     75.921      1.576      0.115     -29.168     268.436
+moving_avg_7_opponent_takedown_landed_per_sec_diff                 -212.4312    201.091     -1.056      0.291    -606.563     181.700
+moving_avg_7_opponent_strike_landed_to_head_per_sec_diff           -290.9244    164.588     -1.768      0.077    -613.511      31.663
+moving_avg_7_opponent_strike_landed_to_body_per_sec_diff            547.3506    267.759      2.044      0.041      22.553    1072.148
+moving_avg_7_opponent_strike_landed_to_leg_per_sec_diff             190.5092    222.760      0.855      0.392    -246.093     627.111
+moving_avg_7_opponent_submission_attempt_per_sec_diff               600.6458    219.538      2.736      0.006     170.360    1030.932
+moving_avg_7_opponent_control_per_sec_diff                           -4.9660      2.588     -1.919      0.055     -10.038       0.106
+moving_avg_10_knockdowns_per_sec_diff                               150.3377     52.305      2.874      0.004      47.822     252.853
+moving_avg_10_significant_strikes_landed_per_sec_diff                -6.2360      6.574     -0.949      0.343     -19.121       6.649
+moving_avg_10_significant_strikes_attempted_per_sec_diff              5.0662      4.373      1.159      0.247      -3.504      13.636
+moving_avg_10_takedown_attempted_per_sec_diff                       -69.5199     39.088     -1.779      0.075    -146.130       7.091
+moving_avg_10_takedown_landed_per_sec_diff                          141.0160     67.923      2.076      0.038       7.889     274.143
+moving_avg_10_strike_landed_to_head_per_sec_diff                   -194.1793     66.214     -2.933      0.003    -323.956     -64.402
+moving_avg_10_strike_landed_to_body_per_sec_diff                   -374.1288    109.796     -3.408      0.001    -589.324    -158.933
+moving_avg_10_strike_landed_to_leg_per_sec_diff                     251.3387    100.720      2.495      0.013      53.932     448.746
+moving_avg_10_submission_attempt_per_sec_diff                        27.3034     53.378      0.512      0.609     -77.316     131.922
+moving_avg_10_control_per_sec_diff                                    3.4388      0.930      3.697      0.000       1.615       5.262
+moving_avg_10_knocked_down_per_sec_diff                              -5.0669     73.253     -0.069      0.945    -148.640     138.506
+moving_avg_10_opponent_significant_strikes_landed_per_sec_diff       10.4330      7.410      1.408      0.159      -4.090      24.956
+moving_avg_10_opponent_significant_strikes_attempted_per_sec_diff    -7.2633      3.902     -1.861      0.063     -14.911       0.385
+moving_avg_10_opponent_takedown_attempted_per_sec_diff              -39.8198     30.274     -1.315      0.188     -99.155      19.515
+moving_avg_10_opponent_takedown_landed_per_sec_diff                 226.0265     81.553      2.772      0.006      66.185     385.868
+moving_avg_10_opponent_strike_landed_to_head_per_sec_diff            73.0469     58.447      1.250      0.211     -41.508     187.602
+moving_avg_10_opponent_strike_landed_to_body_per_sec_diff           118.2340     80.432      1.470      0.142     -39.410     275.878
+moving_avg_10_opponent_strike_landed_to_leg_per_sec_diff             82.7317     71.613      1.155      0.248     -57.628     223.091
+moving_avg_10_opponent_submission_attempt_per_sec_diff               12.9273     64.145      0.202      0.840    -112.794     138.648
+moving_avg_10_opponent_control_per_sec_diff                           0.7239      1.017      0.712      0.477      -1.269       2.717
+=====================================================================================================================================
+
+AUC: 0.8295804794520548
+Accuracy: 0.7438811188811189

@@ -1,0 +1,29 @@
+Master Model Summary
+
+Uses min fighter/opponent fights to select scenario.
+
+Total rows evaluated: 8306
+AUC (full): 0.7123859038134926
+Accuracy (full): 0.6246087165904166
+
+Scenario usage and performance:
+
+Scenario: over10
+Used 1454 times.
+AUC (scenario): 0.8173846025662389
+Accuracy (scenario): 0.7152682255845942
+
+Scenario: 7to10
+Used 1696 times.
+AUC (scenario): 0.7495297587578954
+Accuracy (scenario): 0.6533018867924528
+
+Scenario: 5to7
+Used 1919 times.
+AUC (scenario): 0.6780027119586948
+Accuracy (scenario): 0.6003126628452319
+
+Scenario: 3to5
+Used 3237 times.
+AUC (scenario): 0.6525032938076416
+Accuracy (scenario): 0.5832561013283905

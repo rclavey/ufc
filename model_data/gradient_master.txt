@@ -1,0 +1,63 @@
+Gradient Master Model Summary
+
+MASTER MODEL (TEST SET):
+AUC (test): 0.78440327352033
+Accuracy (test): 0.710455764075067
+
+MASTER MODEL (FULL DATA):
+AUC (full): 0.8406563274333706
+Accuracy (full): 0.7530168946098149
+
+SCENARIO USAGE AND PERFORMANCE:
+
+Scenario: 3to5
+  AUC (train/full): 0.8221742864693447
+  Accuracy (train/full): 0.7373563218390805
+  AUC (test): 0.7954841542326156
+  Accuracy (test): 0.7064343163538874
+  Test set size: 746
+
+Scenario: 5to7
+  AUC (train/full): 0.860925160466445
+  Accuracy (train/full): 0.7763519706691109
+  AUC (test): 0.7680331541218639
+  Accuracy (test): 0.6825726141078838
+  Test set size: 482
+
+Scenario: 7to10
+  AUC (train/full): 0.8821589725789657
+  Accuracy (train/full): 0.7790868924889544
+  AUC (test): 0.8174729799279464
+  Accuracy (test): 0.7132616487455197
+  Test set size: 279
+
+Scenario: over10
+  AUC (train/full): 0.9206924315619968
+  Accuracy (train/full): 0.83
+  AUC (test): 0.8580228365384615
+  Accuracy (test): 0.7672413793103449
+  Test set size: 116
+
+Binning results (Master Model - TEST):
+Bin 0.0-0.1: 8.62% wins (5/58)
+Bin 0.1-0.2: 19.80% wins (20/101)
+Bin 0.2-0.3: 34.25% wins (25/73)
+Bin 0.3-0.4: 50.00% wins (33/66)
+Bin 0.4-0.5: 40.68% wins (24/59)
+Bin 0.5-0.6: 51.25% wins (41/80)
+Bin 0.6-0.7: 70.45% wins (62/88)
+Bin 0.7-0.8: 70.51% wins (55/78)
+Bin 0.8-0.9: 85.71% wins (78/91)
+Bin 0.9-1.0: 84.62% wins (44/52)
+
+Binning results (Master Model - FULL):
+Bin 0.0-0.1: 3.85% wins (8/208)
+Bin 0.1-0.2: 13.11% wins (40/305)
+Bin 0.2-0.3: 26.72% wins (70/262)
+Bin 0.3-0.4: 39.17% wins (94/240)
+Bin 0.4-0.5: 46.90% wins (106/226)
+Bin 0.5-0.6: 51.05% wins (121/237)
+Bin 0.6-0.7: 68.80% wins (183/266)
+Bin 0.7-0.8: 79.09% wins (208/263)
+Bin 0.8-0.9: 89.04% wins (260/292)
+Bin 0.9-1.0: 94.65% wins (177/187)

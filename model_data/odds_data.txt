@@ -1,0 +1,107 @@
+Odds Analysis Results
+
+Scenario usage and performance:
+
+Scenario: All data
+Used 5541 times.
+Accuracy: 0.6401
+AUC: 0.6959
+
+Scenario: ≥3 fights (both)
+Used 3132 times.
+Accuracy: 0.6169
+AUC: 0.6691
+
+Scenario: 3to5
+Used 1568 times.
+Accuracy: 0.6110
+AUC: 0.6572
+
+Scenario: 5to7
+Used 853 times.
+Accuracy: 0.6319
+AUC: 0.7036
+
+Scenario: 7to10
+Used 574 times.
+Accuracy: 0.6150
+AUC: 0.6494
+
+Scenario: over10
+Used 137 times.
+Accuracy: 0.5985
+AUC: 0.6592
+
+Binning results:
+
+Binning results (All data):
+Bin 0.0-0.1: 44.44% wins (8/18)
+Bin 0.1-0.2: 13.95% wins (6/43)
+Bin 0.2-0.3: 20.65% wins (95/460)
+Bin 0.3-0.4: 34.49% wins (328/951)
+Bin 0.4-0.5: 42.45% wins (399/940)
+Bin 0.5-0.6: 51.62% wins (542/1050)
+Bin 0.6-0.7: 61.52% wins (633/1029)
+Bin 0.7-0.8: 73.46% wins (609/829)
+Bin 0.8-0.9: 84.58% wins (170/201)
+Bin 0.9-1.0: 85.00% wins (17/20)
+
+Binning results (≥3 fights (both)):
+Bin 0.0-0.1: 0.00% wins (0/3)
+Bin 0.1-0.2: 23.81% wins (5/21)
+Bin 0.2-0.3: 23.25% wins (53/228)
+Bin 0.3-0.4: 37.21% wins (195/524)
+Bin 0.4-0.5: 41.58% wins (237/570)
+Bin 0.5-0.6: 49.52% wins (308/622)
+Bin 0.6-0.7: 59.06% wins (378/640)
+Bin 0.7-0.8: 71.88% wins (299/416)
+Bin 0.8-0.9: 85.11% wins (80/94)
+Bin 0.9-1.0: 78.57% wins (11/14)
+
+Binning results (3to5):
+Bin 0.0-0.1: No data
+Bin 0.1-0.2: 30.00% wins (3/10)
+Bin 0.2-0.3: 26.42% wins (28/106)
+Bin 0.3-0.4: 38.37% wins (99/258)
+Bin 0.4-0.5: 42.20% wins (119/282)
+Bin 0.5-0.6: 51.56% wins (165/320)
+Bin 0.6-0.7: 57.58% wins (190/330)
+Bin 0.7-0.8: 73.21% wins (153/209)
+Bin 0.8-0.9: 80.43% wins (37/46)
+Bin 0.9-1.0: 85.71% wins (6/7)
+
+Binning results (5to7):
+Bin 0.0-0.1: 0.00% wins (0/3)
+Bin 0.1-0.2: 14.29% wins (1/7)
+Bin 0.2-0.3: 17.57% wins (13/74)
+Bin 0.3-0.4: 31.72% wins (46/145)
+Bin 0.4-0.5: 43.90% wins (72/164)
+Bin 0.5-0.6: 46.39% wins (77/166)
+Bin 0.6-0.7: 60.90% wins (95/156)
+Bin 0.7-0.8: 73.21% wins (82/112)
+Bin 0.8-0.9: 95.45% wins (21/22)
+Bin 0.9-1.0: 75.00% wins (3/4)
+
+Binning results (7to10):
+Bin 0.0-0.1: No data
+Bin 0.1-0.2: 50.00% wins (1/2)
+Bin 0.2-0.3: 27.50% wins (11/40)
+Bin 0.3-0.4: 40.20% wins (41/102)
+Bin 0.4-0.5: 36.00% wins (36/100)
+Bin 0.5-0.6: 49.51% wins (51/103)
+Bin 0.6-0.7: 61.16% wins (74/121)
+Bin 0.7-0.8: 65.43% wins (53/81)
+Bin 0.8-0.9: 81.82% wins (18/22)
+Bin 0.9-1.0: 66.67% wins (2/3)
+
+Binning results (over10):
+Bin 0.0-0.1: No data
+Bin 0.1-0.2: 0.00% wins (0/2)
+Bin 0.2-0.3: 12.50% wins (1/8)
+Bin 0.3-0.4: 47.37% wins (9/19)
+Bin 0.4-0.5: 41.67% wins (10/24)
+Bin 0.5-0.6: 45.45% wins (15/33)
+Bin 0.6-0.7: 57.58% wins (19/33)
+Bin 0.7-0.8: 78.57% wins (11/14)
+Bin 0.8-0.9: 100.00% wins (4/4)
+Bin 0.9-1.0: No data

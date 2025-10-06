@@ -1,0 +1,28 @@
+Logistic Regression Model Summary
+
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                 winner   No. Observations:                 1723
+Model:                          Logit   Df Residuals:                     1715
+Method:                           MLE   Df Model:                            7
+Date:                Wed, 25 Dec 2024   Pseudo R-squ.:                  0.2667
+Time:                        23:44:42   Log-Likelihood:                -875.49
+converged:                       True   LL-Null:                       -1193.9
+Covariance Type:            nonrobust   LLR p-value:                2.988e-133
+================================================================================================
+                                   coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+const                           -6.7842      0.988     -6.864      0.000      -8.721      -4.847
+base_logistic_score             -3.5597      1.512     -2.354      0.019      -6.524      -0.596
+style_matchup_score             -1.0790      0.828     -1.303      0.192      -2.702       0.544
+moving_avg_3_score               2.4933      2.763      0.902      0.367      -2.922       7.909
+moving_avg_5_score              -0.4810      1.567     -0.307      0.759      -3.552       2.590
+moving_avg_7_score               4.8515      0.701      6.920      0.000       3.477       6.226
+gradient_boost_score             9.7061      0.968     10.030      0.000       7.809      11.603
+multi_layer_perceptron_score     1.7801      1.575      1.131      0.258      -1.306       4.866
+================================================================================================
+
+AUC (test): 0.8152814423922603
+Accuracy (test): 0.7401894451962111
+AUC (full): 0.8256959300636505
+Accuracy (full): 0.7481722177091795
