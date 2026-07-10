@@ -1,12 +1,14 @@
-import pandas as pd
-import numpy as np
+import os
 import pickle
-from sklearn.preprocessing import StandardScaler
+
+import numpy as np
+import pandas as pd
 from sklearn.cluster import KMeans
-from tensorflow.keras.layers import Input, Dense
+from sklearn.metrics import silhouette_score
+from sklearn.preprocessing import StandardScaler
+from tensorflow.keras.layers import Dense, Input
 from tensorflow.keras.models import Model
 from tensorflow.keras.optimizers import Adam
-import os
 
 def main():
     # ---------------------------
@@ -32,13 +34,25 @@ def main():
     non_feature_columns = ['fighter','date','opponent','winner','win_type','fighter_stance','opponent_stance']
     numeric_df = df_last.drop(columns=[c for c in non_feature_columns if c in df_last.columns], errors='ignore')
 
+    # Use ONLY fighter-own rates for: strikes landed/sec, takedowns/sec, submissions/sec.
+    # This drops all other features (including opponent_*), simplifying the classifier signal.
+    allowed_features = [
+        'significant_strikes_landed_per_sec',
+        'takedown_landed_per_sec',
+        'submission_attempt_per_sec',
+    ]
+    keep_cols = [c for c in allowed_features if c in numeric_df.columns]
+    if not keep_cols:
+        raise ValueError("None of the required features found: " + ", ".join(allowed_features))
+    numeric_df = numeric_df[keep_cols].copy()
+
     if 'height_difference' in numeric_df.columns and numeric_df['height_difference'].dtype == 'O':
         numeric_df['height_difference'] = pd.to_numeric(numeric_df['height_difference'], errors='coerce')
 
     numeric_df = numeric_df.select_dtypes(include=[np.number]).dropna(axis=1, how='any')
     numeric_df = numeric_df.dropna(axis=0)
 
-    # Save the column order for later use
+    # Save the column order for later use (these are the fighter-only features)
     train_columns = numeric_df.columns.tolist()
 
     X = numeric_df.values
@@ -75,9 +89,11 @@ def main():
 
     X_embedded = encoder.predict(X_scaled)
 
-    n_clusters = 5
-    kmeans = KMeans(n_clusters=n_clusters, random_state=42)
-    kmeans.fit(X_embedded)
+    # ---------------------------
+    # Step 3b: Fixed cluster count = 3 (Wrestler / Striker / Grappler)
+    # ---------------------------
+    best_k = 3
+    best_kmeans = KMeans(n_clusters=best_k, random_state=42, n_init=10).fit(X_embedded)
 
     if not os.path.exists('models'):
         os.makedirs('models')
@@ -88,13 +104,14 @@ def main():
         pickle.dump(scaler, f)
 
     with open('models/kmeans.pkl', 'wb') as f:
-        pickle.dump(kmeans, f)
+        pickle.dump(best_kmeans, f)
 
     # Save the columns
     with open('models/columns.pkl', 'wb') as f:
         pickle.dump(train_columns, f)
 
-    print("Training completed and models saved.")
+    msg = f"Training completed. Using fixed clusters: k={best_k}. Models saved."
+    print(msg)
 
 if __name__ == '__main__':
     main()

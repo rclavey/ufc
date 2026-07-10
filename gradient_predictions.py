@@ -38,29 +38,14 @@ Steps:
 
 import os
 import sys
-import time
-import ssl
 import math
-import re
-import logging
 import datetime
-import requests
 import numpy as np
 import pandas as pd
 from lxml import html
-from difflib import SequenceMatcher
 import pickle  # We'll load each scenario's model + used_cols from a single .pkl
 
-# TEMPORARY MEASURE if SSL issues:
-ssl._create_default_https_context = ssl._create_unverified_context
-
-# BFS scraping with Selenium
-import undetected_chromedriver as uc
-from selenium_stealth import stealth
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
-import lxml.html
+from advanced_stats_scraper import get_response
 
 # Model scripts (unchanged)
 from base_logistic import main as base_main
@@ -127,146 +112,229 @@ def american_to_prob(american: int) -> float:
         return 0.0
 
 
-################################################################
-# BFS In-memory scraper
-################################################################
-class InlineBestFightOddsScraper:
-    """
-    We'll do BFS searching in memory, returning a DataFrame with:
-      fighter_lower, date, opponent_lower,
-      odds_probability, opponent_odds_probability
+Z_SCORES = {
+    "90": 1.6448536269514722,
+    "95": 1.959963984540054,
+    "99": 2.5758293035489004,
+}
 
-    We specifically parse the opening odds from:
-      /html/body/div[3]/div/div[1]/div/div[2]/div/div/table/tbody/tr[2]/td[1]/span  (fighter)
-      /html/body/div[3]/div/div[1]/div/div[2]/div/div/table/tbody/tr[3]/td[1]/span  (opponent)
-    Then we add reversed rows so merges handle (opponent->fighter).
-    """
-    def __init__(self, upcoming_df):
-        self.df = upcoming_df.copy()
 
-        # Overwrite debugging file for BFS logs
-        with open(DEBUG_FILE,"w") as dbg:
-            dbg.write("=== BFS Debug Log ===\n")
-            dbg.write(f"Init with upcoming fights:\n{self.df}\n")
-
-        opts = uc.ChromeOptions()
-        opts.add_argument("--no-sandbox")
-        opts.add_argument("--disable-gpu")
-        opts.add_argument("--disable-dev-shm-usage")
-
-        user_agent = (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-            "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/112.0.5615.137 Safari/537.36"
-        )
-        opts.add_argument(f"user-agent={user_agent}")
-
-        self.driver = uc.Chrome(options=opts)
-        self.driver.set_page_load_timeout(30)
-        stealth(
-            self.driver,
-            languages=["en-US","en"],
-            vendor="Google Inc.",
-            platform="Win32",
-            webgl_vendor="Intel Inc.",
-            renderer="Intel Iris OpenGL Engine",
-            fix_hairline=True,
-        )
-
-    def __del__(self):
+def coerce_numeric(value):
+    """Return float(value) if available, otherwise None (treating 'nef' as missing)."""
+    if value is None:
+        return None
+    if isinstance(value, str):
+        val = value.strip()
+        if val.lower() == "nef" or val == "":
+            return None
         try:
-            self.driver.quit()
-        except:
-            pass
+            return float(val)
+        except ValueError:
+            return None
+    try:
+        if pd.isna(value):
+            return None
+    except TypeError:
+        pass
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return None
 
-    def run(self):
-        self.df["fighter_lower"]  = self.df["fighter"].str.lower().str.strip()
-        self.df["opponent_lower"] = self.df["opponent"].str.lower().str.strip()
 
-        BFS_rows = []
-        visited = set()
+def score_available(value) -> bool:
+    """True when a model score exists (not 'nef' and not NaN)."""
+    return coerce_numeric(value) is not None
 
-        for _, row in self.df.iterrows():
-            f_name = row["fighter_lower"]
-            if f_name in visited:
-                continue
-            visited.add(f_name)
 
-            debug_log(f"\n[BFS Searching for => {f_name}]")
-            search_url = f"https://www.bestfightodds.com/search?query={f_name}"
-            self.driver.get(search_url)
-            time.sleep(2)
+def compute_confidence_intervals(prob, scenario_key, sample_sizes):
+    """Normal-approximation CIs around the model probability using scenario sample size."""
+    n = sample_sizes.get(scenario_key)
+    if not n or n <= 0:
+        return None
+    p = min(max(prob, 1e-6), 1 - 1e-6)
+    se = math.sqrt(p * (1 - p) / n)
+    intervals = {}
+    for label, z in Z_SCORES.items():
+        lower = max(0.0, p - z * se)
+        upper = min(1.0, p + z * se)
+        intervals[label] = (lower, upper)
+    return intervals
 
-            page_html = self.driver.page_source
-            if "No matching fighters or events found" in page_html:
-                debug_log(f"No BFS match => skipping {f_name}")
-                continue
 
-            # If not direct => try link
-            cur_url = self.driver.current_url
-            if ("/fighters/" not in cur_url) or ("Showing results for search query" in page_html):
-                try:
-                    table_elem = WebDriverWait(self.driver, 5).until(
-                        EC.presence_of_element_located((By.XPATH,"//table[@class='content-list']"))
-                    )
-                    link_elems = table_elem.find_elements(By.XPATH,".//tr/td/a")
-                    if link_elems:
-                        link_elems[0].click()
-                        time.sleep(1)
-                except:
-                    debug_log(f"No BFS link => skip fighter {f_name}")
-                    continue
+def load_scenario_sample_sizes(pick_scenario_func, scenario_names):
+    """Count historical rows per scenario to back confidence intervals."""
+    stats = {sn: 0 for sn in scenario_names}
+    try:
+        hist_df = pd.read_csv("master_data.csv")
+    except FileNotFoundError:
+        return stats
 
-            # parse xpaths
-            try:
-                f_span = WebDriverWait(self.driver, 5).until(
-                    EC.presence_of_element_located(
-                        (By.XPATH, "/html/body/div[3]/div/div[1]/div/div[2]/div/div/table/tbody/tr[2]/td[1]/span")
-                    )
-                )
-                o_span = WebDriverWait(self.driver, 5).until(
-                    EC.presence_of_element_located(
-                        (By.XPATH, "/html/body/div[3]/div/div[1]/div/div[2]/div/div/table/tbody/tr[3]/td[1]/span")
-                    )
-                )
-                f_odds_str = f_span.text.strip()
-                o_odds_str = o_span.text.strip()
+    # Attempt to drop unusable rows early
+    for col in [
+        "moving_avg_3_score",
+        "moving_avg_5_score",
+        "moving_avg_7_score",
+        "moving_avg_10_score",
+    ]:
+        if col in hist_df.columns:
+            hist_df[col] = pd.to_numeric(hist_df[col], errors="coerce")
 
-                debug_log(f" XPATH => first_fighter_odds='{f_odds_str}', second_fighter_odds='{o_odds_str}'")
+    hist_df["_scenario"] = hist_df.apply(pick_scenario_func, axis=1)
 
-                f_val = int(f_odds_str)
-                o_val = int(o_odds_str)
-                f_prob = american_odds_to_probability(f_val)  # decimal 0..1
-                o_prob = american_odds_to_probability(o_val)
+    for sn in scenario_names:
+        stats[sn] = int(hist_df["_scenario"].eq(sn).sum())
 
-                debug_log(f" => parsed fighterOdds={f_val}, oppOdds={o_val} => fighterProb={f_prob:.4f}, oppProb={o_prob:.4f}")
+    return stats
 
-            except:
-                debug_log(f"Cannot parse BFS xpaths => skip {f_name}")
-                continue
 
-            # attach BFS odds for all upcoming fights with fighter_lower==f_name
-            sub_df = self.df[self.df["fighter_lower"]==f_name].copy()
-            for _, subrow in sub_df.iterrows():
-                BFS_rows.append({
-                    "fighter_lower":   f_name,
-                    "date":            str(subrow["date"].date()),
-                    "opponent_lower":  subrow["opponent_lower"],
-                    "odds_probability":       round(f_prob,4),
-                    "opponent_odds_probability": round(o_prob,4)
-                })
-                # reversed
-                BFS_rows.append({
-                    "fighter_lower":   subrow["opponent_lower"],
-                    "date":            str(subrow["date"].date()),
-                    "opponent_lower":  f_name,
-                    "odds_probability":       round(o_prob,4),
-                    "opponent_odds_probability": round(f_prob,4)
-                })
+def format_american(odds: int) -> str:
+    if odds in (99999, -99999):
+        return "N/A"
+    if odds == 0:
+        return "EVEN"
+    if odds > 0:
+        return f"+{odds}"
+    return str(odds)
 
-        if not BFS_rows:
-            return pd.DataFrame()
-        return pd.DataFrame(BFS_rows)
+
+def bucket_by_probability(prob):
+    if prob is None:
+        return "unknown"
+    if prob >= 0.9:
+        return "0.90-1.00"
+    if prob >= 0.8:
+        return "0.80-0.90"
+    if prob >= 0.7:
+        return "0.70-0.80"
+    if prob >= 0.6:
+        return "0.60-0.70"
+    if prob >= 0.5:
+        return "0.50-0.60"
+    if prob >= 0.4:
+        return "0.40-0.50"
+    if prob >= 0.3:
+        return "0.30-0.40"
+    if prob >= 0.2:
+        return "0.20-0.30"
+    if prob >= 0.1:
+        return "0.10-0.20"
+    return "0.00-0.10"
+
+
+BUCKET_ORDER = {
+    "0.90-1.00": 9,
+    "0.80-0.90": 8,
+    "0.70-0.80": 7,
+    "0.60-0.70": 6,
+    "0.50-0.60": 5,
+    "0.40-0.50": 4,
+    "0.30-0.40": 3,
+    "0.20-0.30": 2,
+    "0.10-0.20": 1,
+    "0.00-0.10": 0,
+    "unknown": -1,
+}
+
+
+def agreement_score(row, elo_lookup):
+    chosen = row['fighter']
+    opponent = row['opponent']
+    model_cols = [
+        'base_logistic_score','style_matchup_score','moving_avg_3_score',
+        'moving_avg_5_score','moving_avg_7_score','moving_avg_10_score',
+        'gradient_boost_score','multi_layer_perceptron_score'
+    ]
+    total_signals = len(model_cols) + 1  # include Elo signal
+    agreements = 0
+
+    for col in model_cols:
+        val = coerce_numeric(row.get(col))
+        if val is not None and val >= 0.5:
+            agreements += 1
+
+    elo_chosen = elo_lookup.get(chosen)
+    elo_opponent = elo_lookup.get(opponent)
+    elo_diff = None
+    if elo_chosen is not None and elo_opponent is not None:
+        elo_diff = elo_chosen - elo_opponent
+        if elo_diff >= 0:
+            agreements += 1
+
+    return agreements, total_signals, elo_diff
+
+def load_current_elos(cumulative_path="cumulative.csv", fallback_path="current_elo_ratings.csv"):
+    elos = {}
+    if os.path.exists(cumulative_path):
+        df = pd.read_csv(cumulative_path, usecols=["fighter", "date", "fighter_elo_after"])
+        if not df.empty:
+            df["date"] = pd.to_datetime(df["date"], errors="coerce")
+            df = df.dropna(subset=["date", "fighter_elo_after"])
+            df.sort_values(by=["fighter", "date"], inplace=True)
+            latest = df.drop_duplicates(subset=["fighter"], keep="last")
+            elos.update(
+                latest.set_index("fighter")["fighter_elo_after"].to_dict()
+            )
+
+    if os.path.exists(fallback_path):
+        fallback_df = pd.read_csv(fallback_path)
+        if {"fighter", "current_elo"}.issubset(fallback_df.columns):
+            fallback = (
+                fallback_df[["fighter", "current_elo"]]
+                .dropna(subset=["fighter", "current_elo"])
+                .set_index("fighter")["current_elo"]
+                .to_dict()
+            )
+            for fighter, elo in fallback.items():
+                elos.setdefault(fighter, elo)
+
+    return elos
+
+
+def load_fight_counts(cumulative_path="cumulative.csv"):
+    counts = {}
+    if not os.path.exists(cumulative_path):
+        return counts
+    df = pd.read_csv(cumulative_path, usecols=["fighter", "opponent", "date"])
+    if df.empty:
+        return counts
+
+    fighter_counts = df["fighter"].value_counts()
+    opponent_counts = df["opponent"].value_counts()
+    combined = fighter_counts.add(opponent_counts, fill_value=0)
+    combined = (combined / 2.0).round().astype(int)
+    counts.update(combined.to_dict())
+    return counts
+
+
+def elo_win_probability(elo_a: float, elo_b: float) -> float:
+    diff = elo_a - elo_b
+    return 1.0 / (1.0 + 10 ** (-diff / 400.0))
+
+
+def compute_elo_confidence(prob, fights_a, fights_b):
+    n = min(fights_a or 0, fights_b or 0)
+    if n <= 0:
+        return None
+    p = min(max(prob, 1e-6), 1 - 1e-6)
+    intervals = {}
+    for label, z in Z_SCORES.items():
+        lo, hi = wilson_interval(p, n, z)
+        intervals[label] = (lo, hi)
+    return intervals
+
+
+def wilson_interval(p_hat, n, z):
+    denominator = 1 + (z ** 2) / n
+    center = (p_hat + (z ** 2) / (2 * n)) / denominator
+    margin = (
+        z
+        * math.sqrt((p_hat * (1 - p_hat) / n) + ((z ** 2) / (4 * n ** 2)))
+        / denominator
+    )
+    lower = max(0.0, center - margin)
+    upper = min(1.0, center + margin)
+    return lower, upper
 
 
 ################################################################
@@ -276,25 +344,29 @@ def fetch_upcoming_fights():
     debug_log("[fetch_upcoming_fights] Checking UFCStats...")
 
     url = "http://www.ufcstats.com/statistics/events/upcoming"
-    resp = requests.get(url)
+    # UFCStats now serves a JavaScript proof-of-work challenge to plain HTTP
+    # clients. Reuse the scraper's challenge-aware session instead of treating
+    # that HTTP-200 challenge page as an empty upcoming-events page.
+    resp = get_response(url)
     tree = html.fromstring(resp.content)
-    event_links = tree.xpath('/html/body/section/div/div/div/div[2]/div/table/tbody/tr/td[1]/i/a/@href')
+    event_links = list(dict.fromkeys(
+        tree.xpath("//a[contains(@href, 'event-details')]/@href")
+    ))
 
     debug_log(f"Found event_links => {event_links}")
 
     if not event_links:
-        print("No upcoming events found (no event links).")
-        debug_log("No upcoming events => returning []")
-        return []
+        raise RuntimeError(
+            "UFCStats returned no upcoming event links. Existing prediction "
+            "outputs were not overwritten."
+        )
 
     upcoming_fights = []
+    seen_fights = set()
+    today = pd.Timestamp.now().normalize()
     for evt_url in event_links:
-        eresp = requests.get(evt_url)
+        eresp = get_response(evt_url)
         etree = html.fromstring(eresp.content)
-
-        debug_log("\n--- HTML for event link ---")
-        debug_log(eresp.text[:3000] + "...")
-        debug_log("--- End HTML ---")
 
         # Attempt to parse date from the first <li>
         li_el = etree.xpath('/html/body/section/div/div/div[1]/ul/li[1]')
@@ -314,52 +386,54 @@ def fetch_upcoming_fights():
         except:
             continue
 
-        fight_rows = etree.xpath('/html/body/section/div/div/table/tbody/tr')
+        # The upcoming page can briefly retain an event while UFCStats is
+        # moving it to completed results. Never send a past card to prediction.
+        if e_dt.normalize() < today:
+            debug_log(f"Skipping past event still on upcoming page: {evt_url}")
+            continue
+
+        # Select semantic fight rows instead of relying on the page's absolute
+        # div/table nesting, which UFCStats has changed in the past.
+        fight_rows = etree.xpath(
+            "//tr[contains(@class, 'b-fight-details__table-row')][@data-link]"
+        )
         debug_log(f"Fight Rows => {len(fight_rows)} for {evt_url}")
 
         for row in fight_rows:
-            f1_el = row.xpath('./td[2]/p[1]/a')
-            f2_el = row.xpath('./td[2]/p[2]/a')
-            if not f1_el or not f2_el:
+            fighter_links = row.xpath(
+                ".//td[2]//a[contains(@href, 'fighter-details')]"
+            )
+            if len(fighter_links) < 2:
                 continue
 
-            fighter_one_name = f1_el[0].text.strip()
-            fighter_two_name = f2_el[0].text.strip()
+            fighter_one_name = " ".join(fighter_links[0].text_content().split())
+            fighter_two_name = " ".join(fighter_links[1].text_content().split())
+            fight_key = (
+                e_dt.strftime("%Y-%m-%d"),
+                *sorted((fighter_one_name.casefold(), fighter_two_name.casefold())),
+            )
+            if fight_key in seen_fights:
+                continue
+            seen_fights.add(fight_key)
+
             upcoming_fights.append({
                 "fighter": fighter_one_name,
                 "opponent": fighter_two_name,
                 "date": e_dt
             })
 
-
+    if not upcoming_fights:
+        raise RuntimeError(
+            f"UFCStats listed {len(event_links)} upcoming events but no fight rows "
+            "could be parsed. Existing prediction outputs were not overwritten."
+        )
 
     debug_log(f"[fetch_upcoming_fights] final =>\n{upcoming_fights}")
     return upcoming_fights
 
 
 ################################################################
-# Step B: BFS in memory
-################################################################
-def scrape_odds_for_upcoming(upcoming_fights):
-    debug_log("\n[scrape_odds_for_upcoming] Starting BFS...")
-    if not upcoming_fights:
-        return pd.DataFrame()
-
-    df_up = pd.DataFrame(upcoming_fights)
-    scraper = InlineBestFightOddsScraper(df_up)
-    bfs_final = scraper.run()
-
-    if bfs_final.empty:
-        print("[WARN] BFS returned empty (no odds found).")
-        debug_log("BFS => empty.")
-    else:
-        debug_log(f"\nBFS results =>\n{bfs_final}")
-
-    return bfs_final
-
-
-################################################################
-# Step C: run model scripts in predictions mode
+# Step B: run model scripts in predictions mode
 ################################################################
 def run_all_scoring_scripts(fights_to_predict):
     print("[INFO] Running base_logistic...")
@@ -385,22 +459,13 @@ def main():
 
     # 2) Scrape upcoming fights
     upcoming_fights = fetch_upcoming_fights()
-    if not upcoming_fights:
-        with open("gradient_predictions.txt","w") as f:
-            f.write("No upcoming fights found.\n")
-        print("[WARN] No upcoming fights => done.")
-        return
-
-    # 3) BFS => parse odds
-    bfs_df = scrape_odds_for_upcoming(upcoming_fights)
-
-    # 4) Create predictions_data.csv
+    # 3) Create predictions_data.csv
     df_pred = pd.DataFrame(upcoming_fights)
     df_pred["date"] = pd.to_datetime(df_pred["date"], errors="coerce")
     df_pred["winner"] = 0  # unknown
     df_pred.to_csv("predictions_data.csv", index=False)
 
-    # 5) Build fights_to_predict + keyset
+    # 4) Build fights_to_predict + keyset
     fights_to_predict = []
     keyset = set()
     for _, row in df_pred.iterrows():
@@ -412,29 +477,14 @@ def main():
         fights_to_predict.append({"fighter": p1[0], "opponent": p1[1], "date": dt_str})
         fights_to_predict.append({"fighter": p2[0], "opponent": p2[1], "date": dt_str})
 
-    # 6) Run scripts => each updates predictions_data.csv
+    # 5) Run scripts => each updates predictions_data.csv
     run_all_scoring_scripts(fights_to_predict)
 
-    # 7) read final predictions_data.csv => BFS => aggregator
+    # 6) read final predictions_data.csv => aggregator
     final_pred = pd.read_csv("predictions_data.csv")
     final_pred["date"] = pd.to_datetime(final_pred["date"], errors="coerce")
 
-    if not bfs_df.empty:
-        bfs_df["date"] = pd.to_datetime(bfs_df["date"], errors="coerce")
-        final_pred["fighter_lower"]  = final_pred["fighter"].str.lower().str.strip()
-        final_pred["opponent_lower"] = final_pred["opponent"].str.lower().str.strip()
-
-        merged = pd.merge(
-            final_pred,
-            bfs_df,
-            on=["fighter_lower","date","opponent_lower"],
-            how="left"
-        )
-        merged.drop(columns=["fighter_lower","opponent_lower"], inplace=True, errors="ignore")
-    else:
-        merged = final_pred.copy()
-        merged["odds_probability"] = np.nan
-        merged["opponent_odds_probability"] = np.nan
+    merged = final_pred.copy()
 
     def mk_key(r):
         dt_s = r["date"].strftime("%Y-%m-%d") if pd.notna(r["date"]) else "2024-01-01"
@@ -444,7 +494,7 @@ def main():
     merged = merged[merged["_key"].isin(keyset)].copy()
     merged.drop(columns=["_key"], inplace=True, errors="ignore")
 
-    # 8) Load scenario .pkl
+    # 7) Load scenario .pkl
     scenario_names = ["3to5","5to7","7to10","over10"]
     scenario_models = {}
     scenario_cols   = {}
@@ -461,15 +511,19 @@ def main():
             scenario_cols[sn]   = []
 
     def pick_scenario(row):
-        if row.get("moving_avg_10_score","nef") != "nef":
+        if score_available(row.get("moving_avg_10_score")):
             return "over10"
-        elif row.get("moving_avg_7_score","nef") != "nef":
+        if score_available(row.get("moving_avg_7_score")):
             return "7to10"
-        elif row.get("moving_avg_5_score","nef") != "nef":
+        if score_available(row.get("moving_avg_5_score")):
             return "5to7"
-        elif row.get("moving_avg_3_score","nef") != "nef":
+        if score_available(row.get("moving_avg_3_score")):
             return "3to5"
         return None
+
+    scenario_sample_sizes = load_scenario_sample_sizes(pick_scenario, scenario_names)
+    current_elos = load_current_elos()
+    fight_counts = load_fight_counts()
 
     def aggregator_prob(row):
         sc = pick_scenario(row)
@@ -482,12 +536,8 @@ def main():
 
         vals=[]
         for c in cused:
-            val = row.get(c,"nef")
-            if val=="nef":
-                return "nef"
-            try:
-                val=float(val)
-            except:
+            val = coerce_numeric(row.get(c))
+            if val is None:
                 return "nef"
             vals.append(val)
         if not vals:
@@ -505,7 +555,6 @@ def main():
         "base_logistic_score","style_matchup_score",
         "moving_avg_3_score","moving_avg_5_score","moving_avg_7_score","moving_avg_10_score",
         "gradient_boost_score","multi_layer_perceptron_score",
-        "odds_probability","opponent_odds_probability",
         "final_prediction_score"
     ]
     for c in out_cols:
@@ -513,11 +562,22 @@ def main():
             merged[c] = "nef"
 
     merged.sort_values(by=["date","fighter","opponent"],ignore_index=True,inplace=True)
-    merged["date"] = merged["date"].dt.strftime("%Y-%m-%d")
-    final_df = merged[out_cols].copy()
-    final_df.to_csv("gradient_predictions.csv", index=False)
+    merged_for_csv = merged.copy()
+    merged_for_csv["__score_sort"] = merged_for_csv["final_prediction_score"].apply(
+        lambda v: coerce_numeric(v) if coerce_numeric(v) is not None else -1.0
+    )
+    merged_for_csv.sort_values(by="__score_sort", ascending=False, inplace=True)
+    merged_for_csv.drop(columns=["__score_sort"], inplace=True)
 
-    # 9) Build gradient_predictions.txt
+    merged["date"] = merged["date"].dt.strftime("%Y-%m-%d")
+    merged_for_csv["date"] = merged_for_csv["date"].dt.strftime("%Y-%m-%d")
+
+    final_df_csv = merged_for_csv[out_cols].copy()
+    final_df_csv.to_csv("gradient_predictions.csv", index=False)
+
+    final_df = merged[out_cols].copy()
+
+    # 8) Build gradient_predictions.txt
 
     # Bins for historical reference
     test_bins = [
@@ -677,62 +737,71 @@ def main():
                         continue
 
                     # aggregator prob => chosenScore
+                    scenario_used = pick_scenario(chosenRow)
                     binL, binH, binRate = find_bin(chosenScore)
-                    binRate *= 100.0
-                    # aggregator American
-                    aggregator_odds = safe_prob_to_american(chosenScore)
+                    historical_rate = binRate * 100.0
+                    aggregator_odds_int = safe_prob_to_american(chosenScore)
+                    aggregator_odds_str = format_american(aggregator_odds_int)
 
                     text_lines.append(
-                      f"{chosenFighter} is predicted to win with probability {chosenScore*100:.2f}% "
-                      f"which would mean odds of {aggregator_odds} or higher would be a favorable bet.\n"
+                        f"{chosenFighter} win probability (model): {chosenScore*100:.2f}%\n"
                     )
                     text_lines.append(
-                      f"Historically, the {binL:.2f}-{binH:.2f} bin wins {binRate:.2f}% of the time, "
-                      f"using this as the probability of a win, the favorable betting odds would be "
-                      f"{safe_prob_to_american(binRate/100.0)} or higher.\n\n"
+                        f"Break-even implied probability: {chosenScore*100:.2f}% -> fair odds ≈ {aggregator_odds_str} (American).\n"
                     )
-
-                    # BFS lines
-                    od1 = chosenRow.get("odds_probability","nef")
-                    od2 = chosenRow.get("opponent_odds_probability","nef")
-
-                    # If BFS is missing => skip BFS lines
-                    if od1=="nef" or od2=="nef":
-                        pass  # BFS missing => no lines
+                    if aggregator_odds_int not in (99999, -99999):
+                        if aggregator_odds_int < 0:
+                            text_lines.append(
+                                f"For favorites, look for sportsbook odds less negative than {aggregator_odds_str} to keep a positive edge.\n"
+                            )
+                        else:
+                            text_lines.append(
+                                f"For underdogs, look for sportsbook odds more positive than {aggregator_odds_str} to keep a positive edge.\n"
+                            )
                     else:
-                        # Convert them to float, then to american
-                        try:
-                            chosen_prob = float(od1)
-                            opp_prob    = float(od2)
-                        except:
-                            chosen_prob = np.nan
-                            opp_prob    = np.nan
+                        text_lines.append("Fair-odds conversion unavailable (probability too extreme).\n")
 
-                        # figure out which BFS prob belongs to chosenFighter
-                        if chosenRow["fighter"]==chosenFighter:
-                            chosen_name     = chosenRow["fighter"]
-                            other_name      = chosenRow["opponent"]
-                            chosen_bfs_prob = chosen_prob
-                            other_bfs_prob  = opp_prob
+                    text_lines.append(
+                        f"Historical calibration: fights in the {binL:.2f}-{binH:.2f} bin have won {historical_rate:.2f}% of the time.\n"
+                    )
+
+                    ci_map = compute_confidence_intervals(chosenScore, scenario_used, scenario_sample_sizes)
+                    if ci_map:
+                        text_lines.append("Confidence intervals for the true win probability:\n")
+                        for label in ["90", "95", "99"]:
+                            lo, hi = ci_map[label]
+                            text_lines.append(f"   {label}% CI: {lo*100:.2f}% – {hi*100:.2f}%\n")
+                    else:
+                        text_lines.append("Confidence intervals unavailable (insufficient scenario history).\n")
+
+                    # Elo snapshot & interpretation
+                    other_name = chosenRow["opponent"] if chosenRow["fighter"] == chosenFighter else chosenRow["fighter"]
+                    elo_chosen = current_elos.get(chosenFighter)
+                    elo_other = current_elos.get(other_name)
+                    fights_chosen = fight_counts.get(chosenFighter, 0)
+                    fights_other = fight_counts.get(other_name, 0)
+
+                    if elo_chosen is not None and elo_other is not None:
+                        elo_diff = elo_chosen - elo_other
+                        elo_prob = elo_win_probability(elo_chosen, elo_other)
+                        text_lines.append(
+                            f"Elo ratings: {chosenFighter} {elo_chosen:.2f} vs {other_name} {elo_other:.2f} (Δ = {elo_diff:+.2f}).\n"
+                        )
+                        text_lines.append(
+                            f"Elo-implied win probability: {elo_prob*100:.2f}%\n"
+                        )
+                        elo_ci = compute_elo_confidence(elo_prob, fights_chosen, fights_other)
+                        if elo_ci:
+                            text_lines.append("Elo-based confidence range (historical Wilson intervals):\n")
+                            for label in ["90", "95", "99"]:
+                                lo, hi = elo_ci[label]
+                                text_lines.append(f"   {label}% CI: {lo*100:.2f}% – {hi*100:.2f}%\n")
                         else:
-                            chosen_name     = chosenRow["opponent"]
-                            other_name      = chosenRow["fighter"]
-                            chosen_bfs_prob = opp_prob
-                            other_bfs_prob  = chosen_prob
+                            text_lines.append("Elo-based confidence range unavailable (insufficient fight history).\n")
+                    else:
+                        text_lines.append("Elo snapshot unavailable for one or both fighters.\n")
 
-                        chosen_bfs_amer = safe_prob_to_american(chosen_bfs_prob)
-                        other_bfs_amer  = safe_prob_to_american(other_bfs_prob)
-
-                        if math.isnan(chosen_bfs_prob):
-                            chosen_bfs_prob_pct = 0.0
-                        else:
-                            chosen_bfs_prob_pct = chosen_bfs_prob*100.0
-                        if math.isnan(other_bfs_prob):
-                            other_bfs_prob_pct = 0.0
-                        else:
-                            other_bfs_prob_pct  = other_bfs_prob*100.0
-
-                        
+                    text_lines.append("\n")
 
                     # Additional Model Scores
                     text_lines.append("Additional Model Scores:\n")
@@ -755,10 +824,129 @@ def main():
         for ln in text_lines:
             f.write(ln)
 
+    # 9) Build best_fights.txt ranked by consensus
+    best_entries = []
+    for _, row in merged_for_csv.iterrows():
+        prob = coerce_numeric(row.get("final_prediction_score"))
+        if prob is None:
+            continue
+        agreements, total_signals, elo_diff = agreement_score(row, current_elos)
+        if elo_diff is None or elo_diff <= -20:
+            continue
+
+        fighter_name = row["fighter"]
+        opponent_name = row["opponent"]
+        elo_chosen = current_elos.get(fighter_name)
+        elo_opponent = current_elos.get(opponent_name)
+        if elo_chosen is None or elo_opponent is None:
+            continue
+
+        bucket = bucket_by_probability(prob)
+
+        fights_chosen = fight_counts.get(fighter_name, 0)
+        fights_opponent = fight_counts.get(opponent_name, 0)
+        elo_prob = elo_win_probability(elo_chosen, elo_opponent)
+        elo_ci = compute_elo_confidence(elo_prob, fights_chosen, fights_opponent)
+
+        model_score_map = [
+            ("Base logistic", 'base_logistic_score'),
+            ("Style matchup", 'style_matchup_score'),
+            ("MovingAvg3", 'moving_avg_3_score'),
+            ("MovingAvg5", 'moving_avg_5_score'),
+            ("MovingAvg7", 'moving_avg_7_score'),
+            ("MovingAvg10", 'moving_avg_10_score'),
+            ("GradientBoost", 'gradient_boost_score'),
+            ("MLP", 'multi_layer_perceptron_score'),
+        ]
+        model_scores = []
+        for label, col in model_score_map:
+            val = coerce_numeric(row.get(col))
+            model_scores.append((label, val))
+
+        best_entries.append({
+            "agreements": agreements,
+            "total": total_signals,
+            "bucket": bucket,
+            "bucket_rank": BUCKET_ORDER.get(bucket, -1),
+            "elo_diff": elo_diff,
+            "prob": prob,
+            "fighter": fighter_name,
+            "opponent": opponent_name,
+            "date": row["date"],
+            "elo_chosen": elo_chosen,
+            "elo_opponent": elo_opponent,
+            "elo_prob": elo_prob,
+            "elo_ci": elo_ci,
+            "model_scores": model_scores,
+            "fights_chosen": fights_chosen,
+            "fights_opponent": fights_opponent,
+        })
+
+    best_entries.sort(
+        key=lambda x: (
+            x["agreements"],
+            x["bucket_rank"],
+            x["elo_diff"],
+            x["prob"],
+        ),
+        reverse=True,
+    )
+
+    def format_model_line(label, value):
+        if value is None:
+            return f"      [ ] {label}: NEF"
+        percent = value * 100.0
+        status = "✓" if value >= 0.5 else "✗"
+        implied = format_american(prob_to_american_safely(value))
+        return f"      [{status}] {label}: {percent:.2f}% (implied odds {implied})"
+
+    def prob_to_american_safely(prob):
+        if prob is None:
+            return 99999
+        return prob_to_american(prob)
+
+    with open("best_fights.txt", "w") as bf:
+        if not best_entries:
+            bf.write("No fights available for ranking.\n")
+        else:
+            bf.write("Top fights ranked by model consensus and Elo support:\n\n")
+            for idx, entry in enumerate(best_entries, start=1):
+                bf.write(f"{idx}. {entry['fighter']} vs {entry['opponent']} — {entry['date']}\n")
+                implied_final = format_american(prob_to_american_safely(entry['prob']))
+                bf.write(
+                    f"   Model win probability: {entry['prob']*100:.2f}% (bucket {entry['bucket']}), implied odds {implied_final}\n"
+                )
+                bf.write(
+                    f"   Consensus: {entry['agreements']}/{entry['total']} signals align\n"
+                )
+                bf.write("   Model scores:\n")
+                for label, value in entry['model_scores']:
+                    bf.write(format_model_line(label, value) + "\n")
+
+                bf.write(
+                    f"   Elo snapshot: {entry['fighter']} {entry['elo_chosen']:.2f} vs {entry['opponent']} {entry['elo_opponent']:.2f} (Δ {entry['elo_diff']:+.2f})\n"
+                )
+                implied_elo = format_american(prob_to_american_safely(entry['elo_prob']))
+                bf.write(
+                    f"   Elo-implied win probability: {entry['elo_prob']*100:.2f}% (implied odds {implied_elo})\n"
+                )
+                bf.write(
+                    f"   Fight counts considered: {entry['fighter']} {entry['fights_chosen']} vs {entry['opponent']} {entry['fights_opponent']}\n"
+                )
+                if entry['elo_ci']:
+                    bf.write("   Elo confidence intervals:\n")
+                    for label in ["90", "95", "99"]:
+                        lo, hi = entry['elo_ci'].get(label, (None, None))
+                        if lo is None:
+                            continue
+                        bf.write(f"      {label}%: {lo*100:.2f}% – {hi*100:.2f}%\n")
+                bf.write("\n")
+
     print("\nDone. Created these files + debug:\n")
     print(" - predictions_data.csv (used by smaller scripts)")
     print(" - gradient_predictions.csv (final aggregator columns)")
     print(" - gradient_predictions.txt (text-based summary)")
+    print(" - best_fights.txt (ranked betting opportunities)")
     print(" - debugging.txt\n")
 
 

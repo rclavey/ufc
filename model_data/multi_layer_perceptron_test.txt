@@ -1,6 +1,6 @@
 Multi-Layer Perceptron Model Summary
 
-AUC: 0.6235573110097081
-Accuracy: 0.592230039767513
+AUC: 0.6237112215048668
+Accuracy: 0.5883882149046794
 
 Note: MLP does not provide direct feature importances.

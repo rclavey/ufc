@@ -55,12 +55,6 @@ def main(predictions=False, fights_to_predict=None, hidden_layer_sizes=(639,12,1
             return None
         return f_sub.iloc[-1]
 
-    def get_second_to_last_fight_stats(fighter_name):
-        f_sub = df[df['fighter'] == fighter_name]
-        if len(f_sub) < 2:
-            return None
-        return f_sub.iloc[-2]
-
     # ---------------------------
     # Build training data
     # ---------------------------
@@ -195,24 +189,22 @@ def main(predictions=False, fights_to_predict=None, hidden_layer_sizes=(639,12,1
         return diff_vals
 
     def compute_differences_for_predicted_fight(f_name, o_name):
-        def get_second_to_last(fgh):
-            f_sub = df[df['fighter'] == fgh]
-            if len(f_sub) < 2:
-                return None
-            return f_sub.iloc[-2]
+        """Mirror training features using the most recent completed fight.
 
+        Training rows compare each fighter's latest *prior* bout to their
+        opponent's latest *prior* bout. For a future matchup we use the last
+        recorded fight (the most recent historical data) for both athletes. That
+        keeps the features current while ensuring no future information leaks in
+        because the upcoming fight itself obviously has no stats yet."""
         f_last = get_last_fight_stats(f_name)
         o_last = get_last_fight_stats(o_name)
         if f_last is None or o_last is None:
             return None
-        prev_f = get_second_to_last_fight_stats(f_name)
-        prev_o = get_second_to_last_fight_stats(o_name)
-        if prev_f is None or prev_o is None:
-            return None
 
         diff_values = {}
         for col in numeric_cols:
-            diff_values[col+"_difference"] = prev_f[col] - prev_o[col]
+            # Use the latest completed bout for both fighters, matching training-time logic.
+            diff_values[col+"_difference"] = f_last[col] - o_last[col]
 
         st_combo = f"{f_last['fighter_stance']}_{o_last['opponent_stance']}"
         diff_values['stance_combo'] = st_combo

@@ -1,0 +1,882 @@
+Top fights ranked by model consensus and Elo support:
+
+1. Islam Makhachev vs Ian Machado Garry — 2026-08-15
+   Model win probability: 88.15% (bucket 0.80-0.90), implied odds -744
+   Consensus: 9/9 signals align
+   Model scores:
+      [✓] Base logistic: 61.33% (implied odds -159)
+      [✓] Style matchup: 54.07% (implied odds -118)
+      [✓] MovingAvg3: 51.84% (implied odds -108)
+      [✓] MovingAvg5: 54.00% (implied odds -117)
+      [✓] MovingAvg7: 59.96% (implied odds -150)
+      [✓] MovingAvg10: 78.83% (implied odds -372)
+      [✓] GradientBoost: 60.03% (implied odds -150)
+      [✓] MLP: 53.22% (implied odds -114)
+   Elo snapshot: Islam Makhachev 1532.08 vs Ian Machado Garry 1318.98 (Δ +213.10)
+   Elo-implied win probability: 77.32% (implied odds -341)
+   Fight counts considered: Islam Makhachev 17 vs Ian Machado Garry 11
+   Elo confidence intervals:
+      90%: 52.56% – 91.30%
+      95%: 47.80% – 92.70%
+      99%: 39.38% – 94.71%
+
+2. Anthony Hernandez vs Gregory Rodrigues — 2026-08-22
+   Model win probability: 73.56% (bucket 0.70-0.80), implied odds -278
+   Consensus: 9/9 signals align
+   Model scores:
+      [✓] Base logistic: 54.91% (implied odds -122)
+      [✓] Style matchup: 54.07% (implied odds -118)
+      [✓] MovingAvg3: 54.98% (implied odds -122)
+      [✓] MovingAvg5: 56.17% (implied odds -128)
+      [✓] MovingAvg7: 54.70% (implied odds -121)
+      [✓] MovingAvg10: 76.82% (implied odds -331)
+      [✓] GradientBoost: 53.79% (implied odds -116)
+      [✓] MLP: 61.29% (implied odds -158)
+   Elo snapshot: Anthony Hernandez 1239.27 vs Gregory Rodrigues 1230.83 (Δ +8.45)
+   Elo-implied win probability: 51.22% (implied odds -105)
+   Fight counts considered: Anthony Hernandez 11 vs Gregory Rodrigues 13
+   Elo confidence intervals:
+      90%: 28.77% – 73.19%
+      95%: 25.47% – 76.33%
+      99%: 20.09% – 81.42%
+
+3. Cory Sandhagen vs Mario Bautista — 2026-07-11
+   Model win probability: 89.17% (bucket 0.80-0.90), implied odds -823
+   Consensus: 7/9 signals align
+   Model scores:
+      [✓] Base logistic: 50.51% (implied odds -102)
+      [✗] Style matchup: 44.58% (implied odds +124)
+      [✓] MovingAvg3: 50.82% (implied odds -103)
+      [✓] MovingAvg5: 55.05% (implied odds -122)
+      [✗] MovingAvg7: 49.38% (implied odds +102)
+      [✓] MovingAvg10: 69.42% (implied odds -227)
+      [✓] GradientBoost: 59.37% (implied odds -146)
+      [✓] MLP: 63.52% (implied odds -174)
+   Elo snapshot: Cory Sandhagen 1283.30 vs Mario Bautista 1246.93 (Δ +36.37)
+   Elo-implied win probability: 55.21% (implied odds -123)
+   Fight counts considered: Cory Sandhagen 15 vs Mario Bautista 13
+   Elo confidence intervals:
+      90%: 33.66% – 74.98%
+      95%: 30.25% – 77.80%
+      99%: 24.49% – 82.41%
+
+4. Vitor Petrino vs Serghei Spivac — 2026-08-22
+   Model win probability: 88.65% (bucket 0.80-0.90), implied odds -781
+   Consensus: 7/9 signals align
+   Model scores:
+      [✓] Base logistic: 59.50% (implied odds -147)
+      [✗] Style matchup: 49.15% (implied odds +103)
+      [✓] MovingAvg3: 53.63% (implied odds -116)
+      [✓] MovingAvg5: 65.64% (implied odds -191)
+      [✓] MovingAvg7: 71.78% (implied odds -254)
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 53.59% (implied odds -115)
+      [✓] MLP: 55.06% (implied odds -123)
+   Elo snapshot: Vitor Petrino 1150.74 vs Serghei Spivac 1137.03 (Δ +13.71)
+   Elo-implied win probability: 51.97% (implied odds -108)
+   Fight counts considered: Vitor Petrino 9 vs Serghei Spivac 13
+   Elo confidence intervals:
+      90%: 27.49% – 75.54%
+      95%: 24.05% – 78.71%
+      99%: 18.58% – 83.69%
+
+5. Gillian Robertson vs Mackenzie Dern — 2026-08-15
+   Model win probability: 27.65% (bucket 0.20-0.30), implied odds +262
+   Consensus: 7/9 signals align
+   Model scores:
+      [✓] Base logistic: 51.59% (implied odds -107)
+      [✓] Style matchup: 54.75% (implied odds -121)
+      [✓] MovingAvg3: 51.69% (implied odds -107)
+      [✓] MovingAvg5: 55.75% (implied odds -126)
+      [✓] MovingAvg7: 58.23% (implied odds -139)
+      [✗] MovingAvg10: 48.06% (implied odds +108)
+      [✗] GradientBoost: 45.57% (implied odds +119)
+      [✓] MLP: 56.47% (implied odds -130)
+   Elo snapshot: Gillian Robertson 1217.20 vs Mackenzie Dern 1213.10 (Δ +4.09)
+   Elo-implied win probability: 50.59% (implied odds -102)
+   Fight counts considered: Gillian Robertson 19 vs Mackenzie Dern 16
+   Elo confidence intervals:
+      90%: 31.49% – 69.52%
+      95%: 28.48% – 72.47%
+      99%: 23.35% – 77.49%
+
+6. Kennedy Nzechukwu vs Shamil Gaziev — 2026-08-22
+   Model win probability: 87.79% (bucket 0.80-0.90), implied odds -719
+   Consensus: 6/9 signals align
+   Model scores:
+      [✓] Base logistic: 55.18% (implied odds -123)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✓] MovingAvg3: 68.74% (implied odds -220)
+      [✓] MovingAvg5: 81.14% (implied odds -430)
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 55.27% (implied odds -124)
+      [✓] MLP: 57.73% (implied odds -137)
+   Elo snapshot: Kennedy Nzechukwu 1057.58 vs Shamil Gaziev 1022.51 (Δ +35.06)
+   Elo-implied win probability: 55.03% (implied odds -122)
+   Fight counts considered: Kennedy Nzechukwu 15 vs Shamil Gaziev 6
+   Elo confidence intervals:
+      90%: 25.69% – 81.24%
+      95%: 21.92% – 84.21%
+      99%: 16.24% – 88.53%
+
+7. Denise Gomes vs Yan Xiaonan — 2026-08-29
+   Model win probability: 87.53% (bucket 0.80-0.90), implied odds -702
+   Consensus: 6/9 signals align
+   Model scores:
+      [✓] Base logistic: 68.82% (implied odds -221)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✓] MovingAvg3: 51.82% (implied odds -108)
+      [✓] MovingAvg5: 55.85% (implied odds -127)
+      [✓] MovingAvg7: 68.46% (implied odds -217)
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 70.18% (implied odds -235)
+      [✓] MLP: 69.93% (implied odds -233)
+   Elo snapshot: Denise Gomes 1149.25 vs Yan Xiaonan 1162.43 (Δ -13.18)
+   Elo-implied win probability: 48.10% (implied odds +108)
+   Fight counts considered: Denise Gomes 8 vs Yan Xiaonan 13
+   Elo confidence intervals:
+      90%: 23.46% – 73.71%
+      95%: 20.25% – 77.18%
+      99%: 15.31% – 82.62%
+
+8. Geoff Neal vs Chidi Njokuani — 2026-08-15
+   Model win probability: 83.11% (bucket 0.80-0.90), implied odds -492
+   Consensus: 5/9 signals align
+   Model scores:
+      [✓] Base logistic: 67.91% (implied odds -212)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 48.51% (implied odds +106)
+      [✗] MovingAvg5: 49.92% (implied odds +100)
+      [✓] MovingAvg7: 57.69% (implied odds -136)
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 66.05% (implied odds -195)
+      [✓] MLP: 68.26% (implied odds -215)
+   Elo snapshot: Geoff Neal 1125.99 vs Chidi Njokuani 1011.49 (Δ +114.50)
+   Elo-implied win probability: 65.91% (implied odds -193)
+   Fight counts considered: Geoff Neal 14 vs Chidi Njokuani 10
+   Elo confidence intervals:
+      90%: 40.38% – 84.65%
+      95%: 36.13% – 86.85%
+      99%: 28.96% – 90.16%
+
+9. Erin Blanchfield vs Jasmine Jasudavicius — 2026-08-15
+   Model win probability: 82.46% (bucket 0.80-0.90), implied odds -470
+   Consensus: 5/9 signals align
+   Model scores:
+      [✓] Base logistic: 76.21% (implied odds -320)
+      [✗] Style matchup: 49.15% (implied odds +103)
+      [✗] MovingAvg3: 48.53% (implied odds +106)
+      [✓] MovingAvg5: 53.87% (implied odds -117)
+      [✗] MovingAvg7: 45.71% (implied odds +119)
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 75.92% (implied odds -315)
+      [✓] MLP: 79.39% (implied odds -385)
+   Elo snapshot: Erin Blanchfield 1312.95 vs Jasmine Jasudavicius 1203.87 (Δ +109.08)
+   Elo-implied win probability: 65.20% (implied odds -187)
+   Fight counts considered: Erin Blanchfield 9 vs Jasmine Jasudavicius 11
+   Elo confidence intervals:
+      90%: 38.52% – 84.86%
+      95%: 34.21% – 87.10%
+      99%: 27.06% – 90.44%
+
+10. Robert Whittaker vs Nikita Krylov — 2026-07-11
+   Model win probability: 86.49% (bucket 0.80-0.90), implied odds -640
+   Consensus: 5/9 signals align
+   Model scores:
+      [✗] Base logistic: 49.31% (implied odds +103)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 49.76% (implied odds +101)
+      [✓] MovingAvg5: 50.72% (implied odds -103)
+      [✓] MovingAvg7: 56.52% (implied odds -130)
+      [✓] MovingAvg10: 82.64% (implied odds -476)
+      [✗] GradientBoost: 44.74% (implied odds +124)
+      [✓] MLP: 56.63% (implied odds -131)
+   Elo snapshot: Robert Whittaker 1227.52 vs Nikita Krylov 1148.67 (Δ +78.85)
+   Elo-implied win probability: 61.16% (implied odds -157)
+   Fight counts considered: Robert Whittaker 24 vs Nikita Krylov 20
+   Elo confidence intervals:
+      90%: 42.95% – 76.70%
+      95%: 39.71% – 79.01%
+      99%: 33.89% – 82.86%
+
+11. Dione Barbosa vs Veronica Hardy — 2026-07-18
+   Model win probability: 80.16% (bucket 0.80-0.90), implied odds -404
+   Consensus: 5/9 signals align
+   Model scores:
+      [✓] Base logistic: 51.49% (implied odds -106)
+      [✓] Style matchup: 54.07% (implied odds -118)
+      [✓] MovingAvg3: 55.37% (implied odds -124)
+      [ ] MovingAvg5: NEF
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 53.74% (implied odds -116)
+      [✗] MLP: 44.64% (implied odds +124)
+   Elo snapshot: Dione Barbosa 1062.59 vs Veronica Hardy 1044.41 (Δ +18.18)
+   Elo-implied win probability: 52.61% (implied odds -111)
+   Fight counts considered: Dione Barbosa 5 vs Veronica Hardy 10
+   Elo confidence intervals:
+      90%: 22.09% – 81.30%
+      95%: 18.55% – 84.41%
+      99%: 13.39% – 88.86%
+
+12. Aleksandar Rakic vs Marcin Tybura — 2026-08-01
+   Model win probability: 83.64% (bucket 0.80-0.90), implied odds -511
+   Consensus: 5/9 signals align
+   Model scores:
+      [✓] Base logistic: 73.23% (implied odds -274)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 43.05% (implied odds +132)
+      [✗] MovingAvg5: 39.76% (implied odds +152)
+      [✗] MovingAvg7: 30.70% (implied odds +226)
+      [✓] MovingAvg10: 67.61% (implied odds -209)
+      [✓] GradientBoost: 66.59% (implied odds -199)
+      [✓] MLP: 74.91% (implied odds -298)
+   Elo snapshot: Aleksandar Rakic 1091.93 vs Marcin Tybura 1086.08 (Δ +5.85)
+   Elo-implied win probability: 50.84% (implied odds -103)
+   Fight counts considered: Aleksandar Rakic 11 vs Marcin Tybura 21
+   Elo confidence intervals:
+      90%: 28.46% – 72.89%
+      95%: 25.19% – 76.06%
+      99%: 19.86% – 81.19%
+
+13. Umar Nurmagomedov vs Song Yadong — 2026-08-29
+   Model win probability: 74.32% (bucket 0.70-0.80), implied odds -289
+   Consensus: 5/9 signals align
+   Model scores:
+      [✓] Base logistic: 60.87% (implied odds -156)
+      [✓] Style matchup: 54.07% (implied odds -118)
+      [✗] MovingAvg3: 46.17% (implied odds +117)
+      [✗] MovingAvg5: 42.82% (implied odds +134)
+      [✗] MovingAvg7: 37.85% (implied odds +164)
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 62.20% (implied odds -165)
+      [✓] MLP: 58.78% (implied odds -143)
+   Elo snapshot: Umar Nurmagomedov 1336.89 vs Song Yadong 1272.55 (Δ +64.34)
+   Elo-implied win probability: 59.15% (implied odds -145)
+   Fight counts considered: Umar Nurmagomedov 9 vs Song Yadong 17
+   Elo confidence intervals:
+      90%: 33.31% – 80.77%
+      95%: 29.39% – 83.44%
+      99%: 23.01% – 87.53%
+
+14. Esteban Ribovics vs Edson Barboza — 2026-08-15
+   Model win probability: 71.54% (bucket 0.70-0.80), implied odds -251
+   Consensus: 5/9 signals align
+   Model scores:
+      [✓] Base logistic: 63.81% (implied odds -176)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 49.65% (implied odds +101)
+      [✓] MovingAvg5: 67.21% (implied odds -205)
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 59.93% (implied odds -150)
+      [✓] MLP: 76.00% (implied odds -317)
+   Elo snapshot: Esteban Ribovics 1104.04 vs Edson Barboza 1098.55 (Δ +5.49)
+   Elo-implied win probability: 50.79% (implied odds -103)
+   Fight counts considered: Esteban Ribovics 7 vs Edson Barboza 32
+   Elo confidence intervals:
+      90%: 24.17% – 76.97%
+      95%: 20.75% – 80.27%
+      99%: 15.53% – 85.28%
+
+15. Alessandro Costa vs Cody Durden — 2026-07-11
+   Model win probability: 64.58% (bucket 0.60-0.70), implied odds -182
+   Consensus: 5/9 signals align
+   Model scores:
+      [✗] Base logistic: 48.75% (implied odds +105)
+      [✗] Style matchup: 44.58% (implied odds +124)
+      [✓] MovingAvg3: 53.16% (implied odds -113)
+      [✓] MovingAvg5: 57.26% (implied odds -134)
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 53.36% (implied odds -114)
+      [✓] MLP: 61.98% (implied odds -163)
+   Elo snapshot: Alessandro Costa 993.22 vs Cody Durden 967.78 (Δ +25.45)
+   Elo-implied win probability: 53.66% (implied odds -116)
+   Fight counts considered: Alessandro Costa 6 vs Cody Durden 15
+   Elo confidence intervals:
+      90%: 24.70% – 80.34%
+      95%: 21.04% – 83.42%
+      99%: 15.55% – 87.92%
+
+16. Vicente Luque vs Tresean Gore — 2026-08-15
+   Model win probability: 55.32% (bucket 0.50-0.60), implied odds -124
+   Consensus: 5/9 signals align
+   Model scores:
+      [✓] Base logistic: 51.09% (implied odds -104)
+      [✗] Style matchup: 44.58% (implied odds +124)
+      [✓] MovingAvg3: 55.19% (implied odds -123)
+      [✓] MovingAvg5: 59.45% (implied odds -147)
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 47.66% (implied odds +110)
+      [✓] MLP: 61.05% (implied odds -157)
+   Elo snapshot: Vicente Luque 1231.60 vs Tresean Gore 1035.70 (Δ +195.90)
+   Elo-implied win probability: 75.54% (implied odds -309)
+   Fight counts considered: Vicente Luque 22 vs Tresean Gore 7
+   Elo confidence intervals:
+      90%: 44.64% – 92.21%
+      95%: 39.35% – 93.63%
+      99%: 30.65% – 95.57%
+
+17. King Green vs Terrance McKinney — 2026-07-11
+   Model win probability: 53.04% (bucket 0.50-0.60), implied odds -113
+   Consensus: 5/9 signals align
+   Model scores:
+      [✗] Base logistic: 36.50% (implied odds +174)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✓] MovingAvg3: 54.36% (implied odds -119)
+      [✓] MovingAvg5: 77.49% (implied odds -344)
+      [✓] MovingAvg7: 69.17% (implied odds -224)
+      [✓] MovingAvg10: 86.81% (implied odds -658)
+      [✗] GradientBoost: 27.24% (implied odds +267)
+      [✗] MLP: 35.97% (implied odds +178)
+   Elo snapshot: King Green 1155.19 vs Terrance McKinney 1103.12 (Δ +52.07)
+   Elo-implied win probability: 57.44% (implied odds -135)
+   Fight counts considered: King Green 28 vs Terrance McKinney 13
+   Elo confidence intervals:
+      90%: 35.59% – 76.72%
+      95%: 32.07% – 79.42%
+      99%: 26.07% – 83.78%
+
+18. Myktybek Orolbai vs Jeremiah Wells — 2026-08-15
+   Model win probability: 48.93% (bucket 0.40-0.50), implied odds +104
+   Consensus: 5/9 signals align
+   Model scores:
+      [✓] Base logistic: 69.95% (implied odds -233)
+      [✗] Style matchup: 49.15% (implied odds +103)
+      [✓] MovingAvg3: 50.58% (implied odds -102)
+      [✗] MovingAvg5: 40.65% (implied odds +146)
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 65.64% (implied odds -191)
+      [✓] MLP: 78.61% (implied odds -367)
+   Elo snapshot: Myktybek Orolbai 1196.97 vs Jeremiah Wells 1161.44 (Δ +35.53)
+   Elo-implied win probability: 55.10% (implied odds -123)
+   Fight counts considered: Myktybek Orolbai 6 vs Jeremiah Wells 7
+   Elo confidence intervals:
+      90%: 25.74% – 81.29%
+      95%: 21.97% – 84.25%
+      99%: 16.28% – 88.56%
+
+19. Reinier de Ridder vs Roman Dolidze — 2026-08-22
+   Model win probability: 44.29% (bucket 0.40-0.50), implied odds +126
+   Consensus: 5/9 signals align
+   Model scores:
+      [✓] Base logistic: 56.34% (implied odds -129)
+      [✓] Style matchup: 54.07% (implied odds -118)
+      [✗] MovingAvg3: 45.43% (implied odds +120)
+      [✗] MovingAvg5: 37.88% (implied odds +164)
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 52.25% (implied odds -109)
+      [✓] MLP: 58.62% (implied odds -142)
+   Elo snapshot: Reinier de Ridder 1191.52 vs Roman Dolidze 1158.35 (Δ +33.17)
+   Elo-implied win probability: 54.76% (implied odds -121)
+   Fight counts considered: Reinier de Ridder 6 vs Roman Dolidze 14
+   Elo confidence intervals:
+      90%: 25.49% – 81.07%
+      95%: 21.75% – 84.05%
+      99%: 16.11% – 88.41%
+
+20. Max Holloway vs Conor McGregor — 2026-07-11
+   Model win probability: 78.10% (bucket 0.70-0.80), implied odds -357
+   Consensus: 4/9 signals align
+   Model scores:
+      [✗] Base logistic: 48.27% (implied odds +107)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 48.18% (implied odds +108)
+      [✗] MovingAvg5: 43.34% (implied odds +131)
+      [✗] MovingAvg7: 26.68% (implied odds +275)
+      [✓] MovingAvg10: 72.04% (implied odds -258)
+      [✓] GradientBoost: 51.05% (implied odds -104)
+      [✓] MLP: 56.55% (implied odds -130)
+   Elo snapshot: Max Holloway 1373.27 vs Conor McGregor 1281.69 (Δ +91.58)
+   Elo-implied win probability: 62.88% (implied odds -169)
+   Fight counts considered: Max Holloway 32 vs Conor McGregor 13
+   Elo confidence intervals:
+      90%: 40.49% – 80.84%
+      95%: 36.68% – 83.20%
+      99%: 30.11% – 86.95%
+
+21. Magomed Ankalaev vs Khalil Rountree Jr. — 2026-07-25
+   Model win probability: 64.47% (bucket 0.60-0.70), implied odds -181
+   Consensus: 4/9 signals align
+   Model scores:
+      [✓] Base logistic: 59.82% (implied odds -149)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 40.13% (implied odds +149)
+      [✗] MovingAvg5: 26.80% (implied odds +273)
+      [✗] MovingAvg7: 22.45% (implied odds +346)
+      [✗] MovingAvg10: 35.92% (implied odds +178)
+      [✓] GradientBoost: 60.29% (implied odds -152)
+      [✓] MLP: 72.09% (implied odds -258)
+   Elo snapshot: Magomed Ankalaev 1320.62 vs Khalil Rountree Jr. 1144.04 (Δ +176.58)
+   Elo-implied win probability: 73.43% (implied odds -276)
+   Fight counts considered: Magomed Ankalaev 14 vs Khalil Rountree Jr. 17
+   Elo confidence intervals:
+      90%: 51.46% – 87.81%
+      95%: 47.28% – 89.49%
+      99%: 39.74% – 92.05%
+
+22. Valter Walker vs Thomas Petersen — 2026-07-25
+   Model win probability: 68.18% (bucket 0.60-0.70), implied odds -214
+   Consensus: 4/9 signals align
+   Model scores:
+      [✓] Base logistic: 56.51% (implied odds -130)
+      [✗] Style matchup: 45.14% (implied odds +122)
+      [✗] MovingAvg3: 44.91% (implied odds +123)
+      [ ] MovingAvg5: NEF
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 66.51% (implied odds -199)
+      [✓] MLP: 64.08% (implied odds -178)
+   Elo snapshot: Valter Walker 1160.91 vs Thomas Petersen 1025.63 (Δ +135.28)
+   Elo-implied win probability: 68.54% (implied odds -218)
+   Fight counts considered: Valter Walker 5 vs Thomas Petersen 6
+   Elo confidence intervals:
+      90%: 33.76% – 90.31%
+      95%: 28.83% – 92.14%
+      99%: 21.34% – 94.59%
+
+23. Fatima Kline vs Tabatha Ricci — 2026-07-18
+   Model win probability: 63.24% (bucket 0.60-0.70), implied odds -172
+   Consensus: 4/9 signals align
+   Model scores:
+      [✓] Base logistic: 52.64% (implied odds -111)
+      [✗] Style matchup: 44.58% (implied odds +124)
+      [✓] MovingAvg3: 75.55% (implied odds -309)
+      [ ] MovingAvg5: NEF
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 52.60% (implied odds -111)
+      [✓] MLP: 60.39% (implied odds -152)
+   Elo snapshot: Fatima Kline 1120.19 vs Tabatha Ricci 1126.43 (Δ -6.23)
+   Elo-implied win probability: 49.10% (implied odds +104)
+   Fight counts considered: Fatima Kline 4 vs Tabatha Ricci 11
+   Elo confidence intervals:
+      90%: 17.71% – 81.22%
+      95%: 14.55% – 84.54%
+      99%: 10.17% – 89.15%
+
+24. Mansur Abdul-Malik vs Dustin Stoltzfus — 2026-08-15
+   Model win probability: 54.25% (bucket 0.50-0.60), implied odds -119
+   Consensus: 4/9 signals align
+   Model scores:
+      [✓] Base logistic: 69.73% (implied odds -230)
+      [✗] Style matchup: 49.15% (implied odds +103)
+      [✗] MovingAvg3: 28.26% (implied odds +254)
+      [ ] MovingAvg5: NEF
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 64.52% (implied odds -182)
+      [✓] MLP: 67.33% (implied odds -206)
+   Elo snapshot: Mansur Abdul-Malik 1078.59 vs Dustin Stoltzfus 961.57 (Δ +117.03)
+   Elo-implied win probability: 66.23% (implied odds -196)
+   Fight counts considered: Mansur Abdul-Malik 5 vs Dustin Stoltzfus 10
+   Elo confidence intervals:
+      90%: 31.94% – 89.13%
+      95%: 27.22% – 91.14%
+      99%: 20.08% – 93.87%
+
+25. Christian Leroy Duncan vs Jared Cannonier — 2026-07-18
+   Model win probability: 42.93% (bucket 0.40-0.50), implied odds +133
+   Consensus: 4/9 signals align
+   Model scores:
+      [✓] Base logistic: 70.10% (implied odds -234)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 43.73% (implied odds +129)
+      [✗] MovingAvg5: 34.83% (implied odds +187)
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 71.38% (implied odds -249)
+      [✓] MLP: 78.52% (implied odds -365)
+   Elo snapshot: Christian Leroy Duncan 1207.69 vs Jared Cannonier 1143.57 (Δ +64.11)
+   Elo-implied win probability: 59.12% (implied odds -145)
+   Fight counts considered: Christian Leroy Duncan 7 vs Jared Cannonier 19
+   Elo confidence intervals:
+      90%: 30.50% – 82.66%
+      95%: 26.45% – 85.33%
+      99%: 20.10% – 89.26%
+
+26. Tracy Cortez vs Wang Cong — 2026-07-11
+   Model win probability: 32.41% (bucket 0.30-0.40), implied odds +209
+   Consensus: 4/9 signals align
+   Model scores:
+      [✓] Base logistic: 52.58% (implied odds -111)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 42.84% (implied odds +133)
+      [ ] MovingAvg5: NEF
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 50.23% (implied odds -101)
+      [✓] MLP: 60.34% (implied odds -152)
+   Elo snapshot: Tracy Cortez 1177.19 vs Wang Cong 1113.07 (Δ +64.12)
+   Elo-implied win probability: 59.12% (implied odds -145)
+   Fight counts considered: Tracy Cortez 8 vs Wang Cong 5
+   Elo confidence intervals:
+      90%: 26.62% – 85.23%
+      95%: 22.51% – 87.81%
+      99%: 16.43% – 91.41%
+
+27. Benoit Saint Denis vs Paddy Pimblett — 2026-07-11
+   Model win probability: 24.33% (bucket 0.20-0.30), implied odds +311
+   Consensus: 4/9 signals align
+   Model scores:
+      [✓] Base logistic: 61.73% (implied odds -161)
+      [✓] Style matchup: 54.75% (implied odds -121)
+      [✗] MovingAvg3: 38.70% (implied odds +158)
+      [✗] MovingAvg5: 28.65% (implied odds +249)
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 49.66% (implied odds +101)
+      [✓] MLP: 55.99% (implied odds -127)
+   Elo snapshot: Benoit Saint Denis 1293.69 vs Paddy Pimblett 1237.30 (Δ +56.40)
+   Elo-implied win probability: 58.05% (implied odds -138)
+   Fight counts considered: Benoit Saint Denis 12 vs Paddy Pimblett 7
+   Elo confidence intervals:
+      90%: 29.65% – 81.95%
+      95%: 25.68% – 84.71%
+      99%: 19.48% – 88.78%
+
+28. Robert Valentin vs Dusko Todorovic — 2026-08-01
+   Model win probability: 29.01% (bucket 0.20-0.30), implied odds +245
+   Consensus: 4/9 signals align
+   Model scores:
+      [✗] Base logistic: 48.43% (implied odds +106)
+      [✓] Style matchup: 51.46% (implied odds -106)
+      [✓] MovingAvg3: 61.67% (implied odds -161)
+      [ ] MovingAvg5: NEF
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 36.87% (implied odds +171)
+      [✓] MLP: 54.72% (implied odds -121)
+   Elo snapshot: Robert Valentin 982.80 vs Dusko Todorovic 931.24 (Δ +51.57)
+   Elo-implied win probability: 57.37% (implied odds -135)
+   Fight counts considered: Robert Valentin 4 vs Dusko Todorovic 10
+   Elo confidence intervals:
+      90%: 22.84% – 85.95%
+      95%: 18.96% – 88.56%
+      99%: 13.44% – 92.10%
+
+29. Dricus Du Plessis vs Kamaru Usman — 2026-07-18
+   Model win probability: 25.46% (bucket 0.20-0.30), implied odds +293
+   Consensus: 4/9 signals align
+   Model scores:
+      [✓] Base logistic: 58.89% (implied odds -143)
+      [✗] Style matchup: 44.58% (implied odds +124)
+      [✗] MovingAvg3: 46.00% (implied odds +117)
+      [✗] MovingAvg5: 34.55% (implied odds +189)
+      [✗] MovingAvg7: 25.46% (implied odds +293)
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 58.47% (implied odds -141)
+      [✓] MLP: 73.09% (implied odds -272)
+   Elo snapshot: Dricus Du Plessis 1374.68 vs Kamaru Usman 1350.50 (Δ +24.17)
+   Elo-implied win probability: 53.47% (implied odds -115)
+   Fight counts considered: Dricus Du Plessis 9 vs Kamaru Usman 17
+   Elo confidence intervals:
+      90%: 28.68% – 76.66%
+      95%: 25.13% – 79.73%
+      99%: 19.47% – 84.53%
+
+30. Quillan Salkilld vs Mateusz Gamrot — 2026-08-08
+   Model win probability: 86.65% (bucket 0.80-0.90), implied odds -649
+   Consensus: 3/9 signals align
+   Model scores:
+      [✓] Base logistic: 62.75% (implied odds -168)
+      [✗] Style matchup: 49.15% (implied odds +103)
+      [✗] MovingAvg3: 34.59% (implied odds +189)
+      [ ] MovingAvg5: NEF
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 73.94% (implied odds -284)
+      [✓] MLP: 76.47% (implied odds -325)
+   Elo snapshot: Quillan Salkilld 1253.37 vs Mateusz Gamrot 1262.05 (Δ -8.68)
+   Elo-implied win probability: 48.75% (implied odds +105)
+   Fight counts considered: Quillan Salkilld 5 vs Mateusz Gamrot 13
+   Elo confidence intervals:
+      90%: 19.57% – 78.81%
+      95%: 16.34% – 82.25%
+      99%: 11.71% – 87.22%
+
+31. Marcin Tybura vs Aleksandar Rakic — 2026-08-01
+   Model win probability: 17.22% (bucket 0.10-0.20), implied odds +481
+   Consensus: 3/9 signals align
+   Model scores:
+      [✗] Base logistic: 24.14% (implied odds +314)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✓] MovingAvg3: 54.98% (implied odds -122)
+      [✓] MovingAvg5: 58.14% (implied odds -139)
+      [✓] MovingAvg7: 66.85% (implied odds -202)
+      [✗] MovingAvg10: 30.37% (implied odds +229)
+      [✗] GradientBoost: 26.91% (implied odds +272)
+      [✗] MLP: 27.88% (implied odds +259)
+   Elo snapshot: Marcin Tybura 1086.08 vs Aleksandar Rakic 1091.93 (Δ -5.85)
+   Elo-implied win probability: 49.16% (implied odds +103)
+   Fight counts considered: Marcin Tybura 21 vs Aleksandar Rakic 11
+   Elo confidence intervals:
+      90%: 27.11% – 71.54%
+      95%: 23.94% – 74.81%
+      99%: 18.81% – 80.14%
+
+32. Alex Perez vs Sumudaerji — 2026-08-29
+   Model win probability: 57.61% (bucket 0.50-0.60), implied odds -136
+   Consensus: 2/9 signals align
+   Model scores:
+      [✗] Base logistic: 38.49% (implied odds +160)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 47.63% (implied odds +110)
+      [✗] MovingAvg5: 49.26% (implied odds +103)
+      [✗] MovingAvg7: 39.92% (implied odds +150)
+      [✓] MovingAvg10: 52.11% (implied odds -109)
+      [✗] GradientBoost: 48.45% (implied odds +106)
+      [✗] MLP: 43.06% (implied odds +132)
+   Elo snapshot: Alex Perez 1095.36 vs Sumudaerji 1041.92 (Δ +53.45)
+   Elo-implied win probability: 57.63% (implied odds -136)
+   Fight counts considered: Alex Perez 15 vs Sumudaerji 11
+   Elo confidence intervals:
+      90%: 34.12% – 78.13%
+      95%: 30.44% – 80.87%
+      99%: 24.32% – 85.21%
+
+33. Mateusz Gamrot vs Quillan Salkilld — 2026-08-08
+   Model win probability: 55.10% (bucket 0.50-0.60), implied odds -123
+   Consensus: 2/9 signals align
+   Model scores:
+      [✗] Base logistic: 32.82% (implied odds +205)
+      [✗] Style matchup: 49.15% (implied odds +103)
+      [✓] MovingAvg3: 63.58% (implied odds -175)
+      [ ] MovingAvg5: NEF
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 31.51% (implied odds +217)
+      [✗] MLP: 30.16% (implied odds +232)
+   Elo snapshot: Mateusz Gamrot 1262.05 vs Quillan Salkilld 1253.37 (Δ +8.68)
+   Elo-implied win probability: 51.25% (implied odds -105)
+   Fight counts considered: Mateusz Gamrot 13 vs Quillan Salkilld 5
+   Elo confidence intervals:
+      90%: 21.19% – 80.43%
+      95%: 17.75% – 83.66%
+      99%: 12.78% – 88.29%
+
+34. Cody Garbrandt vs Adrian Yanez — 2026-07-11
+   Model win probability: 40.65% (bucket 0.40-0.50), implied odds +146
+   Consensus: 2/9 signals align
+   Model scores:
+      [✗] Base logistic: 47.79% (implied odds +109)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 45.98% (implied odds +117)
+      [✗] MovingAvg5: 40.11% (implied odds +149)
+      [✗] MovingAvg7: 35.14% (implied odds +185)
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 53.17% (implied odds -114)
+      [✗] MLP: 42.41% (implied odds +136)
+   Elo snapshot: Cody Garbrandt 1130.22 vs Adrian Yanez 1103.52 (Δ +26.70)
+   Elo-implied win probability: 53.83% (implied odds -117)
+   Fight counts considered: Cody Garbrandt 17 vs Adrian Yanez 10
+   Elo confidence intervals:
+      90%: 30.00% – 76.04%
+      95%: 26.49% – 79.06%
+      99%: 20.78% – 83.83%
+
+35. Veronica Hardy vs Dione Barbosa — 2026-07-18
+   Model win probability: 33.51% (bucket 0.30-0.40), implied odds +198
+   Consensus: 2/9 signals align
+   Model scores:
+      [✗] Base logistic: 44.15% (implied odds +126)
+      [✗] Style matchup: 44.58% (implied odds +124)
+      [✗] MovingAvg3: 42.66% (implied odds +134)
+      [ ] MovingAvg5: NEF
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✓] GradientBoost: 51.93% (implied odds -108)
+      [✓] MLP: 59.68% (implied odds -148)
+   Elo snapshot: Veronica Hardy 1044.41 vs Dione Barbosa 1062.59 (Δ -18.18)
+   Elo-implied win probability: 47.39% (implied odds +111)
+   Fight counts considered: Veronica Hardy 10 vs Dione Barbosa 5
+   Elo confidence intervals:
+      90%: 18.70% – 77.91%
+      95%: 15.59% – 81.45%
+      99%: 11.14% – 86.61%
+
+36. Tabatha Ricci vs Fatima Kline — 2026-07-18
+   Model win probability: 29.46% (bucket 0.20-0.30), implied odds +239
+   Consensus: 2/9 signals align
+   Model scores:
+      [✗] Base logistic: 43.83% (implied odds +128)
+      [✓] Style matchup: 54.07% (implied odds -118)
+      [✗] MovingAvg3: 23.00% (implied odds +335)
+      [ ] MovingAvg5: NEF
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 44.65% (implied odds +124)
+      [✗] MLP: 45.36% (implied odds +120)
+   Elo snapshot: Tabatha Ricci 1126.43 vs Fatima Kline 1120.19 (Δ +6.23)
+   Elo-implied win probability: 50.90% (implied odds -104)
+   Fight counts considered: Tabatha Ricci 11 vs Fatima Kline 4
+   Elo confidence intervals:
+      90%: 18.78% – 82.29%
+      95%: 15.46% – 85.45%
+      99%: 10.85% – 89.83%
+
+37. Mackenzie Dern vs Gillian Robertson — 2026-08-15
+   Model win probability: 62.53% (bucket 0.60-0.70), implied odds -167
+   Consensus: 1/9 signals align
+   Model scores:
+      [✗] Base logistic: 44.66% (implied odds +124)
+      [✗] Style matchup: 45.14% (implied odds +122)
+      [✗] MovingAvg3: 46.31% (implied odds +116)
+      [✗] MovingAvg5: 42.11% (implied odds +137)
+      [✗] MovingAvg7: 39.05% (implied odds +156)
+      [✗] MovingAvg10: 49.59% (implied odds +102)
+      [✓] GradientBoost: 53.92% (implied odds -117)
+      [✗] MLP: 49.52% (implied odds +102)
+   Elo snapshot: Mackenzie Dern 1213.10 vs Gillian Robertson 1217.20 (Δ -4.09)
+   Elo-implied win probability: 49.41% (implied odds +102)
+   Fight counts considered: Mackenzie Dern 16 vs Gillian Robertson 19
+   Elo confidence intervals:
+      90%: 30.48% – 68.51%
+      95%: 27.53% – 71.52%
+      99%: 22.51% – 76.65%
+
+38. Neil Magny vs Ramiz Brahimaj — 2026-08-15
+   Model win probability: 35.86% (bucket 0.30-0.40), implied odds +179
+   Consensus: 1/9 signals align
+   Model scores:
+      [✗] Base logistic: 40.67% (implied odds +146)
+      [✗] Style matchup: 46.96% (implied odds +113)
+      [✗] MovingAvg3: 48.47% (implied odds +106)
+      [✗] MovingAvg5: 46.31% (implied odds +116)
+      [✗] MovingAvg7: 46.51% (implied odds +115)
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 44.98% (implied odds +122)
+      [✗] MLP: 41.72% (implied odds +140)
+   Elo snapshot: Neil Magny 1152.38 vs Ramiz Brahimaj 1068.11 (Δ +84.27)
+   Elo-implied win probability: 61.90% (implied odds -162)
+   Fight counts considered: Neil Magny 34 vs Ramiz Brahimaj 9
+   Elo confidence intervals:
+      90%: 35.64% – 82.66%
+      95%: 31.54% – 85.14%
+      99%: 24.81% – 88.88%
+
+39. Daniel Rodriguez vs Uros Medic — 2026-08-01
+   Model win probability: 17.74% (bucket 0.10-0.20), implied odds +464
+   Consensus: 1/9 signals align
+   Model scores:
+      [✗] Base logistic: 40.03% (implied odds +150)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 47.78% (implied odds +109)
+      [✗] MovingAvg5: 28.99% (implied odds +245)
+      [✗] MovingAvg7: 31.41% (implied odds +218)
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 37.34% (implied odds +168)
+      [✗] MLP: 40.81% (implied odds +145)
+   Elo snapshot: Daniel Rodriguez 1221.54 vs Uros Medic 1168.27 (Δ +53.27)
+   Elo-implied win probability: 57.61% (implied odds -136)
+   Fight counts considered: Daniel Rodriguez 13 vs Uros Medic 10
+   Elo confidence intervals:
+      90%: 33.12% – 78.85%
+      95%: 29.38% – 81.61%
+      99%: 23.22% – 85.93%
+
+40. Serghei Spivac vs Vitor Petrino — 2026-08-22
+   Model win probability: 12.50% (bucket 0.10-0.20), implied odds +700
+   Consensus: 1/9 signals align
+   Model scores:
+      [✗] Base logistic: 37.08% (implied odds +170)
+      [✗] Style matchup: 49.15% (implied odds +103)
+      [✗] MovingAvg3: 44.39% (implied odds +125)
+      [✗] MovingAvg5: 32.43% (implied odds +208)
+      [✗] MovingAvg7: 25.99% (implied odds +285)
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 45.98% (implied odds +118)
+      [✓] MLP: 51.22% (implied odds -105)
+   Elo snapshot: Serghei Spivac 1137.03 vs Vitor Petrino 1150.74 (Δ -13.71)
+   Elo-implied win probability: 48.03% (implied odds +108)
+   Fight counts considered: Serghei Spivac 13 vs Vitor Petrino 9
+   Elo confidence intervals:
+      90%: 24.46% – 72.51%
+      95%: 21.29% – 75.95%
+      99%: 16.31% – 81.42%
+
+41. Jan Blachowicz vs Bogdan Guskov — 2026-08-01
+   Model win probability: 8.00% (bucket 0.00-0.10), implied odds +1150
+   Consensus: 1/9 signals align
+   Model scores:
+      [✗] Base logistic: 35.88% (implied odds +179)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 33.24% (implied odds +201)
+      [✗] MovingAvg5: 11.94% (implied odds +738)
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 35.55% (implied odds +181)
+      [✗] MLP: 30.65% (implied odds +226)
+   Elo snapshot: Jan Blachowicz 1228.63 vs Bogdan Guskov 1195.37 (Δ +33.26)
+   Elo-implied win probability: 54.77% (implied odds -121)
+   Fight counts considered: Jan Blachowicz 20 vs Bogdan Guskov 6
+   Elo confidence intervals:
+      90%: 25.50% – 81.07%
+      95%: 21.76% – 84.06%
+      99%: 16.11% – 88.42%
+
+42. Yan Xiaonan vs Denise Gomes — 2026-08-29
+   Model win probability: 4.44% (bucket 0.00-0.10), implied odds +2152
+   Consensus: 1/9 signals align
+   Model scores:
+      [✗] Base logistic: 28.15% (implied odds +255)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 46.19% (implied odds +117)
+      [✗] MovingAvg5: 42.02% (implied odds +138)
+      [✗] MovingAvg7: 29.15% (implied odds +243)
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 24.32% (implied odds +311)
+      [✗] MLP: 35.82% (implied odds +179)
+   Elo snapshot: Yan Xiaonan 1162.43 vs Denise Gomes 1149.25 (Δ +13.18)
+   Elo-implied win probability: 51.90% (implied odds -108)
+   Fight counts considered: Yan Xiaonan 13 vs Denise Gomes 8
+   Elo confidence intervals:
+      90%: 26.29% – 76.54%
+      95%: 22.82% – 79.75%
+      99%: 17.38% – 84.69%
+
+43. Gregory Rodrigues vs Anthony Hernandez — 2026-08-22
+   Model win probability: 21.62% (bucket 0.20-0.30), implied odds +363
+   Consensus: 0/9 signals align
+   Model scores:
+      [✗] Base logistic: 41.34% (implied odds +142)
+      [✗] Style matchup: 44.58% (implied odds +124)
+      [✗] MovingAvg3: 43.05% (implied odds +132)
+      [✗] MovingAvg5: 41.71% (implied odds +140)
+      [✗] MovingAvg7: 42.52% (implied odds +135)
+      [✗] MovingAvg10: 21.55% (implied odds +364)
+      [✗] GradientBoost: 43.55% (implied odds +130)
+      [✗] MLP: 46.57% (implied odds +115)
+   Elo snapshot: Gregory Rodrigues 1230.83 vs Anthony Hernandez 1239.27 (Δ -8.45)
+   Elo-implied win probability: 48.78% (implied odds +105)
+   Fight counts considered: Gregory Rodrigues 13 vs Anthony Hernandez 11
+   Elo confidence intervals:
+      90%: 26.81% – 71.23%
+      95%: 23.67% – 74.53%
+      99%: 18.58% – 79.91%
+
+44. Edson Barboza vs Esteban Ribovics — 2026-08-15
+   Model win probability: 18.01% (bucket 0.10-0.20), implied odds +455
+   Consensus: 0/9 signals align
+   Model scores:
+      [✗] Base logistic: 33.02% (implied odds +203)
+      [✗] Style matchup: 49.14% (implied odds +104)
+      [✗] MovingAvg3: 48.35% (implied odds +107)
+      [✗] MovingAvg5: 30.91% (implied odds +224)
+      [ ] MovingAvg7: NEF
+      [ ] MovingAvg10: NEF
+      [✗] GradientBoost: 31.25% (implied odds +220)
+      [✗] MLP: 25.63% (implied odds +290)
+   Elo snapshot: Edson Barboza 1098.55 vs Esteban Ribovics 1104.04 (Δ -5.49)
+   Elo-implied win probability: 49.21% (implied odds +103)
+   Fight counts considered: Edson Barboza 32 vs Esteban Ribovics 7
+   Elo confidence intervals:
+      90%: 23.03% – 75.83%
+      95%: 19.73% – 79.25%
+      99%: 14.72% – 84.47%
+

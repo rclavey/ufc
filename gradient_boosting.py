@@ -44,12 +44,6 @@ def main(predictions=False, fights_to_predict=None):
             return None
         return f_sub.iloc[-1]
 
-    def get_second_to_last_fight_stats(fighter_name):
-        f_sub = df[df['fighter'] == fighter_name]
-        if len(f_sub) < 2:
-            return None
-        return f_sub.iloc[-2]
-
     # Build training model data from original fights
     model_rows = []
     for idx, row in df.iterrows():
@@ -153,25 +147,23 @@ def main(predictions=False, fights_to_predict=None):
         return diff_vals
 
     def compute_differences_for_predicted_fight(f_name, o_name):
-        # Similar logic as base_logistic predictions
-        def get_second_to_last(fgh):
-            f_sub = df[df['fighter'] == fgh]
-            if len(f_sub) < 2:
-                return None
-            return f_sub.iloc[-2]
+        """Build feature diffs for an upcoming fight using the latest completed bout.
 
+        The training data compares each fighter's most recent *prior* fight to their
+        opponent's most recent *prior* fight. For a future matchup we mimic that by
+        pulling the last historical fight for both athletes. We never touch data
+        from the fight we are trying to predict (it doesn't exist yet), but we also
+        avoid stepping back an extra bout which would make the features stale.
+        """
         f_last = get_last_fight_stats(f_name)
         o_last = get_last_fight_stats(o_name)
         if f_last is None or o_last is None:
             return None
-        prev_f = get_second_to_last(f_name)
-        prev_o = get_second_to_last(o_name)
-        if prev_f is None or prev_o is None:
-            return None
 
         diff_values = {}
         for col in numeric_cols:
-            diff_values[col+"_difference"] = prev_f[col] - prev_o[col]
+            # Use each fighter's latest completed fight to mirror training-time features.
+            diff_values[col+"_difference"] = f_last[col] - o_last[col]
 
         st_combo = f"{f_last['fighter_stance']}_{o_last['opponent_stance']}"
         diff_values['stance_combo'] = st_combo

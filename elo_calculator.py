@@ -100,6 +100,12 @@ def main():
     # Sort by date ascending
     fights.sort(key=lambda x: x['date'])
 
+    if not fights:
+        raise RuntimeError(
+            "ufc_data.csv contains no fight rows. ELO output was not overwritten; "
+            "fix or rerun advanced_stats_scraper.py first."
+        )
+
     elo_ratings = {}
     fight_counts = {}
     last_fight_date = {}
@@ -130,14 +136,27 @@ def main():
         expected_one = calculate_expected_score(rating_one_before, rating_two_before)
         expected_two = 1 - expected_one
 
-        actual_one = 1 if winner == fighter_one else 0
-        actual_two = 1 - actual_one
+        if winner == fighter_one:
+            actual_one, actual_two = 1.0, 0.0
+        elif winner == fighter_two:
+            actual_one, actual_two = 0.0, 1.0
+        elif winner == 'Draw':
+            actual_one = actual_two = 0.5
+        else:
+            # No contests and unrecognized/legacy missing outcomes must not be
+            # interpreted as wins for fighter two. They record activity below,
+            # but do not change either fighter's rating.
+            actual_one = actual_two = None
 
         k_one = get_k_factor(fights_one, days_since_last_one, win_type, params)
         k_two = get_k_factor(fights_two, days_since_last_two, win_type, params)
 
-        rating_one_after = update_elo_rating(rating_one_before, k_one, actual_one, expected_one)
-        rating_two_after = update_elo_rating(rating_two_before, k_two, actual_two, expected_two)
+        if actual_one is None:
+            rating_one_after = rating_one_before
+            rating_two_after = rating_two_before
+        else:
+            rating_one_after = update_elo_rating(rating_one_before, k_one, actual_one, expected_one)
+            rating_two_after = update_elo_rating(rating_two_before, k_two, actual_two, expected_two)
 
         elo_ratings[fighter_one] = rating_one_after
         elo_ratings[fighter_two] = rating_two_after
@@ -154,6 +173,12 @@ def main():
         fight['date'] = fight_date.strftime('%Y-%m-%d')
 
         output_rows.append(fight)
+
+    if not output_rows:
+        raise RuntimeError(
+            "No valid fights were available for ELO calculation. "
+            "ufc_data_with_elo.csv was not overwritten."
+        )
 
     # Write the output file
     fieldnames = list(output_rows[0].keys())

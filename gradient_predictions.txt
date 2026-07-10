@@ -1,676 +1,1018 @@
 ======================================================================
-*******Event Date: 2025-10-11*******
+*******Event Date: 2026-07-11*******
 ======================================================================
 ----------------------------------------------------------------------
-FIGHT: Bia Mesquita vs. Irina Alekseeva
+FIGHT: Adrian Yanez vs. Cody Garbrandt
 ----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Charles Oliveira vs. Mateusz Gamrot
-----------------------------------------------------------------------
-Mateusz Gamrot is predicted to win with probability 95.75% which would mean odds of -2253 or higher would be a favorable bet.
-Historically, the 0.90-1.00 bin wins 90.00% of the time, using this as the probability of a win, the favorable betting odds would be -900 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.5856458748371809
-   Style matchup => 0.4895833333333335
-   MovingAvg3 => 0.5286987853731068
-   MovingAvg5 => 0.5441433888641576
-   MovingAvg7 => 0.6225475189397641
-   MovingAvg10 => 0.8785004538515984
-   GradientBoost => 0.753323258476402
-   MLP => 0.5785778656853818
-
-----------------------------------------------------------------------
-FIGHT: Clayton Carpenter vs. Jafel Filho
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Deiveson Figueiredo vs. Montel Jackson
-----------------------------------------------------------------------
-Deiveson Figueiredo is predicted to win with probability 79.09% which would mean odds of -378 or higher would be a favorable bet.
-Historically, the 0.70-0.80 bin wins 72.00% of the time, using this as the probability of a win, the favorable betting odds would be -257 or higher.
+Adrian Yanez win probability (model): 68.29%
+Break-even implied probability: 68.29% -> fair odds ≈ -215 (American).
+For favorites, look for sportsbook odds less negative than -215 to keep a positive edge.
+Historical calibration: fights in the 0.60-0.70 bin have won 65.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 64.58% – 72.00%
+   95% CI: 63.87% – 72.71%
+   99% CI: 62.48% – 74.10%
+Elo ratings: Adrian Yanez 1103.52 vs Cody Garbrandt 1130.22 (Δ = -26.70).
+Elo-implied win probability: 46.17%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 23.96% – 70.00%
+   95% CI: 20.94% – 73.51%
+   99% CI: 16.17% – 79.22%
 
 Additional Model Scores:
-   Base logistic => 0.29608488980118897
-   Style matchup => 0.4895833333333335
-   MovingAvg3 => 0.537981713051477
-   MovingAvg5 => 0.5027117929616257
-   MovingAvg7 => 0.6560564830184465
-   MovingAvg10 => 0.784461344472948
-   GradientBoost => 0.43805150045308483
-   MLP => 0.44836124149739287
-
-----------------------------------------------------------------------
-FIGHT: Jhonata Diniz vs. Mario Pinto
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Joel Alvarez vs. Vicente Luque
-----------------------------------------------------------------------
-Vicente Luque is predicted to win with probability 85.20% which would mean odds of -576 or higher would be a favorable bet.
-Historically, the 0.80-0.90 bin wins 81.00% of the time, using this as the probability of a win, the favorable betting odds would be -426 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.4507224825739483
-   Style matchup => 0.45530726256983245
-   MovingAvg3 => 0.5656924044071834
-   MovingAvg5 => 0.7641746907073709
-   MovingAvg7 => 0.6563367169809805
+   Base logistic => 0.48676938244072865
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.5203042223488279
+   MovingAvg5 => 0.5777984849601024
+   MovingAvg7 => 0.6224934374415932
    MovingAvg10 => nef
-   GradientBoost => 0.5153191995482617
-   MLP => 0.49652969764258426
+   GradientBoost => 0.4949643774094759
+   MLP => 0.6310136439929376
 
 ----------------------------------------------------------------------
-FIGHT: Julia Polastri vs. Karolina Kowalkiewicz
+FIGHT: Alessandro Costa vs. Cody Durden
 ----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Kaan Ofli vs. Ricardo Ramos
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Luan Lacerda vs. Saimon Oliveira
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Lucas Almeida vs. Michael Aswell
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Lucas Rocha vs. Stewart Nicoll
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Mohammed Usman vs. Valter Walker
-----------------------------------------------------------------------
-Valter Walker is predicted to win with probability 57.29% which would mean odds of -134 or higher would be a favorable bet.
-Historically, the 0.50-0.60 bin wins 58.00% of the time, using this as the probability of a win, the favorable betting odds would be -138 or higher.
+Alessandro Costa win probability (model): 64.58%
+Break-even implied probability: 64.58% -> fair odds ≈ -182 (American).
+For favorites, look for sportsbook odds less negative than -182 to keep a positive edge.
+Historical calibration: fights in the 0.60-0.70 bin have won 65.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 61.03% – 68.13%
+   95% CI: 60.35% – 68.81%
+   99% CI: 59.02% – 70.14%
+Elo ratings: Alessandro Costa 993.22 vs Cody Durden 967.78 (Δ = +25.45).
+Elo-implied win probability: 53.66%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 24.70% – 80.34%
+   95% CI: 21.04% – 83.42%
+   99% CI: 15.55% – 87.92%
 
 Additional Model Scores:
-   Base logistic => 0.7606695335932652
-   Style matchup => 0.4112903225806452
-   MovingAvg3 => 0.7261332246497574
-   MovingAvg5 => nef
+   Base logistic => 0.48753534546199234
+   Style matchup => 0.44575093532870125
+   MovingAvg3 => 0.5315542718956449
+   MovingAvg5 => 0.5725899238363205
    MovingAvg7 => nef
    MovingAvg10 => nef
-   GradientBoost => 0.5325850519358764
-   MLP => 0.6204285298995661
+   GradientBoost => 0.533643054377142
+   MLP => 0.6197763516840356
 
 ----------------------------------------------------------------------
-FIGHT: Thomas Petersen vs. Vitor Petrino
+FIGHT: Benoit Saint Denis vs. Paddy Pimblett
 ----------------------------------------------------------------------
-Vitor Petrino is predicted to win with probability 63.61% which would mean odds of -175 or higher would be a favorable bet.
-Historically, the 0.60-0.70 bin wins 65.00% of the time, using this as the probability of a win, the favorable betting odds would be -186 or higher.
+Paddy Pimblett win probability (model): 56.23%
+Break-even implied probability: 56.23% -> fair odds ≈ -128 (American).
+For favorites, look for sportsbook odds less negative than -128 to keep a positive edge.
+Historical calibration: fights in the 0.50-0.60 bin have won 58.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 52.55% – 59.91%
+   95% CI: 51.84% – 60.62%
+   99% CI: 50.46% – 62.00%
+Elo ratings: Paddy Pimblett 1237.30 vs Benoit Saint Denis 1293.69 (Δ = -56.40).
+Elo-implied win probability: 41.95%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 18.05% – 70.35%
+   95% CI: 15.29% – 74.32%
+   99% CI: 11.22% – 80.52%
 
 Additional Model Scores:
-   Base logistic => 0.5087171600123426
-   Style matchup => 0.5283018867924529
-   MovingAvg3 => 0.33474432102574464
-   MovingAvg5 => nef
+   Base logistic => 0.3375776848644824
+   Style matchup => 0.45141065830721006
+   MovingAvg3 => 0.593855312127436
+   MovingAvg5 => 0.6954315556288676
    MovingAvg7 => nef
    MovingAvg10 => nef
-   GradientBoost => 0.64091724977564
-   MLP => 0.6086672490460754
+   GradientBoost => 0.3874857395320294
+   MLP => 0.5251036834905353
+
+----------------------------------------------------------------------
+FIGHT: Brandon Royval vs. Lone'er Kavanagh
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Cesar Almeida vs. Damian Pinas
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Conor McGregor vs. Max Holloway
+----------------------------------------------------------------------
+Max Holloway win probability (model): 78.10%
+Break-even implied probability: 78.10% -> fair odds ≈ -357 (American).
+For favorites, look for sportsbook odds less negative than -357 to keep a positive edge.
+Historical calibration: fights in the 0.70-0.80 bin have won 72.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 74.35% – 81.85%
+   95% CI: 73.63% – 82.57%
+   99% CI: 72.23% – 83.97%
+Elo ratings: Max Holloway 1373.27 vs Conor McGregor 1281.69 (Δ = +91.58).
+Elo-implied win probability: 62.88%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 40.49% – 80.84%
+   95% CI: 36.68% – 83.20%
+   99% CI: 30.11% – 86.95%
+
+Additional Model Scores:
+   Base logistic => 0.4826866499523874
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.48177654340308795
+   MovingAvg5 => 0.43339978057548234
+   MovingAvg7 => 0.26678966114343083
+   MovingAvg10 => 0.7204234867706327
+   GradientBoost => 0.510500938693041
+   MLP => 0.5655311081981206
+
+----------------------------------------------------------------------
+FIGHT: Cory Sandhagen vs. Mario Bautista
+----------------------------------------------------------------------
+Cory Sandhagen win probability (model): 89.17%
+Break-even implied probability: 89.17% -> fair odds ≈ -823 (American).
+For favorites, look for sportsbook odds less negative than -823 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 86.35% – 91.99%
+   95% CI: 85.81% – 92.53%
+   99% CI: 84.76% – 93.58%
+Elo ratings: Cory Sandhagen 1283.30 vs Mario Bautista 1246.93 (Δ = +36.37).
+Elo-implied win probability: 55.21%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 33.66% – 74.98%
+   95% CI: 30.25% – 77.80%
+   99% CI: 24.49% – 82.41%
+
+Additional Model Scores:
+   Base logistic => 0.50509011383059
+   Style matchup => 0.44575093532870125
+   MovingAvg3 => 0.5082280882568515
+   MovingAvg5 => 0.5504600877811235
+   MovingAvg7 => 0.49383908204048066
+   MovingAvg10 => 0.694247741181237
+   GradientBoost => 0.5937384009689798
+   MLP => 0.6351524620004362
+
+----------------------------------------------------------------------
+FIGHT: Elisha Ellison vs. Gable Steveson
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Farid Basharat vs. John Garza
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Kai Kamaka III vs. Luke Riley
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: King Green vs. Terrance McKinney
+----------------------------------------------------------------------
+King Green win probability (model): 53.04%
+Break-even implied probability: 53.04% -> fair odds ≈ -113 (American).
+For favorites, look for sportsbook odds less negative than -113 to keep a positive edge.
+Historical calibration: fights in the 0.50-0.60 bin have won 58.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 48.51% – 57.57%
+   95% CI: 47.65% – 58.43%
+   99% CI: 45.95% – 60.13%
+Elo ratings: King Green 1155.19 vs Terrance McKinney 1103.12 (Δ = +52.07).
+Elo-implied win probability: 57.44%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 35.59% – 76.72%
+   95% CI: 32.07% – 79.42%
+   99% CI: 26.07% – 83.78%
+
+Additional Model Scores:
+   Base logistic => 0.3650274590373461
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.5435825687627736
+   MovingAvg5 => 0.7749123160927494
+   MovingAvg7 => 0.6917018178742401
+   MovingAvg10 => 0.8681455835174318
+   GradientBoost => 0.27235085964799305
+   MLP => 0.35973215233255335
+
+----------------------------------------------------------------------
+FIGHT: Nikita Krylov vs. Robert Whittaker
+----------------------------------------------------------------------
+Robert Whittaker win probability (model): 86.49%
+Break-even implied probability: 86.49% -> fair odds ≈ -640 (American).
+For favorites, look for sportsbook odds less negative than -640 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 83.39% – 89.59%
+   95% CI: 82.80% – 90.18%
+   99% CI: 81.64% – 91.34%
+Elo ratings: Robert Whittaker 1227.52 vs Nikita Krylov 1148.67 (Δ = +78.85).
+Elo-implied win probability: 61.16%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 42.95% – 76.70%
+   95% CI: 39.71% – 79.01%
+   99% CI: 33.89% – 82.86%
+
+Additional Model Scores:
+   Base logistic => 0.4931039406989911
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.49761973583564567
+   MovingAvg5 => 0.507231711966182
+   MovingAvg7 => 0.5652315823966951
+   MovingAvg10 => 0.8263780680923419
+   GradientBoost => 0.44739130027573537
+   MLP => 0.5663282652429932
+
+----------------------------------------------------------------------
+FIGHT: Ryan Gandra vs. Zach Reese
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Tracy Cortez vs. Wang Cong
+----------------------------------------------------------------------
+(ERROR) Both sides aggregator<0.5 => conflict.
 
 ======================================================================
-*******Event Date: 2025-10-18*******
+*******Event Date: 2026-07-18*******
 ======================================================================
 ----------------------------------------------------------------------
-FIGHT: Aiemann Zahabi vs. Marlon Vera
-----------------------------------------------------------------------
-(ERROR) Both sides aggregator>0.5 => conflict.
-
-----------------------------------------------------------------------
-FIGHT: Aoriqileng vs. Cody Gibson
-----------------------------------------------------------------------
-Cody Gibson is predicted to win with probability 60.18% which would mean odds of -151 or higher would be a favorable bet.
-Historically, the 0.60-0.70 bin wins 65.00% of the time, using this as the probability of a win, the favorable betting odds would be -186 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.2789737772124786
-   Style matchup => 0.4990035870864885
-   MovingAvg3 => 0.6164248563304832
-   MovingAvg5 => 0.7408663455090804
-   MovingAvg7 => nef
-   MovingAvg10 => nef
-   GradientBoost => 0.3451523232527707
-   MLP => 0.2532691425253112
-
-----------------------------------------------------------------------
-FIGHT: Azamat Bekoev vs. Yousri Belgaroui
+FIGHT: Alberto Montes vs. Tommy McMillen
 ----------------------------------------------------------------------
 (ALERT) final_prediction_score=nef => aggregator missing data.
 
 ----------------------------------------------------------------------
-FIGHT: Brendan Allen vs. Reinier de Ridder
-----------------------------------------------------------------------
-Reinier de Ridder is predicted to win with probability 57.26% which would mean odds of -134 or higher would be a favorable bet.
-Historically, the 0.50-0.60 bin wins 58.00% of the time, using this as the probability of a win, the favorable betting odds would be -138 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.5001187148789767
-   Style matchup => 0.48408710217755446
-   MovingAvg3 => 0.560863815303847
-   MovingAvg5 => nef
-   MovingAvg7 => nef
-   MovingAvg10 => nef
-   GradientBoost => 0.4481318660907001
-   MLP => 0.3988290232599823
-
-----------------------------------------------------------------------
-FIGHT: Bruno Silva vs. HyunSung Park
-----------------------------------------------------------------------
-HyunSung Park is predicted to win with probability 77.18% which would mean odds of -338 or higher would be a favorable bet.
-Historically, the 0.70-0.80 bin wins 72.00% of the time, using this as the probability of a win, the favorable betting odds would be -257 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.6952874371293065
-   Style matchup => 0.5283018867924529
-   MovingAvg3 => 0.4314914939536421
-   MovingAvg5 => nef
-   MovingAvg7 => nef
-   MovingAvg10 => nef
-   GradientBoost => 0.7082494712038313
-   MLP => 0.710554067913791
-
-----------------------------------------------------------------------
-FIGHT: Charles Jourdain vs. Davey Grant
-----------------------------------------------------------------------
-Charles Jourdain is predicted to win with probability 58.72% which would mean odds of -142 or higher would be a favorable bet.
-Historically, the 0.50-0.60 bin wins 58.00% of the time, using this as the probability of a win, the favorable betting odds would be -138 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.616051335284262
-   Style matchup => 0.4990035870864885
-   MovingAvg3 => 0.42123387417029706
-   MovingAvg5 => 0.2884182504902399
-   MovingAvg7 => 0.1875378165614309
-   MovingAvg10 => 0.2743442626415504
-   GradientBoost => 0.5884719124199241
-   MLP => 0.6421134134512262
-
-----------------------------------------------------------------------
-FIGHT: Danny Barlow vs. Djorden Santos
+FIGHT: Alden Coria vs. Stewart Nicoll
 ----------------------------------------------------------------------
 (ALERT) final_prediction_score=nef => aggregator missing data.
 
 ----------------------------------------------------------------------
-FIGHT: Drew Dober vs. Kyle Prepolec
+FIGHT: Allen Frye Jr. vs. Alvin Hines
 ----------------------------------------------------------------------
 (ALERT) final_prediction_score=nef => aggregator missing data.
 
 ----------------------------------------------------------------------
-FIGHT: Jasmine Jasudavicius vs. Manon Fiorot
-----------------------------------------------------------------------
-(ERROR) Both sides aggregator>0.5 => conflict.
-
-----------------------------------------------------------------------
-FIGHT: Kevin Holland vs. Mike Malott
-----------------------------------------------------------------------
-Kevin Holland is predicted to win with probability 63.57% which would mean odds of -174 or higher would be a favorable bet.
-Historically, the 0.60-0.70 bin wins 65.00% of the time, using this as the probability of a win, the favorable betting odds would be -186 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.4853580129923449
-   Style matchup => 0.5283018867924529
-   MovingAvg3 => 0.6264808593480348
-   MovingAvg5 => nef
-   MovingAvg7 => nef
-   MovingAvg10 => nef
-   GradientBoost => 0.49541054926730266
-   MLP => 0.575208738989926
-
-----------------------------------------------------------------------
-FIGHT: Kyle Nelson vs. Matt Frevola
-----------------------------------------------------------------------
-Matt Frevola is predicted to win with probability 52.88% which would mean odds of -112 or higher would be a favorable bet.
-Historically, the 0.50-0.60 bin wins 58.00% of the time, using this as the probability of a win, the favorable betting odds would be -138 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.5033428397181912
-   Style matchup => 0.4112903225806452
-   MovingAvg3 => 0.5908841315984146
-   MovingAvg5 => 0.47518883837279385
-   MovingAvg7 => 0.2792272229858124
-   MovingAvg10 => nef
-   GradientBoost => 0.4330902906268945
-   MLP => 0.6011960316337641
-
-----------------------------------------------------------------------
-FIGHT: Melissa Croden vs. Tainara Lisboa
+FIGHT: Austin Bashi vs. Jose Delgado
 ----------------------------------------------------------------------
 (ALERT) final_prediction_score=nef => aggregator missing data.
 
 ----------------------------------------------------------------------
-FIGHT: Ravena Oliveira vs. Stephanie Luciano
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-======================================================================
-*******Event Date: 2025-10-25*******
-======================================================================
-----------------------------------------------------------------------
-FIGHT: Abdul-Kareem Al-Selwady vs. Matheus Camilo
+FIGHT: Chase Hooper vs. Mitch Ramirez
 ----------------------------------------------------------------------
 (ALERT) final_prediction_score=nef => aggregator missing data.
 
 ----------------------------------------------------------------------
-FIGHT: Aleksandar Rakic vs. Azamat Murzakanov
-----------------------------------------------------------------------
-Azamat Murzakanov is predicted to win with probability 62.09% which would mean odds of -164 or higher would be a favorable bet.
-Historically, the 0.60-0.70 bin wins 65.00% of the time, using this as the probability of a win, the favorable betting odds would be -186 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.46634277304688765
-   Style matchup => 0.4990035870864885
-   MovingAvg3 => 0.6610584770652963
-   MovingAvg5 => nef
-   MovingAvg7 => nef
-   MovingAvg10 => nef
-   GradientBoost => 0.44706968454109125
-   MLP => 0.4621602214424235
-
-----------------------------------------------------------------------
-FIGHT: Alexander Volkov vs. Jailton Almeida
-----------------------------------------------------------------------
-Jailton Almeida is predicted to win with probability 87.29% which would mean odds of -687 or higher would be a favorable bet.
-Historically, the 0.80-0.90 bin wins 81.00% of the time, using this as the probability of a win, the favorable betting odds would be -426 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.5620232003322237
-   Style matchup => 0.48275862068965514
-   MovingAvg3 => 0.38516173900458256
-   MovingAvg5 => 0.2571305381986287
-   MovingAvg7 => 0.21919162554593624
-   MovingAvg10 => nef
-   GradientBoost => 0.8359096835025603
-   MLP => 0.5571509601516204
-
-----------------------------------------------------------------------
-FIGHT: Azat Maksum vs. Mitch Raposo
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Chris Barnett vs. Hamdy Abdelwahab
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Ciryl Gane vs. Tom Aspinall
-----------------------------------------------------------------------
-Tom Aspinall is predicted to win with probability 89.34% which would mean odds of -838 or higher would be a favorable bet.
-Historically, the 0.80-0.90 bin wins 81.00% of the time, using this as the probability of a win, the favorable betting odds would be -426 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.4728537480172958
-   Style matchup => 0.3523809523809523
-   MovingAvg3 => 0.6610772831389276
-   MovingAvg5 => 0.7581998068875937
-   MovingAvg7 => 0.9874397455313212
-   MovingAvg10 => nef
-   GradientBoost => 0.5210235165121465
-   MLP => 0.5577080904885441
-
-----------------------------------------------------------------------
-FIGHT: Ikram Aliskerov vs. JunYong Park
+FIGHT: Christian Leroy Duncan vs. Jared Cannonier
 ----------------------------------------------------------------------
 (ERROR) Both sides aggregator<0.5 => conflict.
 
 ----------------------------------------------------------------------
-FIGHT: Jaqueline Amorim vs. Mizuki
+FIGHT: Dione Barbosa vs. Veronica Hardy
 ----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Mackenzie Dern vs. Virna Jandiroba
-----------------------------------------------------------------------
-Virna Jandiroba is predicted to win with probability 72.67% which would mean odds of -266 or higher would be a favorable bet.
-Historically, the 0.70-0.80 bin wins 72.00% of the time, using this as the probability of a win, the favorable betting odds would be -257 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.5289964340644104
-   Style matchup => 0.48408710217755446
-   MovingAvg3 => 0.5663772700396418
-   MovingAvg5 => 0.6436247347812042
-   MovingAvg7 => 0.666272497904574
-   MovingAvg10 => 0.5487011556379582
-   GradientBoost => 0.5476578509586637
-   MLP => 0.5212102981583299
-
-----------------------------------------------------------------------
-FIGHT: Mario Bautista vs. Umar Nurmagomedov
-----------------------------------------------------------------------
-Umar Nurmagomedov is predicted to win with probability 70.37% which would mean odds of -237 or higher would be a favorable bet.
-Historically, the 0.70-0.80 bin wins 72.00% of the time, using this as the probability of a win, the favorable betting odds would be -257 or higher.
+Dione Barbosa win probability (model): 80.16%
+Break-even implied probability: 80.16% -> fair odds ≈ -404 (American).
+For favorites, look for sportsbook odds less negative than -404 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 77.67% – 82.65%
+   95% CI: 77.20% – 83.12%
+   99% CI: 76.26% – 84.06%
+Elo ratings: Dione Barbosa 1062.59 vs Veronica Hardy 1044.41 (Δ = +18.18).
+Elo-implied win probability: 52.61%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 22.09% – 81.30%
+   95% CI: 18.55% – 84.41%
+   99% CI: 13.39% – 88.86%
 
 Additional Model Scores:
-   Base logistic => 0.6912327804303533
-   Style matchup => 0.48408710217755446
-   MovingAvg3 => 0.46512666532727365
-   MovingAvg5 => 0.3817877959027528
+   Base logistic => 0.5148749321880146
+   Style matchup => 0.5407202216066482
+   MovingAvg3 => 0.5537196183814962
+   MovingAvg5 => nef
    MovingAvg7 => nef
    MovingAvg10 => nef
-   GradientBoost => 0.622297778549524
-   MLP => 0.6347131896196774
-
-======================================================================
-*******Event Date: 2025-11-01*******
-======================================================================
-----------------------------------------------------------------------
-FIGHT: Ante Delija vs. Waldo Cortes-Acosta
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
+   GradientBoost => 0.5373999875618662
+   MLP => 0.4463785226062791
 
 ----------------------------------------------------------------------
-FIGHT: David Onama vs. Steve Garcia
+FIGHT: Dricus Du Plessis vs. Kamaru Usman
 ----------------------------------------------------------------------
-Steve Garcia is predicted to win with probability 72.83% which would mean odds of -268 or higher would be a favorable bet.
-Historically, the 0.70-0.80 bin wins 72.00% of the time, using this as the probability of a win, the favorable betting odds would be -257 or higher.
+Kamaru Usman win probability (model): 65.42%
+Break-even implied probability: 65.42% -> fair odds ≈ -189 (American).
+For favorites, look for sportsbook odds less negative than -189 to keep a positive edge.
+Historical calibration: fights in the 0.60-0.70 bin have won 65.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 61.63% – 69.21%
+   95% CI: 60.90% – 69.94%
+   99% CI: 59.48% – 71.36%
+Elo ratings: Kamaru Usman 1350.50 vs Dricus Du Plessis 1374.68 (Δ = -24.17).
+Elo-implied win probability: 46.53%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 23.34% – 71.32%
+   95% CI: 20.27% – 74.87%
+   99% CI: 15.47% – 80.53%
 
 Additional Model Scores:
-   Base logistic => 0.48957038874540176
-   Style matchup => 0.4990035870864885
-   MovingAvg3 => 0.513738379545337
-   MovingAvg5 => 0.4891656954370127
-   MovingAvg7 => 0.8793066210647291
+   Base logistic => 0.3416774718670786
+   Style matchup => 0.5407202216066482
+   MovingAvg3 => 0.5201202653494094
+   MovingAvg5 => 0.6345831272657065
+   MovingAvg7 => 0.7234562328886095
    MovingAvg10 => nef
-   GradientBoost => 0.45805858965105467
-   MLP => 0.46461142283666407
+   GradientBoost => 0.4050106316433775
+   MLP => 0.3763108985098021
 
 ----------------------------------------------------------------------
-FIGHT: Donte Johnson vs. Nick Klein
+FIGHT: Fatima Kline vs. Tabatha Ricci
+----------------------------------------------------------------------
+Fatima Kline win probability (model): 63.24%
+Break-even implied probability: 63.24% -> fair odds ≈ -172 (American).
+For favorites, look for sportsbook odds less negative than -172 to keep a positive edge.
+Historical calibration: fights in the 0.60-0.70 bin have won 65.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 60.23% – 66.25%
+   95% CI: 59.66% – 66.82%
+   99% CI: 58.53% – 67.95%
+Elo ratings: Fatima Kline 1120.19 vs Tabatha Ricci 1126.43 (Δ = -6.23).
+Elo-implied win probability: 49.10%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 17.71% – 81.22%
+   95% CI: 14.55% – 84.54%
+   99% CI: 10.17% – 89.15%
+
+Additional Model Scores:
+   Base logistic => 0.5263944241676345
+   Style matchup => 0.44575093532870125
+   MovingAvg3 => 0.7555036767687449
+   MovingAvg5 => nef
+   MovingAvg7 => nef
+   MovingAvg10 => nef
+   GradientBoost => 0.5259890399657708
+   MLP => 0.6038797833406917
+
+----------------------------------------------------------------------
+FIGHT: Felipe Franco vs. Levi Rodrigues Jr.
 ----------------------------------------------------------------------
 (ALERT) final_prediction_score=nef => aggregator missing data.
 
 ----------------------------------------------------------------------
-FIGHT: Isaac Dulgarian vs. Yadier del Valle
+FIGHT: Jacobe Smith vs. Kevin Holland
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Jean-Paul Lebosnoyani vs. Seokhyeon Ko
 ----------------------------------------------------------------------
 (ALERT) final_prediction_score=nef => aggregator missing data.
 
 ======================================================================
-*******Event Date: 2025-11-08*******
+*******Event Date: 2026-07-25*******
 ======================================================================
 ----------------------------------------------------------------------
-FIGHT: Adrian Yanez vs. Cristian Quinonez
+FIGHT: Axel Sola vs. Ismael Bonfim
 ----------------------------------------------------------------------
 (ALERT) final_prediction_score=nef => aggregator missing data.
 
 ----------------------------------------------------------------------
-FIGHT: Denise Gomes vs. Tecia Pennington
+FIGHT: Brendson Ribeiro vs. Magomed Tuchalov
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Damian Rzepecki vs. Magomed Zaynukov
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Dustin Jacoby vs. Uran Satybaldiev
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Islam Dulatov vs. Wellington Turman
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Khalil Rountree Jr. vs. Magomed Ankalaev
+----------------------------------------------------------------------
+Magomed Ankalaev win probability (model): 64.47%
+Break-even implied probability: 64.47% -> fair odds ≈ -181 (American).
+For favorites, look for sportsbook odds less negative than -181 to keep a positive edge.
+Historical calibration: fights in the 0.60-0.70 bin have won 65.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 60.13% – 68.81%
+   95% CI: 59.30% – 69.64%
+   99% CI: 57.67% – 71.27%
+Elo ratings: Magomed Ankalaev 1320.62 vs Khalil Rountree Jr. 1144.04 (Δ = +176.58).
+Elo-implied win probability: 73.43%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 51.46% – 87.81%
+   95% CI: 47.28% – 89.49%
+   99% CI: 39.74% – 92.05%
+
+Additional Model Scores:
+   Base logistic => 0.5981753663562704
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.40125354946936376
+   MovingAvg5 => 0.2679744578336817
+   MovingAvg7 => 0.22445339989337443
+   MovingAvg10 => 0.35919802081856633
+   GradientBoost => 0.6029161354863702
+   MLP => 0.7209281665223374
+
+----------------------------------------------------------------------
+FIGHT: Mike Davis vs. Nurullo Aliev
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Ramazan Temirov vs. Steve Erceg
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Rizvan Kuniev vs. Tyrell Fortune
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Thomas Petersen vs. Valter Walker
+----------------------------------------------------------------------
+Valter Walker win probability (model): 68.18%
+Break-even implied probability: 68.18% -> fair odds ≈ -214 (American).
+For favorites, look for sportsbook odds less negative than -214 to keep a positive edge.
+Historical calibration: fights in the 0.60-0.70 bin have won 65.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 65.27% – 71.09%
+   95% CI: 64.72% – 71.64%
+   99% CI: 63.63% – 72.73%
+Elo ratings: Valter Walker 1160.91 vs Thomas Petersen 1025.63 (Δ = +135.28).
+Elo-implied win probability: 68.54%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 33.76% – 90.31%
+   95% CI: 28.83% – 92.14%
+   99% CI: 21.34% – 94.59%
+
+Additional Model Scores:
+   Base logistic => 0.5651433859059376
+   Style matchup => 0.45141065830721006
+   MovingAvg3 => 0.4490881163736536
+   MovingAvg5 => nef
+   MovingAvg7 => nef
+   MovingAvg10 => nef
+   GradientBoost => 0.6650695701351426
+   MLP => 0.6408397026097729
+
+======================================================================
+*******Event Date: 2026-08-01*******
+======================================================================
+----------------------------------------------------------------------
+FIGHT: Aleksandar Rakic vs. Marcin Tybura
+----------------------------------------------------------------------
+Aleksandar Rakic win probability (model): 83.64%
+Break-even implied probability: 83.64% -> fair odds ≈ -511 (American).
+For favorites, look for sportsbook odds less negative than -511 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 80.29% – 86.99%
+   95% CI: 79.64% – 87.64%
+   99% CI: 78.39% – 88.89%
+Elo ratings: Aleksandar Rakic 1091.93 vs Marcin Tybura 1086.08 (Δ = +5.85).
+Elo-implied win probability: 50.84%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 28.46% – 72.89%
+   95% CI: 25.19% – 76.06%
+   99% CI: 19.86% – 81.19%
+
+Additional Model Scores:
+   Base logistic => 0.7323132568527556
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.430468971386292
+   MovingAvg5 => 0.39756091962873147
+   MovingAvg7 => 0.3069596431752702
+   MovingAvg10 => 0.6761201902058586
+   GradientBoost => 0.665859496428541
+   MLP => 0.7490542932312082
+
+----------------------------------------------------------------------
+FIGHT: Bogdan Grad vs. Dennis Buzukja
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Bogdan Guskov vs. Jan Blachowicz
+----------------------------------------------------------------------
+Bogdan Guskov win probability (model): 90.00%
+Break-even implied probability: 90.00% -> fair odds ≈ -900 (American).
+For favorites, look for sportsbook odds less negative than -900 to keep a positive edge.
+Historical calibration: fights in the 0.90-1.00 bin have won 90.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 87.77% – 92.23%
+   95% CI: 87.35% – 92.65%
+   99% CI: 86.51% – 93.49%
+Elo ratings: Bogdan Guskov 1195.37 vs Jan Blachowicz 1228.63 (Δ = -33.26).
+Elo-implied win probability: 45.23%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 18.93% – 74.50%
+   95% CI: 15.94% – 78.24%
+   99% CI: 11.58% – 83.89%
+
+Additional Model Scores:
+   Base logistic => 0.6058623773127483
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.6496166602616412
+   MovingAvg5 => 0.8711787192216415
+   MovingAvg7 => nef
+   MovingAvg10 => nef
+   GradientBoost => 0.5903486883396021
+   MLP => 0.7541660992886553
+
+----------------------------------------------------------------------
+FIGHT: Daniel Rodriguez vs. Uros Medic
+----------------------------------------------------------------------
+Uros Medic win probability (model): 85.74%
+Break-even implied probability: 85.74% -> fair odds ≈ -601 (American).
+For favorites, look for sportsbook odds less negative than -601 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 82.95% – 88.53%
+   95% CI: 82.42% – 89.06%
+   99% CI: 81.38% – 90.10%
+Elo ratings: Uros Medic 1168.27 vs Daniel Rodriguez 1221.54 (Δ = -53.27).
+Elo-implied win probability: 42.39%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 21.15% – 66.88%
+   95% CI: 18.39% – 70.62%
+   99% CI: 14.07% – 76.78%
+
+Additional Model Scores:
+   Base logistic => 0.5336280639256027
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.5022616283179437
+   MovingAvg5 => 0.691884504536222
+   MovingAvg7 => 0.6611469854056781
+   MovingAvg10 => nef
+   GradientBoost => 0.549418527650113
+   MLP => 0.6734499917367033
+
+----------------------------------------------------------------------
+FIGHT: Dusko Todorovic vs. Robert Valentin
+----------------------------------------------------------------------
+(ERROR) Both sides aggregator<0.5 => conflict.
+
+----------------------------------------------------------------------
+FIGHT: Gilbert Urbina vs. Vlasto Cepo
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Hailey Cowan vs. Nina Milosevic
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Josias Musasa vs. Mark Vologdin
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Jovan Leka vs. Max Gimenis
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Ludovit Klein vs. Tofiq Musayev
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Michael Oliveira vs. Oban Elliott
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+======================================================================
+*******Event Date: 2026-08-08*******
+======================================================================
+----------------------------------------------------------------------
+FIGHT: Mateusz Gamrot vs. Quillan Salkilld
+----------------------------------------------------------------------
+(ERROR) Both sides aggregator>0.5 => conflict.
+
+======================================================================
+*******Event Date: 2026-08-15*******
+======================================================================
+----------------------------------------------------------------------
+FIGHT: Chidi Njokuani vs. Geoff Neal
+----------------------------------------------------------------------
+Geoff Neal win probability (model): 83.11%
+Break-even implied probability: 83.11% -> fair odds ≈ -492 (American).
+For favorites, look for sportsbook odds less negative than -492 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 80.12% – 86.10%
+   95% CI: 79.55% – 86.67%
+   99% CI: 78.43% – 87.79%
+Elo ratings: Geoff Neal 1125.99 vs Chidi Njokuani 1011.49 (Δ = +114.50).
+Elo-implied win probability: 65.91%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 40.38% – 84.65%
+   95% CI: 36.13% – 86.85%
+   99% CI: 28.96% – 90.16%
+
+Additional Model Scores:
+   Base logistic => 0.6790963857619724
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.48505359641306606
+   MovingAvg5 => 0.499187102447175
+   MovingAvg7 => 0.5768616398654642
+   MovingAvg10 => nef
+   GradientBoost => 0.6605144895110305
+   MLP => 0.6825935396839339
+
+----------------------------------------------------------------------
+FIGHT: Dustin Stoltzfus vs. Mansur Abdul-Malik
+----------------------------------------------------------------------
+Mansur Abdul-Malik win probability (model): 54.25%
+Break-even implied probability: 54.25% -> fair odds ≈ -119 (American).
+For favorites, look for sportsbook odds less negative than -119 to keep a positive edge.
+Historical calibration: fights in the 0.50-0.60 bin have won 58.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 51.14% – 57.36%
+   95% CI: 50.55% – 57.95%
+   99% CI: 49.38% – 59.12%
+Elo ratings: Mansur Abdul-Malik 1078.59 vs Dustin Stoltzfus 961.57 (Δ = +117.03).
+Elo-implied win probability: 66.23%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 31.94% – 89.13%
+   95% CI: 27.22% – 91.14%
+   99% CI: 20.08% – 93.87%
+
+Additional Model Scores:
+   Base logistic => 0.6972950536656465
+   Style matchup => 0.49146341463414644
+   MovingAvg3 => 0.28258061550260966
+   MovingAvg5 => nef
+   MovingAvg7 => nef
+   MovingAvg10 => nef
+   GradientBoost => 0.6452077692575207
+   MLP => 0.6733000680478968
+
+----------------------------------------------------------------------
+FIGHT: Edson Barboza vs. Esteban Ribovics
+----------------------------------------------------------------------
+Esteban Ribovics win probability (model): 71.54%
+Break-even implied probability: 71.54% -> fair odds ≈ -251 (American).
+For favorites, look for sportsbook odds less negative than -251 to keep a positive edge.
+Historical calibration: fights in the 0.70-0.80 bin have won 72.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 68.19% – 74.89%
+   95% CI: 67.55% – 75.53%
+   99% CI: 66.29% – 76.79%
+Elo ratings: Esteban Ribovics 1104.04 vs Edson Barboza 1098.55 (Δ = +5.49).
+Elo-implied win probability: 50.79%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 24.17% – 76.97%
+   95% CI: 20.75% – 80.27%
+   99% CI: 15.53% – 85.28%
+
+Additional Model Scores:
+   Base logistic => 0.6381068981365209
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.49652557910134815
+   MovingAvg5 => 0.672070510559648
+   MovingAvg7 => nef
+   MovingAvg10 => nef
+   GradientBoost => 0.5993069528289581
+   MLP => 0.7599572407767732
+
+----------------------------------------------------------------------
+FIGHT: Erin Blanchfield vs. Jasmine Jasudavicius
+----------------------------------------------------------------------
+Erin Blanchfield win probability (model): 82.46%
+Break-even implied probability: 82.46% -> fair odds ≈ -470 (American).
+For favorites, look for sportsbook odds less negative than -470 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 79.43% – 85.49%
+   95% CI: 78.85% – 86.07%
+   99% CI: 77.71% – 87.21%
+Elo ratings: Erin Blanchfield 1312.95 vs Jasmine Jasudavicius 1203.87 (Δ = +109.08).
+Elo-implied win probability: 65.20%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 38.52% – 84.86%
+   95% CI: 34.21% – 87.10%
+   99% CI: 27.06% – 90.44%
+
+Additional Model Scores:
+   Base logistic => 0.7621348631628132
+   Style matchup => 0.49146341463414644
+   MovingAvg3 => 0.48532381055952667
+   MovingAvg5 => 0.5387455256198931
+   MovingAvg7 => 0.4571438817523899
+   MovingAvg10 => nef
+   GradientBoost => 0.7591554899204244
+   MLP => 0.7939416878681397
+
+----------------------------------------------------------------------
+FIGHT: Gillian Robertson vs. Mackenzie Dern
+----------------------------------------------------------------------
+Mackenzie Dern win probability (model): 62.53%
+Break-even implied probability: 62.53% -> fair odds ≈ -167 (American).
+For favorites, look for sportsbook odds less negative than -167 to keep a positive edge.
+Historical calibration: fights in the 0.60-0.70 bin have won 65.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 58.14% – 66.92%
+   95% CI: 57.30% – 67.76%
+   99% CI: 55.66% – 69.40%
+Elo ratings: Mackenzie Dern 1213.10 vs Gillian Robertson 1217.20 (Δ = -4.09).
+Elo-implied win probability: 49.41%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 30.48% – 68.51%
+   95% CI: 27.53% – 71.52%
+   99% CI: 22.51% – 76.65%
+
+Additional Model Scores:
+   Base logistic => 0.4465740173544853
+   Style matchup => 0.45141065830721006
+   MovingAvg3 => 0.46314546069655294
+   MovingAvg5 => 0.4211382226032357
+   MovingAvg7 => 0.3905144399488267
+   MovingAvg10 => 0.4959172647715315
+   GradientBoost => 0.5392281645957662
+   MLP => 0.49522727495655827
+
+----------------------------------------------------------------------
+FIGHT: Ian Machado Garry vs. Islam Makhachev
+----------------------------------------------------------------------
+Islam Makhachev win probability (model): 88.15%
+Break-even implied probability: 88.15% -> fair odds ≈ -744 (American).
+For favorites, look for sportsbook odds less negative than -744 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 85.22% – 91.08%
+   95% CI: 84.66% – 91.64%
+   99% CI: 83.56% – 92.74%
+Elo ratings: Islam Makhachev 1532.08 vs Ian Machado Garry 1318.98 (Δ = +213.10).
+Elo-implied win probability: 77.32%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 52.56% – 91.30%
+   95% CI: 47.80% – 92.70%
+   99% CI: 39.38% – 94.71%
+
+Additional Model Scores:
+   Base logistic => 0.6133402375138527
+   Style matchup => 0.5407202216066482
+   MovingAvg3 => 0.5183539602113355
+   MovingAvg5 => 0.540021788242585
+   MovingAvg7 => 0.5995824613473528
+   MovingAvg10 => 0.7882620155999032
+   GradientBoost => 0.6003196618186406
+   MLP => 0.5322193388402467
+
+----------------------------------------------------------------------
+FIGHT: Jalin Turner vs. Kaue Fernandes
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Jeremiah Wells vs. Myktybek Orolbai
+----------------------------------------------------------------------
+(ERROR) Both sides aggregator<0.5 => conflict.
+
+----------------------------------------------------------------------
+FIGHT: Neil Magny vs. Ramiz Brahimaj
+----------------------------------------------------------------------
+Ramiz Brahimaj win probability (model): 59.06%
+Break-even implied probability: 59.06% -> fair odds ≈ -144 (American).
+For favorites, look for sportsbook odds less negative than -144 to keep a positive edge.
+Historical calibration: fights in the 0.50-0.60 bin have won 58.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 55.14% – 62.98%
+   95% CI: 54.39% – 63.73%
+   99% CI: 52.92% – 65.20%
+Elo ratings: Ramiz Brahimaj 1068.11 vs Neil Magny 1152.38 (Δ = -84.27).
+Elo-implied win probability: 38.10%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 17.34% – 64.36%
+   95% CI: 14.86% – 68.46%
+   99% CI: 11.12% – 75.19%
+
+Additional Model Scores:
+   Base logistic => 0.5588981063032423
+   Style matchup => 0.5146198830409356
+   MovingAvg3 => 0.4953240713964932
+   MovingAvg5 => 0.5152542729646358
+   MovingAvg7 => 0.5067392762173812
+   MovingAvg10 => nef
+   GradientBoost => 0.5282399998571601
+   MLP => 0.6210468022183597
+
+----------------------------------------------------------------------
+FIGHT: Tresean Gore vs. Vicente Luque
+----------------------------------------------------------------------
+Vicente Luque win probability (model): 55.32%
+Break-even implied probability: 55.32% -> fair odds ≈ -124 (American).
+For favorites, look for sportsbook odds less negative than -124 to keep a positive edge.
+Historical calibration: fights in the 0.50-0.60 bin have won 58.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 51.63% – 59.01%
+   95% CI: 50.92% – 59.72%
+   99% CI: 49.54% – 61.10%
+Elo ratings: Vicente Luque 1231.60 vs Tresean Gore 1035.70 (Δ = +195.90).
+Elo-implied win probability: 75.54%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 44.64% – 92.21%
+   95% CI: 39.35% – 93.63%
+   99% CI: 30.65% – 95.57%
+
+Additional Model Scores:
+   Base logistic => 0.5108576400524902
+   Style matchup => 0.44575093532870125
+   MovingAvg3 => 0.5519286166584786
+   MovingAvg5 => 0.5945377742711621
+   MovingAvg7 => nef
+   MovingAvg10 => nef
+   GradientBoost => 0.4766141354351269
+   MLP => 0.6105024687761227
+
+======================================================================
+*******Event Date: 2026-08-22*******
+======================================================================
+----------------------------------------------------------------------
+FIGHT: Anthony Hernandez vs. Gregory Rodrigues
+----------------------------------------------------------------------
+Anthony Hernandez win probability (model): 73.56%
+Break-even implied probability: 73.56% -> fair odds ≈ -278 (American).
+For favorites, look for sportsbook odds less negative than -278 to keep a positive edge.
+Historical calibration: fights in the 0.70-0.80 bin have won 72.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 69.56% – 77.56%
+   95% CI: 68.79% – 78.33%
+   99% CI: 67.30% – 79.82%
+Elo ratings: Anthony Hernandez 1239.27 vs Gregory Rodrigues 1230.83 (Δ = +8.45).
+Elo-implied win probability: 51.22%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 28.77% – 73.19%
+   95% CI: 25.47% – 76.33%
+   99% CI: 20.09% – 81.42%
+
+Additional Model Scores:
+   Base logistic => 0.549065553806052
+   Style matchup => 0.5407202216066482
+   MovingAvg3 => 0.549802244928472
+   MovingAvg5 => 0.5616687772096757
+   MovingAvg7 => 0.547010582868204
+   MovingAvg10 => 0.7682082482101438
+   GradientBoost => 0.5378875971412941
+   MLP => 0.6129257603451435
+
+----------------------------------------------------------------------
+FIGHT: Carli Judice vs. Jeisla Chaves
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Elise Reed vs. Shanelle Dyer
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Jackson McVey vs. Wes Schultz
+----------------------------------------------------------------------
+(ALERT) final_prediction_score=nef => aggregator missing data.
+
+----------------------------------------------------------------------
+FIGHT: Kennedy Nzechukwu vs. Shamil Gaziev
+----------------------------------------------------------------------
+Kennedy Nzechukwu win probability (model): 87.79%
+Break-even implied probability: 87.79% -> fair odds ≈ -719 (American).
+For favorites, look for sportsbook odds less negative than -719 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 85.36% – 90.22%
+   95% CI: 84.89% – 90.69%
+   99% CI: 83.98% – 91.60%
+Elo ratings: Kennedy Nzechukwu 1057.58 vs Shamil Gaziev 1022.51 (Δ = +35.06).
+Elo-implied win probability: 55.03%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 25.69% – 81.24%
+   95% CI: 21.92% – 84.21%
+   99% CI: 16.24% – 88.53%
+
+Additional Model Scores:
+   Base logistic => 0.5517731388341016
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.6874180506279098
+   MovingAvg5 => 0.8113765800654522
+   MovingAvg7 => nef
+   MovingAvg10 => nef
+   GradientBoost => 0.5527204252939034
+   MLP => 0.5773103941281277
+
+----------------------------------------------------------------------
+FIGHT: Reinier de Ridder vs. Roman Dolidze
+----------------------------------------------------------------------
+(ERROR) Both sides aggregator<0.5 => conflict.
+
+----------------------------------------------------------------------
+FIGHT: Serghei Spivac vs. Vitor Petrino
+----------------------------------------------------------------------
+Vitor Petrino win probability (model): 88.65%
+Break-even implied probability: 88.65% -> fair odds ≈ -781 (American).
+For favorites, look for sportsbook odds less negative than -781 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 86.12% – 91.18%
+   95% CI: 85.64% – 91.66%
+   99% CI: 84.69% – 92.61%
+Elo ratings: Vitor Petrino 1150.74 vs Serghei Spivac 1137.03 (Δ = +13.71).
+Elo-implied win probability: 51.97%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 27.49% – 75.54%
+   95% CI: 24.05% – 78.71%
+   99% CI: 18.58% – 83.69%
+
+Additional Model Scores:
+   Base logistic => 0.595020289150838
+   Style matchup => 0.49146341463414644
+   MovingAvg3 => 0.5362949575953692
+   MovingAvg5 => 0.656396412230337
+   MovingAvg7 => 0.717811800287924
+   MovingAvg10 => nef
+   GradientBoost => 0.5358825634146493
+   MLP => 0.5505723015702688
+
+======================================================================
+*******Event Date: 2026-08-29*******
+======================================================================
+----------------------------------------------------------------------
+FIGHT: Alex Perez vs. Sumudaerji
 ----------------------------------------------------------------------
 (ERROR) Both sides aggregator>0.5 => conflict.
 
 ----------------------------------------------------------------------
-FIGHT: Gabriel Bonfim vs. Randy Brown
+FIGHT: Denise Gomes vs. Yan Xiaonan
 ----------------------------------------------------------------------
-Gabriel Bonfim is predicted to win with probability 92.90% which would mean odds of -1308 or higher would be a favorable bet.
-Historically, the 0.90-1.00 bin wins 90.00% of the time, using this as the probability of a win, the favorable betting odds would be -900 or higher.
+Denise Gomes win probability (model): 87.53%
+Break-even implied probability: 87.53% -> fair odds ≈ -702 (American).
+For favorites, look for sportsbook odds less negative than -702 to keep a positive edge.
+Historical calibration: fights in the 0.80-0.90 bin have won 81.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 84.90% – 90.16%
+   95% CI: 84.39% – 90.67%
+   99% CI: 83.41% – 91.65%
+Elo ratings: Denise Gomes 1149.25 vs Yan Xiaonan 1162.43 (Δ = -13.18).
+Elo-implied win probability: 48.10%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 23.46% – 73.71%
+   95% CI: 20.25% – 77.18%
+   99% CI: 15.31% – 82.62%
 
 Additional Model Scores:
-   Base logistic => 0.6020229951851451
-   Style matchup => 0.48275862068965514
-   MovingAvg3 => 0.5284011971349891
-   MovingAvg5 => 0.8616955878351962
-   MovingAvg7 => nef
+   Base logistic => 0.6881587866579705
+   Style matchup => 0.49135559921414534
+   MovingAvg3 => 0.5182029855793876
+   MovingAvg5 => 0.5585299271358835
+   MovingAvg7 => 0.6846260497142793
    MovingAvg10 => nef
-   GradientBoost => 0.5589403109289506
-   MLP => 0.5985049913961156
+   GradientBoost => 0.7018263143690932
+   MLP => 0.6993061580577187
 
 ----------------------------------------------------------------------
-FIGHT: Jacqueline Cavalcanti vs. Mayra Bueno Silva
-----------------------------------------------------------------------
-Jacqueline Cavalcanti is predicted to win with probability 62.94% which would mean odds of -170 or higher would be a favorable bet.
-Historically, the 0.60-0.70 bin wins 65.00% of the time, using this as the probability of a win, the favorable betting odds would be -186 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.6893378987198713
-   Style matchup => 0.47472527472527487
-   MovingAvg3 => 0.36601011980785664
-   MovingAvg5 => nef
-   MovingAvg7 => nef
-   MovingAvg10 => nef
-   GradientBoost => 0.6888476254909371
-   MLP => 0.6196483913242454
-
-======================================================================
-*******Event Date: 2025-11-15*******
-======================================================================
-----------------------------------------------------------------------
-FIGHT: Angela Hill vs. Fatima Kline
+FIGHT: Junior Tafa vs. Liu Ce
 ----------------------------------------------------------------------
 (ALERT) final_prediction_score=nef => aggregator missing data.
 
 ----------------------------------------------------------------------
-FIGHT: Baisangur Susurkaev vs. Eric McConico
+FIGHT: Kevin Borjas vs. Rei Tsuruya
 ----------------------------------------------------------------------
 (ALERT) final_prediction_score=nef => aggregator missing data.
 
 ----------------------------------------------------------------------
-FIGHT: Beneil Dariush vs. Benoit Saint Denis
+FIGHT: Song Yadong vs. Umar Nurmagomedov
 ----------------------------------------------------------------------
-Beneil Dariush is predicted to win with probability 81.65% which would mean odds of -445 or higher would be a favorable bet.
-Historically, the 0.80-0.90 bin wins 81.00% of the time, using this as the probability of a win, the favorable betting odds would be -426 or higher.
+Umar Nurmagomedov win probability (model): 74.32%
+Break-even implied probability: 74.32% -> fair odds ≈ -289 (American).
+For favorites, look for sportsbook odds less negative than -289 to keep a positive edge.
+Historical calibration: fights in the 0.70-0.80 bin have won 72.00% of the time.
+Confidence intervals for the true win probability:
+   90% CI: 70.84% – 77.80%
+   95% CI: 70.17% – 78.47%
+   99% CI: 68.87% – 79.77%
+Elo ratings: Umar Nurmagomedov 1336.89 vs Song Yadong 1272.55 (Δ = +64.34).
+Elo-implied win probability: 59.15%
+Elo-based confidence range (historical Wilson intervals):
+   90% CI: 33.31% – 80.77%
+   95% CI: 29.39% – 83.44%
+   99% CI: 23.01% – 87.53%
 
 Additional Model Scores:
-   Base logistic => 0.36975398097857315
-   Style matchup => 0.49137418203450317
-   MovingAvg3 => 0.4674306028979587
-   MovingAvg5 => 0.4827639869956996
-   MovingAvg7 => 0.6876700079662058
+   Base logistic => 0.6087085261046101
+   Style matchup => 0.5407202216066482
+   MovingAvg3 => 0.4617322824036378
+   MovingAvg5 => 0.4282380910848495
+   MovingAvg7 => 0.37846679940518996
    MovingAvg10 => nef
-   GradientBoost => 0.5445936071389303
-   MLP => 0.6297138591500697
-
-----------------------------------------------------------------------
-FIGHT: Bo Nickal vs. Rodolfo Vieira
-----------------------------------------------------------------------
-(ERROR) Both sides aggregator<0.5 => conflict.
-
-----------------------------------------------------------------------
-FIGHT: Carlos Prates vs. Leon Edwards
-----------------------------------------------------------------------
-Carlos Prates is predicted to win with probability 64.44% which would mean odds of -181 or higher would be a favorable bet.
-Historically, the 0.60-0.70 bin wins 65.00% of the time, using this as the probability of a win, the favorable betting odds would be -186 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.4457691540074013
-   Style matchup => 0.45530726256983245
-   MovingAvg3 => 0.5398637429017723
-   MovingAvg5 => 0.6154447952661241
-   MovingAvg7 => nef
-   MovingAvg10 => nef
-   GradientBoost => 0.5224297075775312
-   MLP => 0.5089219027653143
-
-----------------------------------------------------------------------
-FIGHT: Erin Blanchfield vs. Tracy Cortez
-----------------------------------------------------------------------
-Erin Blanchfield is predicted to win with probability 71.14% which would mean odds of -247 or higher would be a favorable bet.
-Historically, the 0.70-0.80 bin wins 72.00% of the time, using this as the probability of a win, the favorable betting odds would be -257 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.672618636904434
-   Style matchup => 0.49137418203450317
-   MovingAvg3 => 0.47595234538617387
-   MovingAvg5 => 0.395813987364409
-   MovingAvg7 => nef
-   MovingAvg10 => nef
-   GradientBoost => 0.6242254412428365
-   MLP => 0.666653807261348
-
-----------------------------------------------------------------------
-FIGHT: Gerald Meerschaert vs. Kyle Daukaus
-----------------------------------------------------------------------
-Gerald Meerschaert is predicted to win with probability 84.94% which would mean odds of -564 or higher would be a favorable bet.
-Historically, the 0.80-0.90 bin wins 81.00% of the time, using this as the probability of a win, the favorable betting odds would be -426 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.2692239394295714
-   Style matchup => 0.4895833333333335
-   MovingAvg3 => 0.6933620422739079
-   MovingAvg5 => 0.8065851630790555
-   MovingAvg7 => 0.847315816589576
-   MovingAvg10 => nef
-   GradientBoost => 0.33158350239514583
-   MLP => 0.3425199384180051
-
-----------------------------------------------------------------------
-FIGHT: Gregory Rodrigues vs. Roman Kopylov
-----------------------------------------------------------------------
-(ERROR) Both sides aggregator<0.5 => conflict.
-
-----------------------------------------------------------------------
-FIGHT: Islam Makhachev vs. Jack Della Maddalena
-----------------------------------------------------------------------
-Islam Makhachev is predicted to win with probability 70.25% which would mean odds of -236 or higher would be a favorable bet.
-Historically, the 0.70-0.80 bin wins 72.00% of the time, using this as the probability of a win, the favorable betting odds would be -257 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.41916934991949056
-   Style matchup => 0.49137418203450317
-   MovingAvg3 => 0.5509979967439238
-   MovingAvg5 => 0.6400842144103674
-   MovingAvg7 => 0.3917397976550389
-   MovingAvg10 => nef
-   GradientBoost => 0.6866494063595213
-   MLP => 0.6190575077688413
-
-----------------------------------------------------------------------
-FIGHT: Valentina Shevchenko vs. Zhang Weili
-----------------------------------------------------------------------
-Valentina Shevchenko is predicted to win with probability 93.09% which would mean odds of -1347 or higher would be a favorable bet.
-Historically, the 0.90-1.00 bin wins 90.00% of the time, using this as the probability of a win, the favorable betting odds would be -900 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.3867271174152166
-   Style matchup => 0.49137418203450317
-   MovingAvg3 => 0.4670564196498798
-   MovingAvg5 => 0.465853061440493
-   MovingAvg7 => 0.5331923372345777
-   MovingAvg10 => 0.8826480932759612
-   GradientBoost => 0.6159282504125041
-   MLP => 0.5274781829320353
-
-======================================================================
-*******Event Date: 2025-11-22*******
-======================================================================
-----------------------------------------------------------------------
-FIGHT: Abdul Rakhman Yakhyaev vs. Rafael Cerqueira
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Aleksandre Topuria vs. Bekzat Almakhan
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Alex Perez vs. Asu Almabayev
-----------------------------------------------------------------------
-Asu Almabayev is predicted to win with probability 50.07% which would mean odds of -100 or higher would be a favorable bet.
-Historically, the 0.50-0.60 bin wins 58.00% of the time, using this as the probability of a win, the favorable betting odds would be -138 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.5588997377076458
-   Style matchup => 0.48275862068965514
-   MovingAvg3 => 0.3649611951687346
-   MovingAvg5 => 0.3922296224539354
-   MovingAvg7 => nef
-   MovingAvg10 => nef
-   GradientBoost => 0.6724410427548
-   MLP => 0.5923522531621971
-
-----------------------------------------------------------------------
-FIGHT: Alonzo Menifield vs. Volkan Oezdemir
-----------------------------------------------------------------------
-Volkan Oezdemir is predicted to win with probability 95.81% which would mean odds of -2287 or higher would be a favorable bet.
-Historically, the 0.90-1.00 bin wins 90.00% of the time, using this as the probability of a win, the favorable betting odds would be -900 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.526617811987617
-   Style matchup => 0.4990035870864885
-   MovingAvg3 => 0.8068078741720017
-   MovingAvg5 => 0.9565832773770435
-   MovingAvg7 => 0.9890168556081167
-   MovingAvg10 => 0.9999971804038216
-   GradientBoost => 0.6576218271007803
-   MLP => 0.5327972059135981
-
-----------------------------------------------------------------------
-FIGHT: Arman Tsarukyan vs. Dan Hooker
-----------------------------------------------------------------------
-Arman Tsarukyan is predicted to win with probability 89.83% which would mean odds of -883 or higher would be a favorable bet.
-Historically, the 0.80-0.90 bin wins 81.00% of the time, using this as the probability of a win, the favorable betting odds would be -426 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.7165206081349357
-   Style matchup => 0.5283018867924529
-   MovingAvg3 => 0.4535452848526646
-   MovingAvg5 => 0.40272141414481905
-   MovingAvg7 => 0.37438555191714346
-   MovingAvg10 => nef
-   GradientBoost => 0.7948386121815121
-   MLP => 0.6618064513277081
-
-----------------------------------------------------------------------
-FIGHT: Belal Muhammad vs. Ian Machado Garry
-----------------------------------------------------------------------
-Ian Machado Garry is predicted to win with probability 77.73% which would mean odds of -349 or higher would be a favorable bet.
-Historically, the 0.70-0.80 bin wins 72.00% of the time, using this as the probability of a win, the favorable betting odds would be -257 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.5516243131134293
-   Style matchup => 0.49137418203450317
-   MovingAvg3 => 0.4939617783207379
-   MovingAvg5 => 0.43332208323532323
-   MovingAvg7 => 0.4301338483908564
-   MovingAvg10 => nef
-   GradientBoost => 0.6154508922048766
-   MLP => 0.6138777705682049
-
-----------------------------------------------------------------------
-FIGHT: Bogdan Grad vs. Luke Riley
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Daniel Marcos vs. Felipe Lima
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Ismail Naurdiev vs. Ryan Loder
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
-
-----------------------------------------------------------------------
-FIGHT: Kyoji Horiguchi vs. Tagir Ulanbekov
-----------------------------------------------------------------------
-Kyoji Horiguchi is predicted to win with probability 68.83% which would mean odds of -221 or higher would be a favorable bet.
-Historically, the 0.60-0.70 bin wins 65.00% of the time, using this as the probability of a win, the favorable betting odds would be -186 or higher.
-
-Additional Model Scores:
-   Base logistic => 0.5840731458679509
-   Style matchup => 0.47472527472527487
-   MovingAvg3 => 0.514636636366325
-   MovingAvg5 => 0.5483478909639851
-   MovingAvg7 => nef
-   MovingAvg10 => nef
-   GradientBoost => 0.5584390439111595
-   MLP => 0.5560336579135974
-
-----------------------------------------------------------------------
-FIGHT: Serghei Spivac vs. Shamil Gaziev
-----------------------------------------------------------------------
-(ALERT) final_prediction_score=nef => aggregator missing data.
+   GradientBoost => 0.621979082592028
+   MLP => 0.5877616494720952
 

@@ -1,19 +1,32 @@
-'''
-advanced_stats_scraper.py
-This file
-'''
-
-import requests
 import csv
+import hashlib
+import os
+import re
 import time
 from datetime import datetime
+from pathlib import Path
+from urllib.parse import urljoin
+
+import requests
 from lxml import html
 
 HEADERS = {
     'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.96 Safari/537.36'
 }
 
-BASE_URL = 'http://www.ufcstats.com/statistics/events/completed?page='
+# UFCStats now puts a small JavaScript proof-of-work challenge in front of the
+# site.  The site still serves the same data at the same HTTP URLs after that
+# challenge is answered; it has not moved to a new data endpoint.
+BASE_URL = 'http://www.ufcstats.com/statistics/events/completed?page=all'
+REQUEST_TIMEOUT = 30
+MAX_REQUEST_ATTEMPTS = 3
+
+SESSION = requests.Session()
+SESSION.headers.update(HEADERS)
+
+# Fighter profile pages do not change during a run.  Cache their raw values so
+# an incremental refresh does not request the same profile for every fight.
+FIGHTER_PROFILE_CACHE = {}
 
 headers_list = [
     'fighter_one', 'fighter_two', 'date', 'winner', 'win_type', 'weightclass',
@@ -36,6 +49,74 @@ headers_list = [
 
 def clean_text(s):
     return ' '.join(s.replace('\r', ' ').replace('\n', ' ').split()).strip()
+
+
+def _is_browser_challenge(response):
+    """Return True when UFCStats sent its JavaScript challenge, not data."""
+    return (
+        "Checking your browser" in response.text
+        and 'xhr.open(\'POST\',"/__c"' in response.text
+    )
+
+
+def _solve_browser_challenge(response):
+    """Solve UFCStats' SHA-256 challenge and store its access cookie."""
+    match = re.search(
+        r"var\s+nonce=[\"']([^\"']+)[\"']\s*,\s*"
+        r"target=new Array\((\d+)\+1\)",
+        response.text,
+    )
+    if not match:
+        raise RuntimeError("UFCStats returned an unrecognized browser challenge.")
+
+    nonce, difficulty_text = match.groups()
+    difficulty = int(difficulty_text)
+    if difficulty > 6:
+        raise RuntimeError(
+            f"Refusing an unexpectedly expensive UFCStats challenge ({difficulty=})."
+        )
+
+    target = "0" * difficulty
+    proof = 0
+    while not hashlib.sha256(f"{nonce}:{proof}".encode()).hexdigest().startswith(target):
+        proof += 1
+
+    challenge_url = urljoin(response.url, "/__c")
+    challenge_response = SESSION.post(
+        challenge_url,
+        data={"nonce": nonce, "n": proof},
+        headers={"Referer": response.url},
+        timeout=REQUEST_TIMEOUT,
+    )
+    challenge_response.raise_for_status()
+
+
+def get_response(url):
+    """Fetch a UFCStats page, including retries and browser-challenge handling."""
+    last_error = None
+    for attempt in range(1, MAX_REQUEST_ATTEMPTS + 1):
+        try:
+            response = SESSION.get(url, timeout=REQUEST_TIMEOUT)
+            response.raise_for_status()
+
+            if _is_browser_challenge(response):
+                _solve_browser_challenge(response)
+                # The challenge POST sets a cookie. Repeat the original GET.
+                continue
+
+            return response
+        except requests.RequestException as exc:
+            last_error = exc
+            if attempt < MAX_REQUEST_ATTEMPTS:
+                time.sleep(attempt)
+
+    raise RuntimeError(
+        f"Unable to fetch UFCStats after {MAX_REQUEST_ATTEMPTS} attempts: {url}"
+    ) from last_error
+
+
+def get_tree(url):
+    return html.fromstring(get_response(url).content)
 
 def parse_of_format(value):
     if ' of ' in value:
@@ -78,12 +159,49 @@ def parse_mmss_to_seconds(value):
     except ValueError:
         return value
 
-def get_event_links(page_num):
-    url = f'{BASE_URL}{page_num}'
-    response = requests.get(url, headers=HEADERS)
-    tree = html.fromstring(response.text)
-    event_links = tree.xpath('/html/body/section/div/div/div/div[2]/div/table/tbody/tr[position()>2]/td[1]/i/a/@href')
-    return list(set(event_links)) if event_links else []
+def get_completed_events():
+    """Return completed event URLs and dates from UFCStats' all-events page."""
+    tree = get_tree(BASE_URL)
+    events = []
+
+    # Use href/class patterns rather than an absolute HTML path.  The old path
+    # silently returned zero rows when UFCStats inserted its challenge page.
+    rows = tree.xpath("//tr[.//a[contains(@href, 'event-details')]]")
+    for row in rows:
+        links = row.xpath(".//a[contains(@href, 'event-details')]")
+        date_nodes = row.xpath(".//span[contains(@class, 'b-statistics__date')]")
+        if not links or not date_nodes:
+            continue
+
+        link = links[0]
+        # UFCStats includes the next scheduled event as a white link at the top
+        # of this page.  Only black links represent completed events, which
+        # prevents future fight data from entering training.
+        link_classes = (link.get("class") or "").split()
+        if "b-link_style_black" not in link_classes:
+            continue
+
+        date_text = clean_text(date_nodes[0].text_content())
+        event_date = convert_date_to_yyyy_mm_dd(date_text)
+        try:
+            datetime.strptime(event_date, "%Y-%m-%d")
+        except ValueError:
+            continue
+
+        events.append({"url": link.get("href"), "date": event_date})
+
+    if not events:
+        raise RuntimeError(
+            "UFCStats returned no completed events. Refusing to overwrite existing data."
+        )
+
+    # The page is newest-first. Preserve that order while removing duplicates.
+    return list({event["url"]: event for event in events}.values())
+
+
+def get_event_links(page_num=None):
+    """Backward-compatible event-link helper; pagination is no longer needed."""
+    return [event["url"] for event in get_completed_events()]
 
 def convert_date_to_yyyy_mm_dd(date_str):
     months = {
@@ -104,8 +222,7 @@ def convert_date_to_yyyy_mm_dd(date_str):
     return f"{year}-{month_num}-{day.zfill(2)}"
 
 def get_event_date(event_url):
-    response = requests.get(event_url, headers=HEADERS)
-    tree = html.fromstring(response.text)
+    tree = get_tree(event_url)
     date_node = tree.xpath('/html/body/section/div/div/div[1]/ul/li[1]')
     if date_node:
         event_date = clean_text(date_node[0].text_content())
@@ -191,19 +308,23 @@ def parse_dob_and_age(dob_str, fight_date_str):
     return "placeholder"
 
 def parse_fighter_details(url, fight_date_str):
-    response = requests.get(url, headers=HEADERS)
-    tree = html.fromstring(response.text)
+    if url not in FIGHTER_PROFILE_CACHE:
+        tree = get_tree(url)
 
-    def get_text(xp):
-        n = tree.xpath(xp)
-        if n:
-            return clean_text(n[0].text_content())
-        return "placeholder"
+        def get_text(xp):
+            n = tree.xpath(xp)
+            if n:
+                return clean_text(n[0].text_content())
+            return "placeholder"
 
-    h_str = get_text('/html/body/section/div/div/div[1]/ul/li[1]')
-    r_str = get_text('/html/body/section/div/div/div[1]/ul/li[3]')
-    s_str = get_text('/html/body/section/div/div/div[1]/ul/li[4]')
-    dob_str = get_text('/html/body/section/div/div/div[1]/ul/li[5]')
+        FIGHTER_PROFILE_CACHE[url] = (
+            get_text('/html/body/section/div/div/div[1]/ul/li[1]'),
+            get_text('/html/body/section/div/div/div[1]/ul/li[3]'),
+            get_text('/html/body/section/div/div/div[1]/ul/li[4]'),
+            get_text('/html/body/section/div/div/div[1]/ul/li[5]'),
+        )
+
+    h_str, r_str, s_str, dob_str = FIGHTER_PROFILE_CACHE[url]
 
     height_in = inches_from_height_str(h_str)
     reach_in = inches_from_reach_str(r_str)
@@ -218,8 +339,7 @@ def parse_fight_page(fight_url, event_date):
     data['betting_odds_fighter_one'] = "placeholder"
     data['betting_odds_fighter_two'] = "placeholder"
 
-    response = requests.get(fight_url, headers=HEADERS)
-    tree = html.fromstring(response.text)
+    tree = get_tree(fight_url)
 
     def get_text(xpath_expr):
         node = tree.xpath(xpath_expr)
@@ -236,15 +356,23 @@ def parse_fight_page(fight_url, event_date):
 
     persons = tree.xpath('//div[@class="b-fight-details__person"]')
     winner_name = "placeholder"
+    person_statuses = []
     for person in persons:
         status = person.xpath('.//i[contains(@class,"b-fight-details__person-status")]')
         if status:
             status_text = clean_text(status[0].text_content())
+            person_statuses.append(status_text.upper())
             if status_text.upper() == "W":
                 name_node = person.xpath('.//h3[@class="b-fight-details__person-name"]/a/text()')
                 if name_node:
                     winner_name = clean_text(name_node[0])
                     break
+
+    if winner_name == "placeholder" and person_statuses:
+        if all(status == "D" for status in person_statuses):
+            winner_name = "Draw"
+        elif all(status == "NC" for status in person_statuses):
+            winner_name = "No Contest"
     data['winner'] = winner_name
 
     win_type = get_text('/html/body/section/div/div/div[2]/div[2]/p[1]/i[1]/i[2]')
@@ -343,10 +471,9 @@ def parse_fight_page(fight_url, event_date):
     return data
 
 def get_fight_links(event_url):
-    response = requests.get(event_url, headers=HEADERS)
-    tree = html.fromstring(response.text)
+    tree = get_tree(event_url)
     fight_links = tree.xpath("//a[contains(@href,'fight-details')]/@href")
-    return list(set(fight_links)) if fight_links else []
+    return list(dict.fromkeys(fight_links))
 
 def get_fight_data_for_event(event_url):
     event_date = get_event_date(event_url)
@@ -358,25 +485,135 @@ def get_fight_data_for_event(event_url):
         time.sleep(0.5)
     return fights_data
 
+
+def fight_key(row):
+    """Identify a fight regardless of which fighter UFCStats lists first."""
+    fighters = sorted(
+        (
+            clean_text(row.get('fighter_one', '')).casefold(),
+            clean_text(row.get('fighter_two', '')).casefold(),
+        )
+    )
+    return row.get('date', ''), fighters[0], fighters[1]
+
+
+def normalize_legacy_outcome(row):
+    """Replace legacy placeholder outcomes with their actual result category."""
+    if row.get('winner') != 'placeholder':
+        return row
+
+    win_type = row.get('win_type', '')
+    if win_type.startswith('Decision'):
+        row['winner'] = 'Draw'
+    elif win_type in {'Could Not Continue', 'Overturned'}:
+        row['winner'] = 'No Contest'
+    return row
+
+
+def read_existing_rows():
+    """Recover the last good scrape, including from the Elo output if needed."""
+    rows_by_key = {}
+    loaded_sources = []
+
+    # ufc_data_with_elo.csv is also a safe recovery source if a failed legacy
+    # scrape already reduced ufc_data.csv to a header-only file.
+    for path in (Path('ufc_data.csv'), Path('ufc_data_with_elo.csv')):
+        if not path.exists():
+            continue
+        with path.open('r', newline='', encoding='utf-8') as file:
+            rows = []
+            for row in csv.DictReader(file):
+                if not row.get('fighter_one') or not row.get('fighter_two') or not row.get('date'):
+                    continue
+                clean_row = {
+                    field: row.get(field, 'placeholder') or 'placeholder'
+                    for field in headers_list
+                }
+                clean_row = normalize_legacy_outcome(clean_row)
+                rows.append(clean_row)
+                rows_by_key[fight_key(clean_row)] = clean_row
+        if rows:
+            loaded_sources.append(f"{path.name} ({len(rows):,} rows)")
+
+    if loaded_sources:
+        print("Loaded existing history from " + " and ".join(loaded_sources) + ".")
+    return list(rows_by_key.values())
+
+
+def write_rows_atomically(rows, output_path=Path('ufc_data.csv')):
+    """Replace the dataset only after a complete, non-empty write succeeds."""
+    temp_path = output_path.with_name(output_path.name + '.tmp')
+    try:
+        with temp_path.open('w', newline='', encoding='utf-8') as file:
+            writer = csv.DictWriter(
+                file,
+                fieldnames=headers_list,
+                quoting=csv.QUOTE_NONE,
+                escapechar='\\',
+            )
+            writer.writeheader()
+            writer.writerows(rows)
+        os.replace(temp_path, output_path)
+    finally:
+        if temp_path.exists():
+            temp_path.unlink()
+
 def main():
-    all_data = []
-    for page_num in range(1, 29):
-        event_links = get_event_links(page_num)
-        print(f"Found {len(event_links)} events on page {page_num}.")
-        for event_index, event_url in enumerate(event_links, start=1):
-            print(f"Processing event {event_index}/{len(event_links)}: {event_url}")
-            event_fights = get_fight_data_for_event(event_url)
-            all_data.extend(event_fights)
+    existing_rows = read_existing_rows()
+    completed_events = get_completed_events()
+    print(f"Found {len(completed_events):,} completed events on UFCStats.")
 
-    all_data.sort(key=lambda x: x['date'], reverse=True)
+    # Re-scrape the newest stored date as well as later dates. This repairs a
+    # partially captured event without re-downloading thousands of old fights.
+    latest_existing_date = max(
+        (row['date'] for row in existing_rows),
+        default=None,
+    )
+    if latest_existing_date:
+        events_to_scrape = [
+            event for event in completed_events
+            if event['date'] >= latest_existing_date
+        ]
+        print(
+            f"Refreshing {len(events_to_scrape)} events from "
+            f"{latest_existing_date} onward."
+        )
+    else:
+        events_to_scrape = completed_events
+        print("No prior history found; performing a full scrape.")
 
-    with open('ufc_data.csv', 'w', newline='', encoding='utf-8') as f:
-        writer = csv.DictWriter(f, fieldnames=headers_list, quoting=csv.QUOTE_NONE, escapechar='\\')
-        writer.writeheader()
-        for row in all_data:
-            writer.writerow(row)
+    new_rows = []
+    for event_index, event in enumerate(events_to_scrape, start=1):
+        print(
+            f"Processing event {event_index}/{len(events_to_scrape)} "
+            f"({event['date']}): {event['url']}"
+        )
+        event_fights = get_fight_data_for_event(event['url'])
+        if not event_fights:
+            raise RuntimeError(
+                f"No fights found for completed event {event['url']}. "
+                "Existing data was not overwritten."
+            )
+        new_rows.extend(event_fights)
 
-    print("Scraping complete. Data saved to ufc_data.csv.")
+    combined_rows = {fight_key(row): row for row in existing_rows}
+    combined_rows.update({fight_key(row): row for row in new_rows})
+    all_data = sorted(
+        combined_rows.values(),
+        key=lambda row: row['date'],
+        reverse=True,
+    )
+
+    if not all_data:
+        raise RuntimeError("No fight data was collected; existing data was not overwritten.")
+    if len(all_data) < len(existing_rows):
+        raise RuntimeError("Refresh lost existing fights; existing data was not overwritten.")
+
+    write_rows_atomically(all_data)
+    print(
+        f"Scraping complete. Saved {len(all_data):,} fights to ufc_data.csv "
+        f"({len(new_rows):,} rows refreshed)."
+    )
 
 if __name__ == '__main__':
     main()

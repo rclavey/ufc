@@ -1,277 +1,964 @@
-=== BFS Debug Log ===
-Init with upcoming fights:
-                   fighter          opponent       date
-0         Charles Oliveira    Mateusz Gamrot 2025-10-11
-1      Deiveson Figueiredo    Montel Jackson 2025-10-11
-2            Vicente Luque      Joel Alvarez 2025-10-11
-3            Jhonata Diniz       Mario Pinto 2025-10-11
-4            Ricardo Ramos         Kaan Ofli 2025-10-11
-..                     ...               ...        ...
-60          Serghei Spivac     Shamil Gaziev 2025-11-22
-61  Abdul Rakhman Yakhyaev  Rafael Cerqueira 2025-11-22
-62             Bogdan Grad        Luke Riley 2025-11-22
-63         Ismail Naurdiev        Ryan Loder 2025-11-22
-64         Tagir Ulanbekov   Kyoji Horiguchi 2025-11-22
-
-[65 rows x 3 columns]
-
-[BFS Searching for => charles oliveira]
- XPATH => first_fighter_odds='+510', second_fighter_odds='-770'
-Cannot parse BFS xpaths => skip charles oliveira
-
-[BFS Searching for => deiveson figueiredo]
- XPATH => first_fighter_odds='-175', second_fighter_odds='+135'
-Cannot parse BFS xpaths => skip deiveson figueiredo
-
-[BFS Searching for => vicente luque]
- XPATH => first_fighter_odds='+330', second_fighter_odds='-400'
-Cannot parse BFS xpaths => skip vicente luque
-
-[BFS Searching for => jhonata diniz]
- XPATH => first_fighter_odds='-170', second_fighter_odds='+145'
-Cannot parse BFS xpaths => skip jhonata diniz
-
-[BFS Searching for => ricardo ramos]
- XPATH => first_fighter_odds='+170', second_fighter_odds='-230'
-Cannot parse BFS xpaths => skip ricardo ramos
-
-[BFS Searching for => lucas almeida]
- XPATH => first_fighter_odds='+130', second_fighter_odds='-150'
-Cannot parse BFS xpaths => skip lucas almeida
-
-[BFS Searching for => jafel filho]
- XPATH => first_fighter_odds='-150', second_fighter_odds='+130'
-Cannot parse BFS xpaths => skip jafel filho
-
-[BFS Searching for => vitor petrino]
- XPATH => first_fighter_odds='-225', second_fighter_odds='+190'
-Cannot parse BFS xpaths => skip vitor petrino
-
-[BFS Searching for => bia mesquita]
- XPATH => first_fighter_odds='-600', second_fighter_odds='+400'
-Cannot parse BFS xpaths => skip bia mesquita
-
-[BFS Searching for => lucas rocha]
- XPATH => first_fighter_odds='+115', second_fighter_odds='-163'
-Cannot parse BFS xpaths => skip lucas rocha
-
-[BFS Searching for => valter walker]
- XPATH => first_fighter_odds='-350', second_fighter_odds='+285'
-Cannot parse BFS xpaths => skip valter walker
-
-[BFS Searching for => julia polastri]
- XPATH => first_fighter_odds='-400', second_fighter_odds='+330'
-Cannot parse BFS xpaths => skip julia polastri
-
-[BFS Searching for => luan lacerda]
- XPATH => first_fighter_odds='-200', second_fighter_odds='+150'
-Cannot parse BFS xpaths => skip luan lacerda
-
-[BFS Searching for => reinier de ridder]
- XPATH => first_fighter_odds='-175', second_fighter_odds='+140'
-Cannot parse BFS xpaths => skip reinier de ridder
-
-[BFS Searching for => kevin holland]
- XPATH => first_fighter_odds='+110', second_fighter_odds='-150'
-Cannot parse BFS xpaths => skip kevin holland
-
-[BFS Searching for => marlon vera]
- XPATH => first_fighter_odds='+105', second_fighter_odds='-138'
-Cannot parse BFS xpaths => skip marlon vera
-
-[BFS Searching for => manon fiorot]
- XPATH => first_fighter_odds='-225', second_fighter_odds='+163'
-Cannot parse BFS xpaths => skip manon fiorot
-
-[BFS Searching for => cody gibson]
- XPATH => first_fighter_odds='+285', second_fighter_odds='-360'
-Cannot parse BFS xpaths => skip cody gibson
-
-[BFS Searching for => kyle nelson]
- XPATH => first_fighter_odds='+110', second_fighter_odds='-150'
-Cannot parse BFS xpaths => skip kyle nelson
-
-[BFS Searching for => charles jourdain]
- XPATH => first_fighter_odds='+100', second_fighter_odds='-120'
-Cannot parse BFS xpaths => skip charles jourdain
-
-[BFS Searching for => bruno silva]
- XPATH => first_fighter_odds='+130', second_fighter_odds='-150'
-Cannot parse BFS xpaths => skip bruno silva
-
-[BFS Searching for => danny barlow]
- XPATH => first_fighter_odds='-345', second_fighter_odds='+260'
-Cannot parse BFS xpaths => skip danny barlow
-
-[BFS Searching for => kyle prepolec]
- XPATH => first_fighter_odds='+650', second_fighter_odds='-1205'
-Cannot parse BFS xpaths => skip kyle prepolec
-
-[BFS Searching for => stephanie luciano]
- XPATH => first_fighter_odds='-265', second_fighter_odds='+215'
-Cannot parse BFS xpaths => skip stephanie luciano
-
-[BFS Searching for => azamat bekoev]
- XPATH => first_fighter_odds='-240', second_fighter_odds='+188'
-Cannot parse BFS xpaths => skip azamat bekoev
-
-[BFS Searching for => melissa croden]
- XPATH => first_fighter_odds='-400', second_fighter_odds='+275'
-Cannot parse BFS xpaths => skip melissa croden
-
-[BFS Searching for => tom aspinall]
- XPATH => first_fighter_odds='-142', second_fighter_odds='+120'
-Cannot parse BFS xpaths => skip tom aspinall
-
-[BFS Searching for => virna jandiroba]
- XPATH => first_fighter_odds='-188', second_fighter_odds='+140'
-Cannot parse BFS xpaths => skip virna jandiroba
-
-[BFS Searching for => umar nurmagomedov]
- XPATH => first_fighter_odds='-800', second_fighter_odds='+460'
-Cannot parse BFS xpaths => skip umar nurmagomedov
-
-[BFS Searching for => alexander volkov]
- XPATH => first_fighter_odds='+260', second_fighter_odds='-360'
-Cannot parse BFS xpaths => skip alexander volkov
-
-[BFS Searching for => aleksandar rakic]
- XPATH => first_fighter_odds='-170', second_fighter_odds='+142'
-Cannot parse BFS xpaths => skip aleksandar rakic
-
-[BFS Searching for => ikram aliskerov]
- XPATH => first_fighter_odds='-649', second_fighter_odds='+400'
-Cannot parse BFS xpaths => skip ikram aliskerov
-
-[BFS Searching for => abdul-kareem al-selwady]
- XPATH => first_fighter_odds='-250', second_fighter_odds='+200'
-Cannot parse BFS xpaths => skip abdul-kareem al-selwady
-
-[BFS Searching for => hamdy abdelwahab]
- XPATH => first_fighter_odds='-150', second_fighter_odds='+110'
-Cannot parse BFS xpaths => skip hamdy abdelwahab
-
-[BFS Searching for => azat maksum]
- XPATH => first_fighter_odds='+230', second_fighter_odds='-280'
-Cannot parse BFS xpaths => skip azat maksum
-
-[BFS Searching for => jaqueline amorim]
- XPATH => first_fighter_odds='-350', second_fighter_odds='+240'
-Cannot parse BFS xpaths => skip jaqueline amorim
-
-[BFS Searching for => steve garcia]
- XPATH => first_fighter_odds='-150', second_fighter_odds='+110'
-Cannot parse BFS xpaths => skip steve garcia
-
-[BFS Searching for => waldo cortes-acosta]
- XPATH => first_fighter_odds='+200', second_fighter_odds='-265'
-Cannot parse BFS xpaths => skip waldo cortes-acosta
-
-[BFS Searching for => donte johnson]
- XPATH => first_fighter_odds='-350', second_fighter_odds='+260'
-Cannot parse BFS xpaths => skip donte johnson
-
-[BFS Searching for => isaac dulgarian]
- XPATH => first_fighter_odds='-900', second_fighter_odds='+600'
-Cannot parse BFS xpaths => skip isaac dulgarian
-
-[BFS Searching for => gabriel bonfim]
- XPATH => first_fighter_odds='-400', second_fighter_odds='+310'
-Cannot parse BFS xpaths => skip gabriel bonfim
-
-[BFS Searching for => tecia pennington]
- XPATH => first_fighter_odds='-395', second_fighter_odds='+310'
-Cannot parse BFS xpaths => skip tecia pennington
-
-[BFS Searching for => adrian yanez]
- XPATH => first_fighter_odds='+110', second_fighter_odds='-150'
-Cannot parse BFS xpaths => skip adrian yanez
-
-[BFS Searching for => mayra bueno silva]
- XPATH => first_fighter_odds='-120', second_fighter_odds='+100'
-Cannot parse BFS xpaths => skip mayra bueno silva
-
-[BFS Searching for => jack della maddalena]
- XPATH => first_fighter_odds='+275', second_fighter_odds='-385'
-Cannot parse BFS xpaths => skip jack della maddalena
-
-[BFS Searching for => valentina shevchenko]
- XPATH => first_fighter_odds='+122', second_fighter_odds='-142'
-Cannot parse BFS xpaths => skip valentina shevchenko
-
-[BFS Searching for => leon edwards]
- XPATH => first_fighter_odds='-114', second_fighter_odds='-114'
-Cannot parse BFS xpaths => skip leon edwards
-
-[BFS Searching for => baisangur susurkaev]
- XPATH => first_fighter_odds='+145', second_fighter_odds='-175'
-Cannot parse BFS xpaths => skip baisangur susurkaev
-
-[BFS Searching for => roman kopylov]
- XPATH => first_fighter_odds='-225', second_fighter_odds='+185'
-Cannot parse BFS xpaths => skip roman kopylov
-
-[BFS Searching for => bo nickal]
- XPATH => first_fighter_odds='+330', second_fighter_odds='-400'
-Cannot parse BFS xpaths => skip bo nickal
-
-[BFS Searching for => erin blanchfield]
- XPATH => first_fighter_odds='-114', second_fighter_odds='-114'
-Cannot parse BFS xpaths => skip erin blanchfield
-
-[BFS Searching for => kyle daukaus]
- XPATH => first_fighter_odds='+220', second_fighter_odds='-295'
-Cannot parse BFS xpaths => skip kyle daukaus
-
-[BFS Searching for => angela hill]
- XPATH => first_fighter_odds='+130', second_fighter_odds='-175'
-Cannot parse BFS xpaths => skip angela hill
-
-[BFS Searching for => beneil dariush]
- XPATH => first_fighter_odds='+133', second_fighter_odds='-167'
-Cannot parse BFS xpaths => skip beneil dariush
-
-[BFS Searching for => arman tsarukyan]
- XPATH => first_fighter_odds='+290', second_fighter_odds='-400'
-Cannot parse BFS xpaths => skip arman tsarukyan
-
-[BFS Searching for => belal muhammad]
- XPATH => first_fighter_odds='+310', second_fighter_odds='-435'
-Cannot parse BFS xpaths => skip belal muhammad
-
-[BFS Searching for => volkan oezdemir]
- XPATH => first_fighter_odds='+205', second_fighter_odds='-265'
-Cannot parse BFS xpaths => skip volkan oezdemir
-
-[BFS Searching for => felipe lima]
- XPATH => first_fighter_odds='-162', second_fighter_odds='+125'
-Cannot parse BFS xpaths => skip felipe lima
-
-[BFS Searching for => bekzat almakhan]
- XPATH => first_fighter_odds='-188', second_fighter_odds='+140'
-Cannot parse BFS xpaths => skip bekzat almakhan
-
-[BFS Searching for => alex perez]
- XPATH => first_fighter_odds='+142', second_fighter_odds='-170'
-Cannot parse BFS xpaths => skip alex perez
-
-[BFS Searching for => serghei spivac]
- XPATH => first_fighter_odds='-142', second_fighter_odds='+120'
-Cannot parse BFS xpaths => skip serghei spivac
-
-[BFS Searching for => abdul rakhman yakhyaev]
- XPATH => first_fighter_odds='-300', second_fighter_odds='+240'
-Cannot parse BFS xpaths => skip abdul rakhman yakhyaev
-
-[BFS Searching for => bogdan grad]
- XPATH => first_fighter_odds='+180', second_fighter_odds='-220'
-Cannot parse BFS xpaths => skip bogdan grad
-
-[BFS Searching for => ismail naurdiev]
- XPATH => first_fighter_odds='+163', second_fighter_odds='-225'
-Cannot parse BFS xpaths => skip ismail naurdiev
-
-[BFS Searching for => tagir ulanbekov]
- XPATH => first_fighter_odds='-280', second_fighter_odds='+230'
-Cannot parse BFS xpaths => skip tagir ulanbekov
-BFS => empty.
+Starting run...
+[fetch_upcoming_fights] Checking UFCStats...
+Found event_links => ['http://www.ufcstats.com/event-details/fccb0fee256b7b4d', 'http://www.ufcstats.com/event-details/f354c50b8d63d9b3', 'http://www.ufcstats.com/event-details/681d07e328798ec0', 'http://www.ufcstats.com/event-details/1a50e734bb54861a', 'http://www.ufcstats.com/event-details/495add4fbede0a44', 'http://www.ufcstats.com/event-details/b96619b3acd7d9da', 'http://www.ufcstats.com/event-details/a0a69dc9914ef6e1', 'http://www.ufcstats.com/event-details/9d61d8cb1c354867', 'http://www.ufcstats.com/event-details/2144954270be834d']
+
+--- HTML for event link ---
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js ie8 lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>
+    Stats | UFC
+  </title>
+  <meta name="description" content="">
+  <meta name="viewport" content="">
+  <link rel="stylesheet" href="/blocks/main.css?ver=369258">
+  <script src="/js/vendor/modernizr-2.6.2.min.js"></script>
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-2855164-1', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+<body class="b-page" data-link="home">
+    <header class="b-head">
+      <div class="b-head__nav-bar">
+  <div class="l-page__container">
+    <a class="b-head__logo" href="/">
+        <img src="http://1e49bc5171d173577ecd-1323f4090557a33db01577564f60846c.r80.cf1.rackcdn.com/ufc-stats-logo.png"
+             alt="">
+    </a>
+    <menu class="b-head__menu">
+      
+          <li class="b-head__item b-head__item_state_current">
+            <a class="b-head__menu-link" href="/statistics/events/">
+              EVENTS & FIGHTS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="/statistics/fighters">
+              FIGHTERS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="http://statleaders.ufc.com" target="_blank">
+              STAT LEADERS
+            </a>
+          </li>
+      
+    </menu>
+  </div>
+</div>
+    <div class="b-head__sub-nav">
+    </div>
+
+    </header>
+    <section class="b-statistics__section_details">
+<script type="text/javascript">
+    function doNav(url) {
+        document.location.href = url;
+
+    }
+</script>
+<div class="l-page__container">
+<h2 class="b-content__title">
+
+            <span class="b-content__title-highlight">
+              UFC 329: McGregor vs. Holloway 2
+            </span>
+</h2>
+
+<div class="b-fight-details">
+<div class="b-list__info-box b-list__info-box_style_large-width">
+  <ul class="b-list__box-list">
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Date:
+      </i>
+      July 11, 2026
+    </li>
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Location:
+      </i>
+
+      Las Vegas, Nevada, USA
+    </li>
+  </ul>
+</div>
+
+<div class="b-statistics__table-preview">
+  <i class="b-statistics__table-preview-item">
+    Click on a row below to see in-depth event sta...
+--- End HTML ---
+Event => http://www.ufcstats.com/event-details/fccb0fee256b7b4d, date_str => July 11, 2026
+Fight Rows => 14 for http://www.ufcstats.com/event-details/fccb0fee256b7b4d
+
+--- HTML for event link ---
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js ie8 lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>
+    Stats | UFC
+  </title>
+  <meta name="description" content="">
+  <meta name="viewport" content="">
+  <link rel="stylesheet" href="/blocks/main.css?ver=426882">
+  <script src="/js/vendor/modernizr-2.6.2.min.js"></script>
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-2855164-1', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+<body class="b-page" data-link="home">
+    <header class="b-head">
+      <div class="b-head__nav-bar">
+  <div class="l-page__container">
+    <a class="b-head__logo" href="/">
+        <img src="http://1e49bc5171d173577ecd-1323f4090557a33db01577564f60846c.r80.cf1.rackcdn.com/ufc-stats-logo.png"
+             alt="">
+    </a>
+    <menu class="b-head__menu">
+      
+          <li class="b-head__item b-head__item_state_current">
+            <a class="b-head__menu-link" href="/statistics/events/">
+              EVENTS & FIGHTS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="/statistics/fighters">
+              FIGHTERS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="http://statleaders.ufc.com" target="_blank">
+              STAT LEADERS
+            </a>
+          </li>
+      
+    </menu>
+  </div>
+</div>
+    <div class="b-head__sub-nav">
+    </div>
+
+    </header>
+    <section class="b-statistics__section_details">
+<script type="text/javascript">
+    function doNav(url) {
+        document.location.href = url;
+
+    }
+</script>
+<div class="l-page__container">
+<h2 class="b-content__title">
+
+            <span class="b-content__title-highlight">
+              UFC Fight Night: Du Plessis vs. Usman
+            </span>
+</h2>
+
+<div class="b-fight-details">
+<div class="b-list__info-box b-list__info-box_style_large-width">
+  <ul class="b-list__box-list">
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Date:
+      </i>
+      July 18, 2026
+    </li>
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Location:
+      </i>
+
+      Oklahoma City, Oklahoma, USA
+    </li>
+  </ul>
+</div>
+
+<div class="b-statistics__table-preview">
+  <i class="b-statistics__table-preview-item">
+    Click on a row below to see in-dept...
+--- End HTML ---
+Event => http://www.ufcstats.com/event-details/f354c50b8d63d9b3, date_str => July 18, 2026
+Fight Rows => 12 for http://www.ufcstats.com/event-details/f354c50b8d63d9b3
+
+--- HTML for event link ---
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js ie8 lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>
+    Stats | UFC
+  </title>
+  <meta name="description" content="">
+  <meta name="viewport" content="">
+  <link rel="stylesheet" href="/blocks/main.css?ver=475573">
+  <script src="/js/vendor/modernizr-2.6.2.min.js"></script>
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-2855164-1', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+<body class="b-page" data-link="home">
+    <header class="b-head">
+      <div class="b-head__nav-bar">
+  <div class="l-page__container">
+    <a class="b-head__logo" href="/">
+        <img src="http://1e49bc5171d173577ecd-1323f4090557a33db01577564f60846c.r80.cf1.rackcdn.com/ufc-stats-logo.png"
+             alt="">
+    </a>
+    <menu class="b-head__menu">
+      
+          <li class="b-head__item b-head__item_state_current">
+            <a class="b-head__menu-link" href="/statistics/events/">
+              EVENTS & FIGHTS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="/statistics/fighters">
+              FIGHTERS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="http://statleaders.ufc.com" target="_blank">
+              STAT LEADERS
+            </a>
+          </li>
+      
+    </menu>
+  </div>
+</div>
+    <div class="b-head__sub-nav">
+    </div>
+
+    </header>
+    <section class="b-statistics__section_details">
+<script type="text/javascript">
+    function doNav(url) {
+        document.location.href = url;
+
+    }
+</script>
+<div class="l-page__container">
+<h2 class="b-content__title">
+
+            <span class="b-content__title-highlight">
+              UFC Fight Night: Ankalaev vs. Rountree Jr
+            </span>
+</h2>
+
+<div class="b-fight-details">
+<div class="b-list__info-box b-list__info-box_style_large-width">
+  <ul class="b-list__box-list">
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Date:
+      </i>
+      July 25, 2026
+    </li>
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Location:
+      </i>
+
+      Abu Dhabi, Abu Dhabi, United Arab Emirates
+    </li>
+  </ul>
+</div>
+
+<div class="b-statistics__table-preview">
+  <i class="b-statistics__table-preview-item">
+    Click on a row be...
+--- End HTML ---
+Event => http://www.ufcstats.com/event-details/681d07e328798ec0, date_str => July 25, 2026
+Fight Rows => 10 for http://www.ufcstats.com/event-details/681d07e328798ec0
+
+--- HTML for event link ---
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js ie8 lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>
+    Stats | UFC
+  </title>
+  <meta name="description" content="">
+  <meta name="viewport" content="">
+  <link rel="stylesheet" href="/blocks/main.css?ver=530202">
+  <script src="/js/vendor/modernizr-2.6.2.min.js"></script>
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-2855164-1', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+<body class="b-page" data-link="home">
+    <header class="b-head">
+      <div class="b-head__nav-bar">
+  <div class="l-page__container">
+    <a class="b-head__logo" href="/">
+        <img src="http://1e49bc5171d173577ecd-1323f4090557a33db01577564f60846c.r80.cf1.rackcdn.com/ufc-stats-logo.png"
+             alt="">
+    </a>
+    <menu class="b-head__menu">
+      
+          <li class="b-head__item b-head__item_state_current">
+            <a class="b-head__menu-link" href="/statistics/events/">
+              EVENTS & FIGHTS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="/statistics/fighters">
+              FIGHTERS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="http://statleaders.ufc.com" target="_blank">
+              STAT LEADERS
+            </a>
+          </li>
+      
+    </menu>
+  </div>
+</div>
+    <div class="b-head__sub-nav">
+    </div>
+
+    </header>
+    <section class="b-statistics__section_details">
+<script type="text/javascript">
+    function doNav(url) {
+        document.location.href = url;
+
+    }
+</script>
+<div class="l-page__container">
+<h2 class="b-content__title">
+
+            <span class="b-content__title-highlight">
+              UFC Fight Night: Medic vs. Rodriguez
+            </span>
+</h2>
+
+<div class="b-fight-details">
+<div class="b-list__info-box b-list__info-box_style_large-width">
+  <ul class="b-list__box-list">
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Date:
+      </i>
+      August 01, 2026
+    </li>
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Location:
+      </i>
+
+      Belgrade, Vojvodina, Serbia
+    </li>
+  </ul>
+</div>
+
+<div class="b-statistics__table-preview">
+  <i class="b-statistics__table-preview-item">
+    Click on a row below to see in-dept...
+--- End HTML ---
+Event => http://www.ufcstats.com/event-details/1a50e734bb54861a, date_str => August 01, 2026
+Fight Rows => 11 for http://www.ufcstats.com/event-details/1a50e734bb54861a
+
+--- HTML for event link ---
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js ie8 lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>
+    Stats | UFC
+  </title>
+  <meta name="description" content="">
+  <meta name="viewport" content="">
+  <link rel="stylesheet" href="/blocks/main.css?ver=570314">
+  <script src="/js/vendor/modernizr-2.6.2.min.js"></script>
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-2855164-1', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+<body class="b-page" data-link="home">
+    <header class="b-head">
+      <div class="b-head__nav-bar">
+  <div class="l-page__container">
+    <a class="b-head__logo" href="/">
+        <img src="http://1e49bc5171d173577ecd-1323f4090557a33db01577564f60846c.r80.cf1.rackcdn.com/ufc-stats-logo.png"
+             alt="">
+    </a>
+    <menu class="b-head__menu">
+      
+          <li class="b-head__item b-head__item_state_current">
+            <a class="b-head__menu-link" href="/statistics/events/">
+              EVENTS & FIGHTS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="/statistics/fighters">
+              FIGHTERS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="http://statleaders.ufc.com" target="_blank">
+              STAT LEADERS
+            </a>
+          </li>
+      
+    </menu>
+  </div>
+</div>
+    <div class="b-head__sub-nav">
+    </div>
+
+    </header>
+    <section class="b-statistics__section_details">
+<script type="text/javascript">
+    function doNav(url) {
+        document.location.href = url;
+
+    }
+</script>
+<div class="l-page__container">
+<h2 class="b-content__title">
+
+            <span class="b-content__title-highlight">
+              UFC Fight Night: Gamrot vs. Salkilld
+            </span>
+</h2>
+
+<div class="b-fight-details">
+<div class="b-list__info-box b-list__info-box_style_large-width">
+  <ul class="b-list__box-list">
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Date:
+      </i>
+      August 08, 2026
+    </li>
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Location:
+      </i>
+
+      Las Vegas, Nevada, USA
+    </li>
+  </ul>
+</div>
+
+<div class="b-statistics__table-preview">
+  <i class="b-statistics__table-preview-item">
+    Click on a row below to see in-depth eve...
+--- End HTML ---
+Event => http://www.ufcstats.com/event-details/495add4fbede0a44, date_str => August 08, 2026
+Fight Rows => 1 for http://www.ufcstats.com/event-details/495add4fbede0a44
+
+--- HTML for event link ---
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js ie8 lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>
+    Stats | UFC
+  </title>
+  <meta name="description" content="">
+  <meta name="viewport" content="">
+  <link rel="stylesheet" href="/blocks/main.css?ver=616555">
+  <script src="/js/vendor/modernizr-2.6.2.min.js"></script>
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-2855164-1', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+<body class="b-page" data-link="home">
+    <header class="b-head">
+      <div class="b-head__nav-bar">
+  <div class="l-page__container">
+    <a class="b-head__logo" href="/">
+        <img src="http://1e49bc5171d173577ecd-1323f4090557a33db01577564f60846c.r80.cf1.rackcdn.com/ufc-stats-logo.png"
+             alt="">
+    </a>
+    <menu class="b-head__menu">
+      
+          <li class="b-head__item b-head__item_state_current">
+            <a class="b-head__menu-link" href="/statistics/events/">
+              EVENTS & FIGHTS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="/statistics/fighters">
+              FIGHTERS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="http://statleaders.ufc.com" target="_blank">
+              STAT LEADERS
+            </a>
+          </li>
+      
+    </menu>
+  </div>
+</div>
+    <div class="b-head__sub-nav">
+    </div>
+
+    </header>
+    <section class="b-statistics__section_details">
+<script type="text/javascript">
+    function doNav(url) {
+        document.location.href = url;
+
+    }
+</script>
+<div class="l-page__container">
+<h2 class="b-content__title">
+
+            <span class="b-content__title-highlight">
+              UFC 330: Makhachev vs. Machado Garry
+            </span>
+</h2>
+
+<div class="b-fight-details">
+<div class="b-list__info-box b-list__info-box_style_large-width">
+  <ul class="b-list__box-list">
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Date:
+      </i>
+      August 15, 2026
+    </li>
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Location:
+      </i>
+
+      Philadelphia, Pennsylvania, USA
+    </li>
+  </ul>
+</div>
+
+<div class="b-statistics__table-preview">
+  <i class="b-statistics__table-preview-item">
+    Click on a row below to see in-...
+--- End HTML ---
+Event => http://www.ufcstats.com/event-details/b96619b3acd7d9da, date_str => August 15, 2026
+Fight Rows => 10 for http://www.ufcstats.com/event-details/b96619b3acd7d9da
+
+--- HTML for event link ---
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js ie8 lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>
+    Stats | UFC
+  </title>
+  <meta name="description" content="">
+  <meta name="viewport" content="">
+  <link rel="stylesheet" href="/blocks/main.css?ver=605243">
+  <script src="/js/vendor/modernizr-2.6.2.min.js"></script>
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-2855164-1', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+<body class="b-page" data-link="home">
+    <header class="b-head">
+      <div class="b-head__nav-bar">
+  <div class="l-page__container">
+    <a class="b-head__logo" href="/">
+        <img src="http://1e49bc5171d173577ecd-1323f4090557a33db01577564f60846c.r80.cf1.rackcdn.com/ufc-stats-logo.png"
+             alt="">
+    </a>
+    <menu class="b-head__menu">
+      
+          <li class="b-head__item b-head__item_state_current">
+            <a class="b-head__menu-link" href="/statistics/events/">
+              EVENTS & FIGHTS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="/statistics/fighters">
+              FIGHTERS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="http://statleaders.ufc.com" target="_blank">
+              STAT LEADERS
+            </a>
+          </li>
+      
+    </menu>
+  </div>
+</div>
+    <div class="b-head__sub-nav">
+    </div>
+
+    </header>
+    <section class="b-statistics__section_details">
+<script type="text/javascript">
+    function doNav(url) {
+        document.location.href = url;
+
+    }
+</script>
+<div class="l-page__container">
+<h2 class="b-content__title">
+
+            <span class="b-content__title-highlight">
+              UFC Fight Night: Hernandez vs. Rodrigues
+            </span>
+</h2>
+
+<div class="b-fight-details">
+<div class="b-list__info-box b-list__info-box_style_large-width">
+  <ul class="b-list__box-list">
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Date:
+      </i>
+      August 22, 2026
+    </li>
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Location:
+      </i>
+
+      Sacramento, California, USA
+    </li>
+  </ul>
+</div>
+
+<div class="b-statistics__table-preview">
+  <i class="b-statistics__table-preview-item">
+    Click on a row below to see in-...
+--- End HTML ---
+Event => http://www.ufcstats.com/event-details/a0a69dc9914ef6e1, date_str => August 22, 2026
+Fight Rows => 7 for http://www.ufcstats.com/event-details/a0a69dc9914ef6e1
+
+--- HTML for event link ---
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js ie8 lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>
+    Stats | UFC
+  </title>
+  <meta name="description" content="">
+  <meta name="viewport" content="">
+  <link rel="stylesheet" href="/blocks/main.css?ver=716665">
+  <script src="/js/vendor/modernizr-2.6.2.min.js"></script>
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-2855164-1', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+<body class="b-page" data-link="home">
+    <header class="b-head">
+      <div class="b-head__nav-bar">
+  <div class="l-page__container">
+    <a class="b-head__logo" href="/">
+        <img src="http://1e49bc5171d173577ecd-1323f4090557a33db01577564f60846c.r80.cf1.rackcdn.com/ufc-stats-logo.png"
+             alt="">
+    </a>
+    <menu class="b-head__menu">
+      
+          <li class="b-head__item b-head__item_state_current">
+            <a class="b-head__menu-link" href="/statistics/events/">
+              EVENTS & FIGHTS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="/statistics/fighters">
+              FIGHTERS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="http://statleaders.ufc.com" target="_blank">
+              STAT LEADERS
+            </a>
+          </li>
+      
+    </menu>
+  </div>
+</div>
+    <div class="b-head__sub-nav">
+    </div>
+
+    </header>
+    <section class="b-statistics__section_details">
+<script type="text/javascript">
+    function doNav(url) {
+        document.location.href = url;
+
+    }
+</script>
+<div class="l-page__container">
+<h2 class="b-content__title">
+
+            <span class="b-content__title-highlight">
+              UFC Fight Night: Nurmagomedov vs. Song
+            </span>
+</h2>
+
+<div class="b-fight-details">
+<div class="b-list__info-box b-list__info-box_style_large-width">
+  <ul class="b-list__box-list">
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Date:
+      </i>
+      August 29, 2026
+    </li>
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Location:
+      </i>
+
+      Shanghai, China
+    </li>
+  </ul>
+</div>
+
+<div class="b-statistics__table-preview">
+  <i class="b-statistics__table-preview-item">
+    Click on a row below to see in-depth event st...
+--- End HTML ---
+Event => http://www.ufcstats.com/event-details/9d61d8cb1c354867, date_str => August 29, 2026
+Fight Rows => 5 for http://www.ufcstats.com/event-details/9d61d8cb1c354867
+
+--- HTML for event link ---
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js ie8 lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>
+    Stats | UFC
+  </title>
+  <meta name="description" content="">
+  <meta name="viewport" content="">
+  <link rel="stylesheet" href="/blocks/main.css?ver=753868">
+  <script src="/js/vendor/modernizr-2.6.2.min.js"></script>
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-2855164-1', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+<body class="b-page" data-link="home">
+    <header class="b-head">
+      <div class="b-head__nav-bar">
+  <div class="l-page__container">
+    <a class="b-head__logo" href="/">
+        <img src="http://1e49bc5171d173577ecd-1323f4090557a33db01577564f60846c.r80.cf1.rackcdn.com/ufc-stats-logo.png"
+             alt="">
+    </a>
+    <menu class="b-head__menu">
+      
+          <li class="b-head__item b-head__item_state_current">
+            <a class="b-head__menu-link" href="/statistics/events/">
+              EVENTS & FIGHTS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="/statistics/fighters">
+              FIGHTERS
+            </a>
+          </li>
+      
+      
+          <li class="b-head__item">
+            <a class="b-head__menu-link" href="http://statleaders.ufc.com" target="_blank">
+              STAT LEADERS
+            </a>
+          </li>
+      
+    </menu>
+  </div>
+</div>
+    <div class="b-head__sub-nav">
+    </div>
+
+    </header>
+    <section class="b-statistics__section_details">
+<script type="text/javascript">
+    function doNav(url) {
+        document.location.href = url;
+
+    }
+</script>
+<div class="l-page__container">
+<h2 class="b-content__title">
+
+            <span class="b-content__title-highlight">
+              UFC Fight Night
+            </span>
+</h2>
+
+<div class="b-fight-details">
+<div class="b-list__info-box b-list__info-box_style_large-width">
+  <ul class="b-list__box-list">
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Date:
+      </i>
+      September 05, 2026
+    </li>
+    <li class="b-list__box-list-item">
+      <i class="b-list__box-item-title">
+        Location:
+      </i>
+
+      Paris, Ile-de-France, France
+    </li>
+  </ul>
+</div>
+
+<div class="b-statistics__table-preview">
+  <i class="b-statistics__table-preview-item">
+    Click on a row below to see in-depth event stats.
+  ...
+--- End HTML ---
+Event => http://www.ufcstats.com/event-details/2144954270be834d, date_str => September 05, 2026
+Fight Rows => 0 for http://www.ufcstats.com/event-details/2144954270be834d
+[fetch_upcoming_fights] final =>
+[{'fighter': 'Conor McGregor', 'opponent': 'Max Holloway', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Benoit Saint Denis', 'opponent': 'Paddy Pimblett', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Cory Sandhagen', 'opponent': 'Mario Bautista', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Brandon Royval', 'opponent': "Lone'er Kavanagh", 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'King Green', 'opponent': 'Terrance McKinney', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Nikita Krylov', 'opponent': 'Robert Whittaker', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Gable Steveson', 'opponent': 'Elisha Ellison', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Cody Garbrandt', 'opponent': 'Adrian Yanez', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Luke Riley', 'opponent': 'Kai Kamaka III', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Tracy Cortez', 'opponent': 'Wang Cong', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Damian Pinas', 'opponent': 'Cesar Almeida', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Farid Basharat', 'opponent': 'John Garza', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Ryan Gandra', 'opponent': 'Zach Reese', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Alessandro Costa', 'opponent': 'Cody Durden', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Dricus Du Plessis', 'opponent': 'Kamaru Usman', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Jared Cannonier', 'opponent': 'Christian Leroy Duncan', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Kevin Holland', 'opponent': 'Jacobe Smith', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Chase Hooper', 'opponent': 'Mitch Ramirez', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Tabatha Ricci', 'opponent': 'Fatima Kline', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Tommy McMillen', 'opponent': 'Alberto Montes', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Austin Bashi', 'opponent': 'Jose Delgado', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Jean-Paul Lebosnoyani', 'opponent': 'Seokhyeon Ko', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Levi Rodrigues Jr.', 'opponent': 'Felipe Franco', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Alden Coria', 'opponent': 'Stewart Nicoll', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Allen Frye Jr.', 'opponent': 'Alvin Hines', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Veronica Hardy', 'opponent': 'Dione Barbosa', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Magomed Ankalaev', 'opponent': 'Khalil Rountree Jr.', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Steve Erceg', 'opponent': 'Ramazan Temirov', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Islam Dulatov', 'opponent': 'Wellington Turman', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Magomed Zaynukov', 'opponent': 'Damian Rzepecki', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Rizvan Kuniev', 'opponent': 'Tyrell Fortune', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Valter Walker', 'opponent': 'Thomas Petersen', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Uran Satybaldiev', 'opponent': 'Dustin Jacoby', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Ismael Bonfim', 'opponent': 'Axel Sola', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Magomed Tuchalov', 'opponent': 'Brendson Ribeiro', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Nurullo Aliev', 'opponent': 'Mike Davis', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Uros Medic', 'opponent': 'Daniel Rodriguez', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Jan Blachowicz', 'opponent': 'Bogdan Guskov', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Aleksandar Rakic', 'opponent': 'Marcin Tybura', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Dusko Todorovic', 'opponent': 'Robert Valentin', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Vlasto Cepo', 'opponent': 'Gilbert Urbina', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Ludovit Klein', 'opponent': 'Tofiq Musayev', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Oban Elliott', 'opponent': 'Michael Oliveira', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Mark Vologdin', 'opponent': 'Josias Musasa', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Dennis Buzukja', 'opponent': 'Bogdan Grad', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Nina Milosevic', 'opponent': 'Hailey Cowan', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Jovan Leka', 'opponent': 'Max Gimenis', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Mateusz Gamrot', 'opponent': 'Quillan Salkilld', 'date': Timestamp('2026-08-08 00:00:00')}, {'fighter': 'Islam Makhachev', 'opponent': 'Ian Machado Garry', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Mackenzie Dern', 'opponent': 'Gillian Robertson', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Erin Blanchfield', 'opponent': 'Jasmine Jasudavicius', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Jalin Turner', 'opponent': 'Kaue Fernandes', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Mansur Abdul-Malik', 'opponent': 'Dustin Stoltzfus', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Edson Barboza', 'opponent': 'Esteban Ribovics', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Jeremiah Wells', 'opponent': 'Myktybek Orolbai', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Geoff Neal', 'opponent': 'Chidi Njokuani', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Vicente Luque', 'opponent': 'Tresean Gore', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Neil Magny', 'opponent': 'Ramiz Brahimaj', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Anthony Hernandez', 'opponent': 'Gregory Rodrigues', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Roman Dolidze', 'opponent': 'Reinier de Ridder', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Serghei Spivac', 'opponent': 'Vitor Petrino', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Kennedy Nzechukwu', 'opponent': 'Shamil Gaziev', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Carli Judice', 'opponent': 'Jeisla Chaves', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Wes Schultz', 'opponent': 'Jackson McVey', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Shanelle Dyer', 'opponent': 'Elise Reed', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Umar Nurmagomedov', 'opponent': 'Song Yadong', 'date': Timestamp('2026-08-29 00:00:00')}, {'fighter': 'Yan Xiaonan', 'opponent': 'Denise Gomes', 'date': Timestamp('2026-08-29 00:00:00')}, {'fighter': 'Sumudaerji', 'opponent': 'Alex Perez', 'date': Timestamp('2026-08-29 00:00:00')}, {'fighter': 'Rei Tsuruya', 'opponent': 'Kevin Borjas', 'date': Timestamp('2026-08-29 00:00:00')}, {'fighter': 'Liu Ce', 'opponent': 'Junior Tafa', 'date': Timestamp('2026-08-29 00:00:00')}]
+[fetch_upcoming_fights] Checking UFCStats...
+Found event_links => ['http://www.ufcstats.com/event-details/fccb0fee256b7b4d', 'http://www.ufcstats.com/event-details/f354c50b8d63d9b3', 'http://www.ufcstats.com/event-details/681d07e328798ec0', 'http://www.ufcstats.com/event-details/1a50e734bb54861a', 'http://www.ufcstats.com/event-details/495add4fbede0a44', 'http://www.ufcstats.com/event-details/b96619b3acd7d9da', 'http://www.ufcstats.com/event-details/a0a69dc9914ef6e1', 'http://www.ufcstats.com/event-details/9d61d8cb1c354867', 'http://www.ufcstats.com/event-details/2144954270be834d']
+Event => http://www.ufcstats.com/event-details/fccb0fee256b7b4d, date_str => July 11, 2026
+Fight Rows => 14 for http://www.ufcstats.com/event-details/fccb0fee256b7b4d
+Event => http://www.ufcstats.com/event-details/f354c50b8d63d9b3, date_str => July 18, 2026
+Fight Rows => 12 for http://www.ufcstats.com/event-details/f354c50b8d63d9b3
+Event => http://www.ufcstats.com/event-details/681d07e328798ec0, date_str => July 25, 2026
+Fight Rows => 10 for http://www.ufcstats.com/event-details/681d07e328798ec0
+Event => http://www.ufcstats.com/event-details/1a50e734bb54861a, date_str => August 01, 2026
+Fight Rows => 11 for http://www.ufcstats.com/event-details/1a50e734bb54861a
+Event => http://www.ufcstats.com/event-details/495add4fbede0a44, date_str => August 08, 2026
+Fight Rows => 1 for http://www.ufcstats.com/event-details/495add4fbede0a44
+Event => http://www.ufcstats.com/event-details/b96619b3acd7d9da, date_str => August 15, 2026
+Fight Rows => 10 for http://www.ufcstats.com/event-details/b96619b3acd7d9da
+Event => http://www.ufcstats.com/event-details/a0a69dc9914ef6e1, date_str => August 22, 2026
+Fight Rows => 7 for http://www.ufcstats.com/event-details/a0a69dc9914ef6e1
+Event => http://www.ufcstats.com/event-details/9d61d8cb1c354867, date_str => August 29, 2026
+Fight Rows => 5 for http://www.ufcstats.com/event-details/9d61d8cb1c354867
+Event => http://www.ufcstats.com/event-details/2144954270be834d, date_str => September 05, 2026
+Fight Rows => 0 for http://www.ufcstats.com/event-details/2144954270be834d
+[fetch_upcoming_fights] final =>
+[{'fighter': 'Conor McGregor', 'opponent': 'Max Holloway', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Benoit Saint Denis', 'opponent': 'Paddy Pimblett', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Cory Sandhagen', 'opponent': 'Mario Bautista', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Brandon Royval', 'opponent': "Lone'er Kavanagh", 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'King Green', 'opponent': 'Terrance McKinney', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Nikita Krylov', 'opponent': 'Robert Whittaker', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Gable Steveson', 'opponent': 'Elisha Ellison', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Cody Garbrandt', 'opponent': 'Adrian Yanez', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Luke Riley', 'opponent': 'Kai Kamaka III', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Tracy Cortez', 'opponent': 'Wang Cong', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Damian Pinas', 'opponent': 'Cesar Almeida', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Farid Basharat', 'opponent': 'John Garza', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Ryan Gandra', 'opponent': 'Zach Reese', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Alessandro Costa', 'opponent': 'Cody Durden', 'date': Timestamp('2026-07-11 00:00:00')}, {'fighter': 'Dricus Du Plessis', 'opponent': 'Kamaru Usman', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Jared Cannonier', 'opponent': 'Christian Leroy Duncan', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Kevin Holland', 'opponent': 'Jacobe Smith', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Chase Hooper', 'opponent': 'Mitch Ramirez', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Tabatha Ricci', 'opponent': 'Fatima Kline', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Tommy McMillen', 'opponent': 'Alberto Montes', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Austin Bashi', 'opponent': 'Jose Delgado', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Jean-Paul Lebosnoyani', 'opponent': 'Seokhyeon Ko', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Levi Rodrigues Jr.', 'opponent': 'Felipe Franco', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Alden Coria', 'opponent': 'Stewart Nicoll', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Allen Frye Jr.', 'opponent': 'Alvin Hines', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Veronica Hardy', 'opponent': 'Dione Barbosa', 'date': Timestamp('2026-07-18 00:00:00')}, {'fighter': 'Magomed Ankalaev', 'opponent': 'Khalil Rountree Jr.', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Steve Erceg', 'opponent': 'Ramazan Temirov', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Islam Dulatov', 'opponent': 'Wellington Turman', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Magomed Zaynukov', 'opponent': 'Damian Rzepecki', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Rizvan Kuniev', 'opponent': 'Tyrell Fortune', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Valter Walker', 'opponent': 'Thomas Petersen', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Uran Satybaldiev', 'opponent': 'Dustin Jacoby', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Ismael Bonfim', 'opponent': 'Axel Sola', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Magomed Tuchalov', 'opponent': 'Brendson Ribeiro', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Nurullo Aliev', 'opponent': 'Mike Davis', 'date': Timestamp('2026-07-25 00:00:00')}, {'fighter': 'Uros Medic', 'opponent': 'Daniel Rodriguez', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Jan Blachowicz', 'opponent': 'Bogdan Guskov', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Aleksandar Rakic', 'opponent': 'Marcin Tybura', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Dusko Todorovic', 'opponent': 'Robert Valentin', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Vlasto Cepo', 'opponent': 'Gilbert Urbina', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Ludovit Klein', 'opponent': 'Tofiq Musayev', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Oban Elliott', 'opponent': 'Michael Oliveira', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Mark Vologdin', 'opponent': 'Josias Musasa', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Dennis Buzukja', 'opponent': 'Bogdan Grad', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Nina Milosevic', 'opponent': 'Hailey Cowan', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Jovan Leka', 'opponent': 'Max Gimenis', 'date': Timestamp('2026-08-01 00:00:00')}, {'fighter': 'Mateusz Gamrot', 'opponent': 'Quillan Salkilld', 'date': Timestamp('2026-08-08 00:00:00')}, {'fighter': 'Islam Makhachev', 'opponent': 'Ian Machado Garry', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Mackenzie Dern', 'opponent': 'Gillian Robertson', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Erin Blanchfield', 'opponent': 'Jasmine Jasudavicius', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Jalin Turner', 'opponent': 'Kaue Fernandes', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Mansur Abdul-Malik', 'opponent': 'Dustin Stoltzfus', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Edson Barboza', 'opponent': 'Esteban Ribovics', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Jeremiah Wells', 'opponent': 'Myktybek Orolbai', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Geoff Neal', 'opponent': 'Chidi Njokuani', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Vicente Luque', 'opponent': 'Tresean Gore', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Neil Magny', 'opponent': 'Ramiz Brahimaj', 'date': Timestamp('2026-08-15 00:00:00')}, {'fighter': 'Anthony Hernandez', 'opponent': 'Gregory Rodrigues', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Roman Dolidze', 'opponent': 'Reinier de Ridder', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Serghei Spivac', 'opponent': 'Vitor Petrino', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Kennedy Nzechukwu', 'opponent': 'Shamil Gaziev', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Carli Judice', 'opponent': 'Jeisla Chaves', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Wes Schultz', 'opponent': 'Jackson McVey', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Shanelle Dyer', 'opponent': 'Elise Reed', 'date': Timestamp('2026-08-22 00:00:00')}, {'fighter': 'Umar Nurmagomedov', 'opponent': 'Song Yadong', 'date': Timestamp('2026-08-29 00:00:00')}, {'fighter': 'Yan Xiaonan', 'opponent': 'Denise Gomes', 'date': Timestamp('2026-08-29 00:00:00')}, {'fighter': 'Sumudaerji', 'opponent': 'Alex Perez', 'date': Timestamp('2026-08-29 00:00:00')}, {'fighter': 'Rei Tsuruya', 'opponent': 'Kevin Borjas', 'date': Timestamp('2026-08-29 00:00:00')}, {'fighter': 'Liu Ce', 'opponent': 'Junior Tafa', 'date': Timestamp('2026-08-29 00:00:00')}]

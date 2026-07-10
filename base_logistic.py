@@ -189,6 +189,8 @@ def main(prediction=False, fights_to_predict=None):
             for col in numeric_cols:
                 f_val = f_last[col]
                 o_val = o_last[col]
+                # Mirror training-time features: compare each fighter's most recent
+                # completed bout (no future data involved) against their opponent's.
                 diff_data[col + "_difference"] = f_val - o_val
 
             # fighter_elo_before = fighter_elo_after from last fight
