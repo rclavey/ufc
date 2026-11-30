@@ -204,22 +204,33 @@ def get_event_links(page_num=None):
     return [event["url"] for event in get_completed_events()]
 
 def convert_date_to_yyyy_mm_dd(date_str):
-    months = {
-        'January': '01', 'February': '02', 'March': '03', 'April': '04', 'May': '05', 'June': '06',
-        'July': '07', 'August': '08', 'September': '09', 'October': '10', 'November': '11', 'December': '12'
-    }
-    parts = [p.strip() for p in date_str.split(',')]
-    if len(parts) < 2:
-        return date_str
-    month_day = parts[0]
-    year = parts[1]
-    md_parts = month_day.split(' ')
-    if len(md_parts) < 2:
-        return date_str
-    month_name = md_parts[0]
-    day = md_parts[1]
-    month_num = months.get(month_name, '01')
-    return f"{year}-{month_num}-{day.zfill(2)}"
+    """Accept full/abbreviated English months without inventing a month.
+
+    UFCStats uses abbreviated months on fighter profiles. Older exports mapped
+    every unrecognized month to January, so their age_days require regeneration
+    from verified birth dates before being used as model inputs.
+    """
+    original = " ".join(str(date_str or "").split())
+    try:
+        return datetime.strptime(original, "%Y-%m-%d").date().isoformat()
+    except ValueError:
+        pass
+    match = re.fullmatch(r"([A-Za-z]+)\.?\s+(\d{1,2}),?\s+(\d{4})", original)
+    if not match:
+        return original
+    month_name, day, year = match.groups()
+    month_names = ("january", "february", "march", "april", "may", "june",
+                   "july", "august", "september", "october", "november", "december")
+    month_lookup = {name: index for index, name in enumerate(month_names, 1)}
+    month_lookup.update({name[:3]: index for index, name in enumerate(month_names, 1)})
+    month_lookup["sept"] = 9
+    month = month_lookup.get(month_name.casefold())
+    if month is None:
+        return original
+    try:
+        return datetime(int(year), month, int(day)).date().isoformat()
+    except ValueError:
+        return original
 
 def get_event_date(event_url):
     tree = get_tree(event_url)
@@ -286,10 +297,7 @@ def stance_from_str(s_str):
     return s_str
 
 def convert_date_to_dateobj(date_str):
-    if ',' in date_str:
-        iso = convert_date_to_yyyy_mm_dd(date_str)
-    else:
-        iso = date_str
+    iso = convert_date_to_yyyy_mm_dd(date_str)
     try:
         return datetime.strptime(iso, "%Y-%m-%d").date()
     except ValueError:
@@ -303,7 +311,7 @@ def parse_dob_and_age(dob_str, fight_date_str):
         dob_str = dob_str[4:].strip()
     dob_date = convert_date_to_dateobj(dob_str)
     fight_date = convert_date_to_dateobj(fight_date_str)
-    if dob_date and fight_date:
+    if dob_date and fight_date and dob_date <= fight_date:
         return str(days_between(dob_date, fight_date))
     return "placeholder"
 
